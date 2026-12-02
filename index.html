@@ -32,6 +32,7 @@
 <!-- Offline status / install. Filled in by the service-worker script below. -->
 <div id="offlineBar" hidden>
   <span id="offlineState"></span>
+  <button id="refreshBtn" type="button" hidden>Refresh</button>
   <button id="installBtn" type="button" hidden>Install</button>
 </div>
 
@@ -737,6 +738,7 @@
   var bar   = document.getElementById('offlineBar');
   var state = document.getElementById('offlineState');
   var btn   = document.getElementById('installBtn');
+  var refresh = document.getElementById('refreshBtn');
   if (!bar || !state) return;
 
   function show(text, cls) {
@@ -749,7 +751,47 @@
   // localhost) are not one, so say nothing rather than showing a broken state.
   if (!('serviceWorker' in navigator) || !window.isSecureContext) return;
 
+  // ---- "new content available" -------------------------------------------
+  // The worker serves from cache first and refreshes behind, so a new deck or
+  // note only appears the SECOND time the app is opened. When an update has
+  // actually landed, say so and offer one tap to take it.
+  var hadController = !!navigator.serviceWorker.controller;
+  var offered = false;
+
+  function offerRefresh() {
+    if (offered || !hadController) return;   // nothing to update away from on a first install
+    offered = true;
+    show('New content available', 'fresh');
+    if (refresh) refresh.hidden = false;
+  }
+
+  if (refresh) {
+    refresh.addEventListener('click', function () {
+      refresh.disabled = true;
+      state.textContent = 'Updating…';
+      location.reload();
+    });
+  }
+
+  // sw.js calls skipWaiting(), so a new worker activates and claims this page
+  // as soon as it has cached everything — that is the moment to offer.
+  navigator.serviceWorker.addEventListener('controllerchange', offerRefresh);
+
   navigator.serviceWorker.register('sw.js').then(function (reg) {
+    reg.addEventListener('updatefound', function () {
+      var sw = reg.installing;
+      if (!sw) return;
+      sw.addEventListener('statechange', function () {
+        if (sw.state === 'activated' || sw.state === 'installed') offerRefresh();
+      });
+    });
+    // Check for a new version on load and whenever the app is reopened or
+    // regains signal, rather than waiting for the browser's own schedule.
+    function poll() { if (navigator.onLine) reg.update().catch(function () {}); }
+    window.addEventListener('pageshow', poll);
+    window.addEventListener('online', poll);
+    poll();
+
     if (navigator.serviceWorker.controller) {
       show('✓ Saved for offline', 'ok');
     } else {
@@ -768,6 +810,7 @@
 
   // Reflect real connectivity, so a cached visit with no signal is obvious.
   function net() {
+    if (offered) return;   // never overwrite a pending "new content" offer
     if (!navigator.onLine) show('✓ Offline — working from cache', 'ok');
     else if (navigator.serviceWorker.controller) show('✓ Saved for offline', 'ok');
   }
