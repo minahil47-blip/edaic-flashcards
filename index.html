@@ -536,11 +536,17 @@
   }, true);
 
   // Ticking a deck as revised must drop its NEW badge straight away, without
-  // waiting for the tabs to be rebuilt. revised.js writes to localStorage on
-  // the change event, so re-read it just after.
-  document.addEventListener('change', function (e) {
-    if (e.target && e.target.type === 'checkbox') setTimeout(markNewDecks, 0);
+  // waiting for the tabs to be rebuilt. revised.js renders its ticks as
+  // span.rp-tick with a delegated click handler — they are NOT checkboxes —
+  // and writes to localStorage on that click, so re-read it just afterwards.
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.rp-tick')) {
+      setTimeout(markNewDecks, 0);
+    }
   });
+  // A tick made in another tab, and the restore-from-code button.
+  window.addEventListener('storage', markNewDecks);
+  window.addEventListener('pageshow', markNewDecks);
 })();
 </script>
 
