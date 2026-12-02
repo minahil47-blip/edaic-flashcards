@@ -468,3 +468,13 @@ body{display:block;align-items:stretch;padding:0}
 #refreshBtn:active{transform:scale(.95)}
 /* With both buttons showing, only the first should push to the right. */
 #refreshBtn:not([hidden]) ~ #installBtn{margin-left:6px}
+
+/* The offline bar lives inside #sidebar, which is an off-canvas drawer below
+   980px — so on a phone a "new content" message would sit behind the ☰ button
+   and never be seen. Mark the button itself while an update is pending. */
+#menuBtn.has-update{position:relative}
+#menuBtn.has-update::after{
+  content:'';position:absolute;top:6px;right:6px;
+  width:9px;height:9px;border-radius:50%;
+  background:var(--sun);box-shadow:0 0 0 2px rgba(20,16,43,.85);
+}

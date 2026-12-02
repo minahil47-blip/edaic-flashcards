@@ -763,6 +763,10 @@
     offered = true;
     show('New content available', 'fresh');
     if (refresh) refresh.hidden = false;
+    // The bar sits inside the sidebar, which is an off-canvas drawer on a
+    // phone, so also dot the ☰ button or the offer is invisible there.
+    var mb = document.getElementById('menuBtn');
+    if (mb) mb.classList.add('has-update');
   }
 
   if (refresh) {
