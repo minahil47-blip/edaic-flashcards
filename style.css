@@ -431,3 +431,24 @@ body{display:block;align-items:stretch;padding:0}
   background:var(--sun);color:#14102b;
 }
 #installBtn:active{transform:scale(.95)}
+
+/* ---- "NEW · to revise" marker on deck tabs -------------------------------
+   Added 2026-12-02 at her request: the decks written in Nov 2026 carry a
+   crimson NEW badge so they are visibly unrevised, matching the crimson
+   DECK NOTE banner on the notes from the same batch. The badge is removed
+   by revised.js data as soon as the deck is ticked as revised. */
+.deck-tab.is-new { position: relative; }
+.deck-tab.is-new::after {
+  content: 'NEW';
+  display: inline-block;
+  margin-left: 7px;
+  padding: 1px 6px;
+  border-radius: 20px;
+  background: #A8123E;
+  color: #FFE7EE;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: .4px;
+  vertical-align: 1px;
+}
+#sidebar .deck-tab.is-new { box-shadow: inset 3px 0 0 #A8123E; }

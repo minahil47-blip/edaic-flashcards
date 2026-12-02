@@ -463,6 +463,39 @@
 
   var observer;
 
+  // ---- "NEW · to revise" marker -------------------------------------------
+  // The decks written in Nov 2026 to close the ETR syllabus audit. They get a
+  // crimson NEW badge, matching the crimson DECK NOTE banner on the notes from
+  // the same batch, and the badge disappears as soon as the deck is ticked as
+  // revised (revised.js stores that under edaic-revised-v1 -> d[deckId]).
+  var NEW_DECK_IDS = [
+    'statistics-research', 'airway', 'ventilation', 'sepsis-liver-trauma',
+    'local-regional', 'specialty-daycase', 'acute-emergencies',
+    'infusion-palliative', 'cardiac-support-imaging', 'safety-risk-economics',
+    'sedation-remote-transfer', 'mtf-basic-sciences', 'mtf-clinical',
+    'mtf-icu-emergencies'
+  ];
+
+  function revisedDecks() {
+    try {
+      var raw = localStorage.getItem('edaic-revised-v1');
+      return raw ? (JSON.parse(raw).d || {}) : {};
+    } catch (e) { return {}; }   // private window / blocked storage
+  }
+
+  function markNewDecks() {
+    var done = revisedDecks();
+    [src, mcq].forEach(function (box) {
+      Array.prototype.forEach.call(box.querySelectorAll('.deck-tab'), function (btn) {
+        var id = btn.dataset ? btn.dataset.deckId : null;
+        var isNew = id && NEW_DECK_IDS.indexOf(id) !== -1 && !done[id];
+        btn.classList.toggle('is-new', !!isNew);
+        if (isNew) btn.title = 'New — not yet revised';
+        else btn.removeAttribute('title');
+      });
+    });
+  }
+
   function sortTabs() {
     if (observer) observer.disconnect();
 
@@ -479,6 +512,8 @@
 
     nTopic.textContent = '· ' + src.children.length;
     nMcq.textContent   = '· ' + mcq.children.length;
+
+    markNewDecks();
 
     var active = document.querySelector('.deck-tab.active');
     if (active) label.textContent = active.textContent.trim();
@@ -499,6 +534,13 @@
     var owner = tab.closest('details');
     setTimeout(function () { sortTabs(); if (owner) owner.open = false; }, 0);
   }, true);
+
+  // Ticking a deck as revised must drop its NEW badge straight away, without
+  // waiting for the tabs to be rebuilt. revised.js writes to localStorage on
+  // the change event, so re-read it just after.
+  document.addEventListener('change', function (e) {
+    if (e.target && e.target.type === 'checkbox') setTimeout(markNewDecks, 0);
+  });
 })();
 </script>
 

@@ -76,6 +76,7 @@
     DECKS.forEach((deck, i) => {
       const b = document.createElement('button');
       b.className = 'deck-tab' + (i === deckIndex ? ' active' : '');
+      b.dataset.deckId = deck.id;
       b.textContent = (deck.emoji ? deck.emoji + ' ' : '') + deck.title;
       b.onclick = () => { deckIndex = i; activeCat = "All"; loadDeck(); buildDeckTabs(); };
       deckTabsEl.appendChild(b);
