@@ -1,0 +1,155 @@
+/* EDAIC Syllabus Map — deliberately a different visual identity from the
+   flashcards app: light, document-like, built for planning rather than drilling. */
+
+:root{
+  --bg:#f6f5f2;
+  --panel:#ffffff;
+  --ink:#1a1a1a;
+  --muted:#5f5a55;
+  --line:#e2ded7;
+  --accent:#0E7A66;
+  --accent-soft:#e6f4f0;
+  --have:#0E7A66;
+  --part:#B4690E;
+  --gap:#A8123E;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Public Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  font-size:15.5px;
+  line-height:1.6;
+  padding:0 0 64px;
+}
+
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+
+/* ---- header ---- */
+header.top{
+  background:#13241f;
+  color:#fff;
+  padding:30px 0 26px;
+  margin-bottom:26px;
+  border-bottom:3px solid var(--accent);
+}
+header.top .wrap{padding-top:0}
+header.top .eyebrow{
+  font-size:11.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+  color:#7ee0c0;margin-bottom:8px;
+}
+header.top h1{
+  font-family:'Bricolage Grotesque',sans-serif;
+  font-size:clamp(26px,5vw,38px);line-height:1.1;margin:0 0 10px;font-weight:800;
+}
+header.top p{margin:0;color:#c7d6d1;font-size:15px;max-width:62ch}
+
+/* ---- nav ---- */
+nav.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:-14px 0 24px}
+nav.tabs a{
+  display:inline-block;text-decoration:none;font-weight:700;font-size:13.5px;
+  padding:8px 14px;border-radius:999px;background:var(--panel);
+  color:var(--ink);border:1px solid var(--line);
+}
+nav.tabs a:hover{border-color:var(--accent);color:var(--accent)}
+nav.tabs a.here{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* ---- cards ---- */
+section.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:20px 22px;margin:0 0 18px;
+}
+section.card > h2{
+  font-family:'Bricolage Grotesque',sans-serif;
+  font-size:20px;margin:0 0 14px;font-weight:800;letter-spacing:-.2px;
+}
+section.card > h2 .num{
+  display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:7px;padding:2px 9px;font-size:14px;margin-right:9px;
+}
+h3{font-size:15.5px;margin:18px 0 8px;font-weight:800}
+p.lead{color:var(--muted);margin:0 0 14px}
+
+/* ---- tables ---- */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{
+  font-size:11.5px;text-transform:uppercase;letter-spacing:.6px;
+  color:var(--muted);border-bottom:2px solid var(--line);white-space:nowrap;
+}
+tbody th{font-weight:700;width:38%}
+td.st{width:86px;white-space:nowrap}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
+
+/* ---- status pills ---- */
+.cov{
+  display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.4px;
+  border-radius:5px;padding:3px 8px;color:#fff;white-space:nowrap;
+}
+.cov.have{background:var(--have)}
+.cov.part{background:var(--part)}
+.cov.gap{background:var(--gap)}
+
+/* ---- callouts ---- */
+.note{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  border-radius:0 10px 10px 0;padding:13px 16px;margin:14px 0;font-size:14.5px;
+}
+.note.warn{border-left-color:var(--gap);background:#fdecf1}
+.note.flag{border-left-color:var(--part);background:#fdf3e3}
+.note h4{margin:0 0 7px;font-size:14.5px;font-weight:800}
+.note ul{margin:0;padding-left:20px}
+.note li{margin:5px 0}
+
+/* ---- key/legend ---- */
+.key{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0 0;font-size:13px;color:var(--muted)}
+.key span.cov{margin-right:6px}
+
+/* ---- priority list ---- */
+ol.prio{counter-reset:p;list-style:none;padding:0;margin:0}
+ol.prio li{
+  counter-increment:p;position:relative;padding:12px 0 12px 46px;
+  border-bottom:1px solid var(--line);
+}
+ol.prio li:last-child{border-bottom:none}
+ol.prio li::before{
+  content:counter(p);position:absolute;left:0;top:12px;
+  width:30px;height:30px;border-radius:50%;background:var(--gap);color:#fff;
+  font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;
+}
+ol.prio b{display:block;font-size:15.5px}
+ol.prio span{color:var(--muted);font-size:14px}
+
+/* ---- raw syllabus reference ---- */
+.dom{margin:0 0 22px}
+.dom h3{
+  font-size:16px;margin:0 0 6px;padding-bottom:6px;border-bottom:2px solid var(--line);
+}
+.dom h3 .code{color:var(--accent);font-family:ui-monospace,Menlo,Consolas,monospace;margin-right:8px}
+.dom ul{margin:8px 0 0;padding-left:20px;font-size:14.5px}
+.dom ul ul{font-size:14px;color:var(--muted);margin:4px 0 8px}
+.dom li{margin:4px 0}
+
+/* ---- stats strip ---- */
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+.stat{
+  flex:1 1 150px;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;padding:14px 16px;
+}
+.stat b{display:block;font-size:26px;font-family:'Bricolage Grotesque',sans-serif;line-height:1}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+.stat.have b{color:var(--have)} .stat.part b{color:var(--part)} .stat.gap b{color:var(--gap)}
+
+footer{color:var(--muted);font-size:13px;text-align:center;padding:28px 18px 0;max-width:900px;margin:0 auto}
+footer a{color:var(--accent)}
+a{color:var(--accent)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;background:#eeece7;padding:1px 5px;border-radius:4px}
+
+@media (max-width:560px){
+  body{font-size:15px}
+  section.card{padding:16px 15px}
+  tbody th{width:auto}
+}

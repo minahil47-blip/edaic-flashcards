@@ -7,7 +7,7 @@
  * which is what makes a new deck or note actually reach people who already
  * installed the app.
  */
-const CACHE = 'edaic-v19';
+const CACHE = 'edaic-v20';
 
 const PRECACHE = [
   './',
@@ -65,6 +65,10 @@ const PRECACHE = [
   './decks/deck7-gastro-liver-endo.js',
   './decks/deck8-renal.js',
   './decks/deck9-regional.js',
+  './syllabus/index.html',
+  './syllabus/etr-reference.html',
+  './syllabus/exam-format.html',
+  './syllabus/style.css',
   './notes/notes.css',
   './notes/delirium-pocd.html',
   './notes/anatomy-heart-great-vessels.html',

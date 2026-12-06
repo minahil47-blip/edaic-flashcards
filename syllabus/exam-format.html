@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Format &amp; Sources — EDAIC Syllabus Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">Method · provenance · exam mechanics</div>
+    <h1>Format &amp; sources</h1>
+    <p>What the exam actually is, where every claim on this site came from, and what was deliberately not used.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <nav class="tabs">
+    <a href="index.html">Coverage audit</a>
+    <a href="etr-reference.html">Full ETR reference</a>
+    <a class="here" href="exam-format.html">Format &amp; sources</a>
+    <a href="../index.html">↗ Flashcards app</a>
+  </nav>
+
+  <section class="card">
+    <h2>Exam format</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Item</th><th>Detail</th></tr></thead>
+      <tbody>
+        <tr><th>Structure</th><td>Two written papers, both multiple true/false (MTF)</td></tr>
+        <tr><th>Paper A</th><td>Basic sciences underpinning anaesthesia</td></tr>
+        <tr><th>Paper B</th><td>Clinical anaesthesia, intensive care, emergency medicine and pain</td></tr>
+        <tr><th>Question format</th><td><b>One stem with five independent true/false statements</b></td></tr>
+        <tr><th>Questions per paper</th><td><b>60</b> — so 300 statements, scored out of 300</td></tr>
+        <tr><th>Marking</th><td><b>+1 per correct statement. No negative marking.</b> Answer every statement</td></tr>
+        <tr><th>Pass mark</th><td>Criterion-referenced standard-setting by ESAIC. <b>No published fixed percentage</b></td></tr>
+        <tr><th>When</th><td>Annually in September, simultaneously across several centres</td></tr>
+        <tr><th>Languages</th><td>English, German, French, Spanish, Italian, Russian, Polish, Hungarian, Portuguese, Turkish, Romanian</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note">
+      <h4>What no negative marking means in practice</h4>
+      <ul>
+        <li><b>Never leave a statement blank.</b> A guess has positive expected value and costs nothing.</li>
+        <li>With five independent statements per stem, partial knowledge scores. You do not need to know all five to gain marks — which is the opposite of single-best-answer strategy.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>The key provenance claim</h2>
+    <div class="note">
+      <ul>
+        <li>ESAIC states that <b>all EDAIC questions are created to match the domains set by the UEMS European Training Requirements in Anaesthesiology</b>.</li>
+        <li>That single fact is what makes this map worth building: the ETR is the <b>upstream, public</b> source. Every question bank's topic list — commercial or otherwise — is derived from the same document.</li>
+        <li>So there is no need to see anyone's private taxonomy. The authoritative one is published.</li>
+      </ul>
+    </div>
+    <div class="note flag">
+      <h4>One caveat on the ETR</h4>
+      <ul>
+        <li>The 2018 update explicitly <b>removed</b> the basic sciences from the listed content, calling them "understood as a prerequisite and requirement" from undergraduate study.</li>
+        <li><b>Paper A tests them hardest.</b> Treating the ETR as a complete Part I syllabus would leave the largest single area unrevised. That is why the coverage audit adds a separate Paper A section.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Sources</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Source</th><th>Used for</th></tr></thead>
+      <tbody>
+        <tr><th><a href="https://www.eba-uems.eu/resources/PDFS/EPD/ETR-Anaesthesiology-2018.pdf">UEMS/EBA European Training Requirements in Anaesthesiology (2018)</a></th><td><b>The complete domain taxonomy and every knowledge item.</b> 43 pages, extracted locally as text</td></tr>
+        <tr><th><a href="https://esaic.org/professional-growth/edaic/part-i-examination/">ESAIC — Part I Examination</a></th><td>Paper structure, MTF format, no negative marking</td></tr>
+        <tr><th><a href="https://esaic.org/professional-growth/edaic/">ESAIC — EDAIC overview</a></th><td>Timing, centres, languages; the ETR-mapping statement</td></tr>
+        <tr><th><a href="https://esaic.org/professional-growth/edaic/how-to-prepare-for-the-exam/">ESAIC — How to prepare</a></th><td>OLA/HOLA, preparation resources, reading list pointers</td></tr>
+        <tr><th><a href="https://www.uems.eu/areas-of-expertise/postgraduate-training/european-standards-in-medical-training">UEMS — European standards in medical training</a></th><td>ETR versioning; confirmation of the 2022 update</td></tr>
+        <tr><th><a href="https://www.anescore.com/edaic-part-1">AnesCORE — EDAIC Part 1 (public overview page)</a></th><td>Publicly stated format and subject list only — cross-check. <b>No question content was accessed or used</b></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="card">
+    <h2>Method</h2>
+    <div class="note">
+      <ul>
+        <li>The ETR PDF would not yield text through ordinary fetching, so a local extractor was built (<code>pdf2txt.ps1</code>, PdfPig) and all 43 pages were converted. The raw output is committed at <code>research/etr-2018-extracted.txt</code> so every claim here is checkable.</li>
+        <li>Knowledge competencies were separated from clinical skills and attitudes. Only knowledge is reproduced, since that is what a written paper can test.</li>
+        <li>Each ETR item was then matched against the 63 notes and 32 decks in the flashcards app and marked HAVE, PART or GAP.</li>
+        <li><b>PART</b> is used deliberately rather than generously: a topic covered only by flashcards, or mentioned inside a note about something else, is not the same as having revision material for it.</li>
+      </ul>
+    </div>
+    <div class="note warn">
+      <h4>What was deliberately not done</h4>
+      <ul>
+        <li><b>No question bank content was accessed, copied or reproduced</b> — not stems, not answers, not explanations, not their private topic taxonomy.</li>
+        <li>No account was logged into. Only public pages and public PDFs were read.</li>
+        <li>This module is a <b>map of a published syllabus</b>, plus an audit of one person's own revision material against it. Nothing here is anyone else's work product.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Repository</h2>
+    <div class="note">
+      <ul>
+        <li><code>index.html</code> — the coverage audit and priority list</li>
+        <li><code>etr-reference.html</code> — all 16 domains, knowledge items as written</li>
+        <li><code>exam-format.html</code> — this page</li>
+        <li><code>research/etr-2018-extracted.txt</code> — raw extracted source text, 600 lines</li>
+        <li><code>style.css</code> — self-contained; no build step, no dependencies</li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  EDAIC Syllabus Map · a planning module, kept separate from the
+  <a href="../index.html">flashcards app</a>.
+</footer>
+
+</body>
+</html>
