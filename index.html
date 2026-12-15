@@ -220,6 +220,42 @@
         <a href="notes/hyperbaric-medicine.html" style="color:#cbb8ff">Hyperbaric medicine</a> ·
         <a href="notes/delirium-pocd.html" style="color:#cbb8ff">Delirium &amp; POCD</a>
       </div>
+  </div>
+</details>
+
+<!--
+  DECK PICKER — the 27 deck tabs live inside a dropdown so they don't fill
+  the home page. app.js still renders every tab into #deckTabs exactly as
+  before; the small script at the foot of this file moves the MCQ tabs into
+  their own sub-dropdown and closes the picker once a deck is chosen.
+-->
+<!--
+  DECKS — two independent top-level dropdowns. app.js renders every deck into
+  #deckTabs; the helper near the bottom of this file then moves the MCQ ones
+  across into #mcqTabs. #deckPicker keeps its id because revised.js hangs the
+  decks progress meter off it.
+-->
+<details id="deckPicker" style="max-width:760px;width:100%;margin:0 auto 10px;padding:0 16px">
+  <summary style="cursor:pointer;list-style:none;font-weight:800;font-size:15.5px;color:#fff;
+                  background:rgba(203,184,255,.14);border:1px solid rgba(203,184,255,.3);
+                  border-radius:12px;padding:11px 16px;user-select:none">
+    📚 Flashcard decks <span id="nTopic" style="opacity:.65;font-weight:600"></span>
+  </summary>
+  <div style="margin-top:10px;background:rgba(0,0,0,.22);border-radius:12px;padding:10px 12px">
+    <div class="deck-tabs" id="deckTabs"></div>
+  </div>
+</details>
+
+<details id="mcqPicker" style="max-width:760px;width:100%;margin:0 auto 14px;padding:0 16px">
+  <summary style="cursor:pointer;list-style:none;font-weight:800;font-size:15.5px;color:#ff9a3d;
+                  background:rgba(255,154,61,.12);border:1px solid rgba(255,154,61,.32);
+                  border-radius:12px;padding:11px 16px;user-select:none">
+    🎯 MCQ &amp; MTF decks <span id="nMcq" style="opacity:.65;font-weight:600"></span>
+  </summary>
+  <div style="margin-top:10px;background:rgba(0,0,0,.22);border-radius:12px;padding:10px 12px">
+    <div class="deck-tabs" id="mcqTabs"></div>
+  </div>
+</details>
     </details>
 
 </aside>
