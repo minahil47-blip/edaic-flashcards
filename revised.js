@@ -57,12 +57,15 @@
       btns.push(b);
       return b;
     }
-    // One button under the title, one at the end of the note — above the
-    // "see also" line and the bottom "Back to flashcards" link.
-    var header = document.querySelector('header.top');
-    if (header) header.insertAdjacentElement('afterend', make());
+    // One button only, at the end of the note — you tick it once you have
+    // read the thing, so it belongs at the bottom.
+    //
+    // Anchor on the LAST "Back to flashcards" link, not the first: every note
+    // now carries one at the top as well, and matching the first would put
+    // the button above the title.
+    var links = document.querySelectorAll('.wrap > a.backlink');
     var end = document.querySelector('.wrap > p.src') ||
-              document.querySelector('.wrap > a.backlink') ||
+              links[links.length - 1] ||
               document.querySelector('.wrap > footer');
     if (end) end.insertAdjacentElement('beforebegin', make());
 
