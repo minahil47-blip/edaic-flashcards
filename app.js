@@ -18,6 +18,16 @@
   // Card number to land on when the app reopens; read once at startup.
   let pendingIdx = 0;
 
+  // ---- list runs ----------------------------------------------------------
+  // Normally the app plays one deck. A LIST RUN plays a sequence drawn from
+  // many decks — "Mix all decks", or the "Needs work" queue — so every card
+  // has to carry its own deck with it, for colours, name and subtitle.
+  // runMode is null during ordinary single-deck browsing.
+  let runMode  = null;   // null | 'mix' | 'needs'
+  let runSeed  = 0;      // mix runs are seeded, so one can be repeated exactly
+  let runDecks = [];     // runDecks[i] is the deck filtered[i] came from
+  let pendingRun = null; // a run restored from storage, started after load
+
   const el = (sel) => document.querySelector(sel);
   const sceneEl = el('.scene');
   const faceEls = document.querySelectorAll('.face');
@@ -31,6 +41,7 @@
   const tagFrontEl = el('#tagFront');
   const tagBackEl = el('#tagBack');
   const jumpInput = el('#jumpInput');
+  const deckLabelEl = el('#deckLabel');
 
   // ---- picking up where you left off --------------------------------------
   // Cards sit in a FIXED order — there is no shuffle — so "Card 7 of 50" is
@@ -41,9 +52,10 @@
 
   function savePosition() {
     try {
-      localStorage.setItem(POS_KEY, JSON.stringify({
-        deck: DECKS[deckIndex].id, cat: activeCat, idx: idx, at: Date.now()
-      }));
+      const state = runMode
+        ? { run: runMode, seed: runSeed, idx: idx, at: Date.now() }
+        : { deck: DECKS[deckIndex].id, cat: activeCat, idx: idx, at: Date.now() };
+      localStorage.setItem(POS_KEY, JSON.stringify(state));
     } catch (e) { /* storage blocked */ }
   }
 
@@ -51,6 +63,14 @@
     let saved = null;
     try { saved = JSON.parse(localStorage.getItem(POS_KEY) || 'null'); } catch (e) { return; }
     if (!saved) return;
+
+    // A run is rebuilt rather than looked up: 'mix' regenerates from its seed,
+    // 'needs' from whatever is in the queue now, which may have changed.
+    if (saved.run === 'mix' || saved.run === 'needs') {
+      pendingRun = { mode: saved.run, seed: saved.seed || 0, idx: Math.max(0, parseInt(saved.idx, 10) || 0) };
+      return;
+    }
+
     const i = DECKS.findIndex(d => d.id === saved.deck);
     if (i < 0) return;                       // that deck is no longer on the site
     deckIndex = i;
@@ -78,7 +98,7 @@
       b.className = 'deck-tab' + (i === deckIndex ? ' active' : '');
       b.dataset.deckId = deck.id;
       b.textContent = (deck.emoji ? deck.emoji + ' ' : '') + deck.title;
-      b.onclick = () => { deckIndex = i; activeCat = "All"; loadDeck(); buildDeckTabs(); };
+      b.onclick = () => { runMode = null; deckIndex = i; activeCat = "All"; loadDeck(); buildDeckTabs(); };
       deckTabsEl.appendChild(b);
     });
   }
@@ -119,10 +139,25 @@
       return;
     }
     const item = filtered[order[idx]];
+
+    // In a run the deck changes from card to card, so the colours, the name
+    // above the card and the subtitle all have to follow the card.
+    if (runMode) {
+      const d = runDecks[order[idx]];
+      if (d) {
+        applyDeckColors(d);
+        if (deckLabelEl) deckLabelEl.textContent = (d.emoji ? d.emoji + ' ' : '') + d.title;
+        if (deckSubtitleEl) deckSubtitleEl.textContent = d.subtitle || '';
+      }
+    }
+
     renderCard(item);
     tagFrontEl.textContent = item.cat;
     tagBackEl.textContent = item.cat;
-    progressEl.textContent = `${item.opts ? 'Question' : 'Card'} ${idx + 1} of ${filtered.length}`;
+    const noun = item.opts ? 'Question' : 'Card';
+    progressEl.textContent = runMode
+      ? `${runMode === 'mix' ? 'Mix #' + runSeed : 'Needs work'} · ${noun.toLowerCase()} ${idx + 1} of ${filtered.length}`
+      : `${noun} ${idx + 1} of ${filtered.length}`;
     if (jumpInput) {
       jumpInput.max = filtered.length;
       jumpInput.placeholder = String(idx + 1);
@@ -172,6 +207,7 @@
   }
 
   function loadDeck() {
+    runMode = null;
     const deck = DECKS[deckIndex];
     applyDeckColors(deck);
     deckSubtitleEl.textContent = deck.subtitle || "";
@@ -220,10 +256,95 @@
   // goTo(deckIndex, cardIndex) switches deck, clears the category filter and
   // lands on that exact card, unflipped. cardIndex is the index within
   // deck.cards, which with activeCat "All" is also the index within `filtered`.
+  // Mulberry32: a tiny seeded generator, so "Mix #4821" deals the same cards
+  // in the same order on every device. Card order is otherwise fixed site-wide
+  // (two people revise together by calling out card numbers), and a seeded mix
+  // keeps that possible while still interleaving decks.
+  function rng(seed) {
+    let a = seed >>> 0;
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  // Play an explicit list of cards. `list` is [{deck, card}] with real objects,
+  // so a card that has since been edited or removed simply never appears.
+  function runList(mode, list, seed, startIdx) {
+    if (!list.length) return false;
+    runMode = mode;
+    runSeed = seed || 0;
+    runDecks = list.map(x => x.deck);
+    filtered = list.map(x => x.card);
+    order = filtered.map((_, i) => i);
+    idx = Math.min(Math.max(0, startIdx || 0), filtered.length - 1);
+    activeCat = 'All';
+    if (chipsEl) chipsEl.innerHTML = '';
+    // No single deck is active any more, so clear the tab highlight — otherwise
+    // the sidebar keeps claiming you are in whichever deck you last opened.
+    document.querySelectorAll('.deck-tab.active').forEach(b => b.classList.remove('active'));
+    showCard();
+    return true;
+  }
+
+  function everyCard() {
+    const out = [];
+    DECKS.forEach(deck => deck.cards.forEach(card => out.push({ deck: deck, card: card })));
+    return out;
+  }
+
   window.EDAIC = {
     get decks() { return DECKS; },
+    get runMode() { return runMode; },
+    get runSeed() { return runSeed; },
+
+    // A shuffled run across every deck. Pass a seed to replay an exact mix.
+    startMix: function (seed, startIdx) {
+      const s = seed || (Math.floor(Math.random() * 9000) + 1000);
+      const all = everyCard();
+      const rand = rng(s);
+      for (let i = all.length - 1; i > 0; i--) {     // Fisher-Yates
+        const j = Math.floor(rand() * (i + 1));
+        const t = all[i]; all[i] = all[j]; all[j] = t;
+      }
+      return runList('mix', all, s, startIdx);
+    },
+
+    // The cards marked "Not yet". `keys` are "deckId:cardIndex" strings.
+    startNeedsWork: function (keys, startIdx) {
+      const list = [];
+      keys.forEach(k => {
+        const at = k.lastIndexOf(':');
+        const deck = DECKS.find(d => d.id === k.slice(0, at));
+        const card = deck && deck.cards[parseInt(k.slice(at + 1), 10)];
+        if (card) list.push({ deck: deck, card: card });
+      });
+      return runList('needs', list, 0, startIdx);
+    },
+
+    // Identify the card on screen, so it can be put in or out of the queue.
+    currentKey: function () {
+      if (!filtered.length) return null;
+      const pos = order[idx];
+      const deck = runMode ? runDecks[pos] : DECKS[deckIndex];
+      if (!deck) return null;
+      const i = deck.cards.indexOf(filtered[pos]);
+      return i < 0 ? null : deck.id + ':' + i;
+    },
+
+    currentDeckTitle: function () {
+      const pos = filtered.length ? order[idx] : 0;
+      const deck = runMode ? runDecks[pos] : DECKS[deckIndex];
+      return deck ? (deck.emoji ? deck.emoji + ' ' : '') + deck.title : '';
+    },
+
+    cardCount: function () { return filtered.length; },
+    cardNumber: function () { return filtered.length ? idx + 1 : 0; },
     goTo: function (di, cardIndex) {
       if (di < 0 || di >= DECKS.length) return;
+      runMode = null;
       deckIndex = di;
       activeCat = "All";
       loadDeck();
@@ -236,4 +357,14 @@
   restorePosition();
   buildDeckTabs();
   loadDeck();
+
+  // A run restored from storage starts once the decks are built. 'needs' is
+  // handed its queue by study.js, which owns that list, so only 'mix' can be
+  // revived here; study.js revives the other.
+  if (pendingRun && pendingRun.mode === 'mix') {
+    window.EDAIC.startMix(pendingRun.seed, pendingRun.idx);
+    pendingRun = null;
+  }
+  window.EDAIC.pendingRun = pendingRun;
+  document.dispatchEvent(new CustomEvent('edaic:ready'));
 })();
