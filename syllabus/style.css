@@ -81,17 +81,7 @@ thead th{
   color:var(--muted);border-bottom:2px solid var(--line);white-space:nowrap;
 }
 tbody th{font-weight:700;width:38%}
-td.st{width:86px;white-space:nowrap}
 tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
-
-/* ---- status pills ---- */
-.cov{
-  display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.4px;
-  border-radius:5px;padding:3px 8px;color:#fff;white-space:nowrap;
-}
-.cov.have{background:var(--have)}
-.cov.part{background:var(--part)}
-.cov.gap{background:var(--gap)}
 
 /* ---- callouts ---- */
 .note{
@@ -103,10 +93,6 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 .note h4{margin:0 0 7px;font-size:14.5px;font-weight:800}
 .note ul{margin:0;padding-left:20px}
 .note li{margin:5px 0}
-
-/* ---- key/legend ---- */
-.key{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0 0;font-size:13px;color:var(--muted)}
-.key span.cov{margin-right:6px}
 
 /* ---- priority list ---- */
 ol.prio{counter-reset:p;list-style:none;padding:0;margin:0}
@@ -132,16 +118,6 @@ ol.prio span{color:var(--muted);font-size:14px}
 .dom ul{margin:8px 0 0;padding-left:20px;font-size:14.5px}
 .dom ul ul{font-size:14px;color:var(--muted);margin:4px 0 8px}
 .dom li{margin:4px 0}
-
-/* ---- stats strip ---- */
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
-.stat{
-  flex:1 1 150px;background:var(--panel);border:1px solid var(--line);
-  border-radius:12px;padding:14px 16px;
-}
-.stat b{display:block;font-size:26px;font-family:'Bricolage Grotesque',sans-serif;line-height:1}
-.stat span{font-size:12.5px;color:var(--muted);font-weight:600}
-.stat.have b{color:var(--have)} .stat.part b{color:var(--part)} .stat.gap b{color:var(--gap)}
 
 footer{color:var(--muted);font-size:13px;text-align:center;padding:28px 18px 0;max-width:900px;margin:0 auto}
 footer a{color:var(--accent)}

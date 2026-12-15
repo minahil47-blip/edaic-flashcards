@@ -7,7 +7,7 @@
  * which is what makes a new deck or note actually reach people who already
  * installed the app.
  */
-const CACHE = 'edaic-v37';
+const CACHE = 'edaic-v38';
 
 const PRECACHE = [
   './',
