@@ -109,41 +109,6 @@ footer{color:var(--soft);font-size:13px;text-align:center;padding-top:6px}
   .backlink{display:none}
 }
 
-/* ---- Marker for content added to close syllabus gaps ---- */
-.newflag{
-  display:flex;align-items:center;gap:10px;
-  background:#FFF4E0;border:1px solid #E8B84B;border-left:5px solid #E8B84B;
-  border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:14px;color:#6B4E10;
-}
-.newflag b{background:#E8B84B;color:#3D2C05;border-radius:5px;padding:1px 8px;font-size:12px;letter-spacing:.4px}
-@media print{.newflag{display:none}}
-
-/* Second-batch banner — notes built from the 10 Sept 2026 handwritten upload.
-   Teal, deliberately distinct from the amber .newflag used for syllabus gaps. */
-.newflag.batch2{
-  background:#E6F7F2;border-color:#0E7A66;border-left-color:#0E7A66;color:#0A4E41;
-}
-.newflag.batch2 b{background:#0E7A66;color:#E6F7F2}
-
-/* Third-batch banner — notes built from the 13 Sept 2026 handwritten upload.
-   Blue, distinct from amber (syllabus gaps) and teal (10 Sept). */
-.newflag.batch3{
-  background:#EAF1FB;border-color:#1B5FA8;border-left-color:#1B5FA8;color:#0F3A6B;
-}
-.newflag.batch3 b{background:#1B5FA8;color:#EAF1FB}
-
-/* Fourth-batch banner — notes built from the 14 Sept 2026 handwritten upload. Purple. */
-.newflag.batch4{
-  background:#F4ECFA;border-color:#7A3B9E;border-left-color:#7A3B9E;color:#4A2163;
-}
-.newflag.batch4 b{background:#7A3B9E;color:#F4ECFA}
-
 /* Dark panel for diagrams drawn in light colours (the original dark-theme SVGs). */
 .plot.dark{background:#1F1A33}
 
-/* Fifth-batch banner — the written notes for decks 33-43, 25 Nov 2026.
-   Crimson, distinct from amber (syllabus gaps), teal (10 Sept), blue (13 Sept) and purple (14 Sept). */
-.newflag.batch5{
-  background:#FDEFF3;border-color:#A8123E;border-left-color:#A8123E;color:#6E0C29;
-}
-.newflag.batch5 b{background:#A8123E;color:#FDEFF3}

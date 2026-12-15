@@ -26,7 +26,7 @@
   var noteId = location.pathname.split(/[?#]/)[0].split('/').pop().replace(/\.html$/, '');
   var root = document.querySelector('.wrap') || document.body;
   // Never annotate inside diagrams, controls, banners or the page chrome.
-  var SKIP = 'svg, script, style, button, input, textarea, footer, .backlink, .newflag, .hl-ui, .rp-btn';
+  var SKIP = 'svg, script, style, button, input, textarea, footer, .backlink, .hl-ui, .rp-btn';
 
   // ------------------------------------------------------------- storage
   function readKey(k) {
