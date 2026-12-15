@@ -22,7 +22,7 @@
 <div class="wrap">
 
   <nav class="tabs">
-    <a href="index.html">Coverage audit</a>
+    <a href="index.html">The syllabus</a>
     <a href="etr-reference.html">Full ETR reference</a>
     <a class="here" href="exam-format.html">Format &amp; sources</a>
     <a href="../index.html">↗ Flashcards app</a>
@@ -66,7 +66,7 @@
       <h4>One caveat on the ETR</h4>
       <ul>
         <li>The 2018 update explicitly <b>removed</b> the basic sciences from the listed content, calling them "understood as a prerequisite and requirement" from undergraduate study.</li>
-        <li><b>Paper A tests them hardest.</b> Treating the ETR as a complete Part I syllabus would leave the largest single area unrevised. That is why the coverage audit adds a separate Paper A section.</li>
+        <li><b>Paper A tests them hardest.</b> Treating the ETR as a complete Part I syllabus would leave the largest single area unrevised. That is why the syllabus map adds a separate Paper A section.</li>
       </ul>
     </div>
   </section>
@@ -92,8 +92,8 @@
       <ul>
         <li>The ETR PDF would not yield text through ordinary fetching, so a local extractor was built (<code>pdf2txt.ps1</code>, PdfPig) and all 43 pages were converted. The raw output is committed at <code>research/etr-2018-extracted.txt</code> so every claim here is checkable.</li>
         <li>Knowledge competencies were separated from clinical skills and attitudes. Only knowledge is reproduced, since that is what a written paper can test.</li>
-        <li>Each ETR item was then matched against the 63 notes and 32 decks in the flashcards app and marked HAVE, PART or GAP.</li>
-        <li><b>PART</b> is used deliberately rather than generously: a topic covered only by flashcards, or mentioned inside a note about something else, is not the same as having revision material for it.</li>
+        <li>Each ETR item was then matched against the notes and decks in the flashcards app, so every domain points at the material covering it.</li>
+        <li>A topic counted as covered only where it has a note of its own. Flashcards alone, or a mention inside a note about something else, was not treated as coverage.</li>
       </ul>
     </div>
     <div class="note warn">
@@ -101,7 +101,7 @@
       <ul>
         <li><b>No question bank content was accessed, copied or reproduced</b> — not stems, not answers, not explanations, not their private topic taxonomy.</li>
         <li>No account was logged into. Only public pages and public PDFs were read.</li>
-        <li>This module is a <b>map of a published syllabus</b>, plus an audit of one person's own revision material against it. Nothing here is anyone else's work product.</li>
+        <li>This module is a <b>map of a published syllabus</b>, matched against this site's own revision material. Nothing here is anyone else's work product.</li>
       </ul>
     </div>
   </section>
@@ -110,7 +110,7 @@
     <h2>Repository</h2>
     <div class="note">
       <ul>
-        <li><code>index.html</code> — the coverage audit and priority list</li>
+        <li><code>index.html</code> — the 16 domains and the revision priority list</li>
         <li><code>etr-reference.html</code> — all 16 domains, knowledge items as written</li>
         <li><code>exam-format.html</code> — this page</li>
         <li><code>research/etr-2018-extracted.txt</code> — raw extracted source text, 600 lines</li>
