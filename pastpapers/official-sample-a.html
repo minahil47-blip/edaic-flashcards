@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Official sample Paper A — EDAIC Part I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../notes/notes.css">
+<style>
+.pp-toolbar{position:sticky;top:0;z-index:20;background:var(--page);padding:10px 0 12px;
+  margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+  border-bottom:1px solid var(--hair)}
+.pp-btn{appearance:none;border:0;cursor:pointer;font-family:inherit;font-weight:700;
+  font-size:13.5px;border-radius:9px;padding:9px 14px;background:var(--trace);color:#fff}
+.pp-btn.sec{background:#E4EAE5;color:var(--trace)}
+.pp-btn:hover{filter:brightness(1.1)}
+.pp-prog{margin-left:auto;font-size:13px;color:var(--soft);font-weight:600}
+.ppq{border-top:1px solid var(--hair);padding:15px 0 6px}
+.ppq:first-of-type{border-top:0;padding-top:2px}
+.ppq-h{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;
+  font-size:17px;line-height:1.32;letter-spacing:-.01em;margin:0 0 9px}
+.ppn{display:inline-block;min-width:26px;text-align:center;background:var(--trace);
+  color:#fff;border-radius:7px;font-size:13px;font-weight:800;padding:2px 6px;
+  margin-right:8px;vertical-align:2px}
+.ppl{list-style:none;margin:0;padding:0}
+.ppl>li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;
+  border-bottom:1px solid #EDF1ED;font-size:14.8px}
+.ppl>li:last-child{border-bottom:0}
+.ppl .ol{flex:0 0 auto;font-weight:800;color:var(--soft);width:16px;font-size:13.5px;padding-top:2px}
+.ppl .txt{flex:1 1 auto;min-width:0}
+.ans{flex:0 0 auto;display:inline-block;width:26px;height:26px;line-height:26px;
+  text-align:center;border-radius:7px;font-weight:800;font-size:14px;color:#fff;
+  font-family:"Bricolage Grotesque",sans-serif}
+.ans.t{background:var(--green)}
+.ans.f{background:var(--crimson)}
+body.hide-ans .ans{background:#DCE2DC;color:#DCE2DC}
+body.hide-ans .ppq.shown .ans.t{background:var(--green);color:#fff}
+body.hide-ans .ppq.shown .ans.f{background:var(--crimson);color:#fff}
+.rv{appearance:none;border:0;background:none;cursor:pointer;font:inherit;
+  font-size:12.5px;font-weight:700;color:var(--blue);padding:6px 0 0}
+body:not(.hide-ans) .rv{display:none}
+.tally{font-size:12.5px;color:var(--soft);margin-top:6px}
+</style>
+</head>
+<body class="hide-ans">
+<div class="wrap">
+
+  <a class="backlink" href="index.html">← All past papers</a>
+
+  <div class="newflag batch5"><b>NEW · NOT YET REVIEWED</b> Added 8 December 2026. This is the sample paper ESAIC publishes itself, with its own answer key — the only fully authoritative key in this section.</div>
+
+  <header class="top">
+    <h1>Official sample paper A</h1>
+    <p>Sixty Type&nbsp;A multiple-true/false stems, three hundred statements, every one with the <b>published</b> answer. Answers start hidden — work the paper, then reveal.</p>
+  </header>
+
+  <section class="card">
+    <h2 class="kicker">Paper A</h2>
+    <p class="sub">Each statement is marked true or false <b>independently</b>: there is no single best answer and any number from nought to five may be true. <b>The key is ESAIC's own</b>, taken from the answer sheet published with the paper, not worked out here — so where it looks surprising, it is still the key.</p>
+    <div class="note hook">
+      <h3>How to use it</h3>
+      <ul>
+        <li><b>Answer every statement before revealing anything.</b> The count of true statements is shown under each question, which is itself a hint — cover it if you want a clean run.</li>
+        <li><b>Mark each statement, not each question.</b> Scoring is per statement, so partial knowledge earns marks and the habit of looking for "the answer" costs them.</li>
+        <li><b>Paper A is basic science, Paper B is clinical.</b> Both are an hour for sixty stems — about a minute each, which is the real constraint.</li>
+      </ul>
+    </div>
+    <div class="pp-toolbar">
+      <button class="pp-btn" id="toggleAll" type="button">Show all answers</button>
+      <button class="pp-btn sec" id="hideAll" type="button">Hide all</button>
+      <a class="pp-btn sec" href="official-sample-b.html">Paper B ▸</a>
+      <span class="pp-prog" id="prog"></span>
+    </div>
+  </section>
+
+  <section class="card">
+
+  <div class="ppq" id="q1">
+    <p class="ppq-h"><span class="ppn">1</span>Inadequate tissue oxygenation may occur, in spite of a normal PaO<sub>2</sub>, in the presence of</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">anaemia</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">a shift to the left of the oxyhemoglobin dissociation curve</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">low cardiac output</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">local vasoconstriction</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">metabolic alkalosis</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q2">
+    <p class="ppq-h"><span class="ppn">2</span>Which of the following statements are true?</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">the carotid bodies are sensitive to arterial blood pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">hypotension produces increased baroreceptor discharge</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">increased plasma renin activity stimulates aldosterone production</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">posture influences aldosterone production</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">antidiuretic hormone secretion is increased in systemic hypotension</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q3">
+    <p class="ppq-h"><span class="ppn">3</span>The elastic tissue within the arterial system</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">allows transitory storage of the major part of the stroke volume during the ejection phase</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">contributes to the onward flow of blood during ventricular diastole</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">minimises the effects of intrathoracic pressure upon aortic pressure</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">contributes to conversion from intermittent to continuous blood flow</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">maintains coronary perfusion</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q4">
+    <p class="ppq-h"><span class="ppn">4</span>During sustained severe exercise the</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">oxygen saturation of mixed venous blood remains above 70 per cent</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">minute volume of ventilation may reach 130 litres</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">pulmonary vascular resistance falls</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">cardiac output may reach 50 litres/min</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">core temperature may reach 40°C</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q5">
+    <p class="ppq-h"><span class="ppn">5</span>Ventricular dP/dt is increased by an increase in</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">after-load</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">pre-load</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">myocardial contractility</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">ionized calcium concentration</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">heart rate</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q6">
+    <p class="ppq-h"><span class="ppn">6</span>In the normal pulmonary vascular bed</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">the mean arterial pressure is half the mean aortic pressure</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">the vascular resistance is lower than the systemic vascular resistance</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">50% of the total blood volume is present at rest</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">the wedge pressure equals the capillary pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">hypoxia causes dilation of vessels</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q7">
+    <p class="ppq-h"><span class="ppn">7</span>Intra-pleural pressure is</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">subatmospheric</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">related to mid-oesophageal pressure</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">changing throughout the ventilatory cycle</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">equal throughout the pleural space</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">increased by coughing</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q8">
+    <p class="ppq-h"><span class="ppn">8</span>Closing capacity</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">normally exceeds residual volume</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">decreases in the supine position</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">is the sum of closing volume and residual volume</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">decreases with age</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">is normally less than functional residual capacity</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q9">
+    <p class="ppq-h"><span class="ppn">9</span>Intrapulmonary shunts increase</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">mixed venous oxygen tension</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">arterial oxygen saturation</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">when pulmonary blood flow is partially obstructed</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">in the presence of atelectasis</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">with severe fluid overload</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q10">
+    <p class="ppq-h"><span class="ppn">10</span>The symbol P50 refers to the</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">partial pressure of oxygen at 50 mmHg (6.7 kPa)</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">PaO<sub>2</sub> at which the oxygen content is 50 mI/100 ml blood</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">percentage saturation of hemoglobin at a PaO<sub>2</sub> of 50 mmHg (6.7kPa)</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">oxygen content of plasma at a PaO<sub>2</sub> of 50 mmHg (6.7kPa)</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">PO2 at which the hemoglobin is 50% saturated</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q11">
+    <p class="ppq-h"><span class="ppn">11</span>Pituitary feedback mechanism regulates secretion of</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">ACTH</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">adrenaline</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">cortisol</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">insulin</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">thyroxine</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q12">
+    <p class="ppq-h"><span class="ppn">12</span>Cerebrospinal fluid</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">production in an adult is 150 ml/24 h</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">is mainly reabsorbed in the lateral ventricles</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">does not accurately reflect acute changes in base excess in arterial blood</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">is virtually free of glucose</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">specific gravity (relative density) is 1015-1020</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q13">
+    <p class="ppq-h"><span class="ppn">13</span>The transmitter substances in all the ganglia of the autonomic nervous system include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">acetylcholine</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">noradrenaline</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">5-hydroxytryptamine</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">butyrylcholine</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">dopamine</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q14">
+    <p class="ppq-h"><span class="ppn">14</span>Inulin</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">is totally removed from blood passing through the kidney</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">is not reabsorbed by the renal tubules</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">is secreted by renal tubular cells</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">is metabolised by renal tubular cells</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">has a concentration in glomerular filtrate which is the same as that in plasma</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q15">
+    <p class="ppq-h"><span class="ppn">15</span>Concerning water excretion</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">the ascending limb of the Loop of Henle is impermeable to water</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">chloride reabsorption from the Loop of Henle occurs passively</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">under conditions of maximum antidiuresis, 5% of water reabsorption occurs in the distal tubule</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">the maximun medullary osmolality is 800 mosmols/L</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">dehydration induces aldosterone production</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q16">
+    <p class="ppq-h"><span class="ppn">16</span>The anion gap</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">is normally l2mmol/L</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">increases in lactic acidosis</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">s decreased in aspirin poisoning</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">decreases in diabetic ketoacidosis</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">is increased in renal failure</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q17">
+    <p class="ppq-h"><span class="ppn">17</span>Concerning carbonic acid and bicarbonate in the blood</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">at pH 7.4, the ratio of bicarbonate to carbonic acid is 20 to 1</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">the buffer system depends upon carbonic anhydrase</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">the hydrogen ion formed by carbonic acid is buffered by reduced haemoglobin</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">the Henderson-Hasselbalch equation describes the buffer equilibrium</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">extracellular buffering of excess hydrogen ions occurs instantaneously</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q18">
+    <p class="ppq-h"><span class="ppn">18</span>Cytochrome P450</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">is an enzyme which regulates the speed of oxygen release from haemoglobin</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">is present in sympathetic nerve endings</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">participates in the metabolism of noradrenaline</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">is a terminal oxidase important in biotransformation of drugs</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">is a potent enzyme inducer</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q19">
+    <p class="ppq-h"><span class="ppn">19</span>In the movement of fluids and dissolved molecules</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">diffusion is proportional to the permeability of the membrane</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">a non-diffusible anion will slow transfer of a diffusible cation</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">the trans-membrane potential depends upon the presence of non-diffusible ions</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">the osmotic pressure is necessary to prevent ionic migration</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">filtration is hydrostatic pressure dependent</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q20">
+    <p class="ppq-h"><span class="ppn">20</span>The stomach</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">is responsible for the absorption of approximately 25% of the ingested protein</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">secretes vitamin B12</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">acidity depends upon the activity of carbonic anhydrase in its parietal cells</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">decreases its motility when fat enters the intestine</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">is capable of large changes in capacity with small changes in pressure</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q21">
+    <p class="ppq-h"><span class="ppn">21</span>Labetalol</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">can cause postural hypotension</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">reduces heart rate</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">has an elimination half-life of 24 hours</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">is a more potent alpha than beta adrenoceptor blocker</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">may cause bronchoconstriction</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q22">
+    <p class="ppq-h"><span class="ppn">22</span>Beta adrenoceptor stimulant drugs can cause</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">hyperglycaemia</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">hypokalaemia</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">increased gastrointestinal motility</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">skeletal muscle tremor</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">increased contractility of the pregnant uterus</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q23">
+    <p class="ppq-h"><span class="ppn">23</span>Reliable early signs of cyanide toxicity due to sodium nitroprusside infusion include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">progressive metabolic acidosis</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">abnormal electroencephalographic changes</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">increased mixed venous oxygen tension</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">constant response to low dose infusion of sodium nitroprusside</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">a decrease in haemoglobin saturation</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q24">
+    <p class="ppq-h"><span class="ppn">24</span>Effects of atropine instillation in the normal eye include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">paralysis of the sphincter pupillae muscle</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">paralysis of the ciliary muscle</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">increase in intra-ocular pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">enophthalmos</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">photophobia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q25">
+    <p class="ppq-h"><span class="ppn">25</span>Intracranial blood volume is increased by</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">halothane</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">vecuronium</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">thiopentone</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">nitroglycerine</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">ketamine</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q26">
+    <p class="ppq-h"><span class="ppn">26</span>Tinnitus may be caused by</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">codeine</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">aspirin</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">cocaine</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">lidocaine (lignocaine)</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">gentamycin</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q27">
+    <p class="ppq-h"><span class="ppn">27</span>Cerebral oxygen consumption is significantly decreased by</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">propofol</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">thiopentone</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">nimodipine</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">nitrous oxide</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">fentanyl</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q28">
+    <p class="ppq-h"><span class="ppn">28</span>Uptake of an inhalational anaesthetic from the alveoli to the blood is influenced by the</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">blood/gas partition coefficient of the agent</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">alveolar ventilation</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">cardiac output</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">ventilation/perfusion ratio in the lung</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">partial pressure gradient across the alveolar capillary membrane</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q29">
+    <p class="ppq-h"><span class="ppn">29</span>Prolonged exposure to nitrous oxide</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">inactivates vitamin B12</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">interferes with methionine metabolism</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">interferes with folate metabolism</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">impairs desoxyribonucleic acid (DNA) synthesis</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">produces megaloblastic haemopoesis</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q30">
+    <p class="ppq-h"><span class="ppn">30</span>Inhalational anaesthetic agents with a blood/gas partition coefficient of less than 2.6 include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">sevoflurane</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">isoflurane</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">desflurane</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">halothane</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">diethyl ether</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q31">
+    <p class="ppq-h"><span class="ppn">31</span>Anaphylaxis to intravenous anaesthetics</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">is prevented by antihistamine premedication</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">is characterised by profound hypotension</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">only occurs with prior exposure</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">is associated with elevated serum tryptase concentrations</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">is dose related</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q32">
+    <p class="ppq-h"><span class="ppn">32</span>Ketamine</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">sensitises the myocardium to adrenaline</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">is a butyrophenone derivative</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">is poorly soluble in water</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">causes bronchoconstriction</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">has a marked chronotropic effect</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q33">
+    <p class="ppq-h"><span class="ppn">33</span>Concerning propofol</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">it has a high clearance rate in excess of liver blood flow</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">extra-hepatic metabolism occurs to a significant extent</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">significant reduction in the volume of distribution occurs in elderly patients</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">it may induce burst suppression of EEG activity</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">clearance is 870-2140 mI/min</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q34">
+    <p class="ppq-h"><span class="ppn">34</span>Local anaesthetic agents primarily biotransformed in the liver include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">ropivacaine</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">prilocaine</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">lignocaine (lidocaine)</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">procaine</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">bupivacaine</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q35">
+    <p class="ppq-h"><span class="ppn">35</span>Toxic effects of amide local anaesthetics include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">myocardial depression</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">methaemoglobinemia</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">central nervous system depression</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">bronchospasm</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">convulsions</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q36">
+    <p class="ppq-h"><span class="ppn">36</span>Concerning pharmacokinetics:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">only non-ionised drugs will readily distribute into the lipid phase of membranes</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">propofol has a high clearance</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">for a given clearance, the elimination half life of a drug is directly proportional to the volume of distribution</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">drugs with a low extraction ratio are affected by hepatic blood flow</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">the clearance of lidocaine (lignocaine) approaches hepatic blood flow</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q37">
+    <p class="ppq-h"><span class="ppn">37</span>Recognised factors in the inactivation of mivacurium include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">glomerular filtration</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">protein binding</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">hepatic biotransformation</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">hydrolysis by plasma cholinesterase</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">blood pH</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q38">
+    <p class="ppq-h"><span class="ppn">38</span>Morphine may provoke</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">nausea and vomiting</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">bronchoconstriction</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">increased output of urine</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">constipation</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">constriction of the pupils</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q39">
+    <p class="ppq-h"><span class="ppn">39</span>Platelet aggregation is reduced by</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">acetylsalicylic acid</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">dipyridamole</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">tranexamic acid</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">ketorolac</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">dextran</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q40">
+    <p class="ppq-h"><span class="ppn">40</span>Sodium cromoglycate is</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">a bronchodilator</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">an antihistamine</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">a stabiliser of the mast cell membrane</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">a cardiac stimulant</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">effective in acute asthma</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q41">
+    <p class="ppq-h"><span class="ppn">41</span>Concerning diffusion:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">rate of diffusion is proportional to concentration gradient</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">at cellular level, carbon dioxide equilibration takes place in less than 0.1s</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">the diffusion rate of most volatile anaesthetics is similar to carbon dioxide</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">carbon monoxide is used in the measurement of pulmonary diffusing capacity</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">the rate of diffusion of a substance is directly proportional to its molecular size</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q42">
+    <p class="ppq-h"><span class="ppn">42</span>Surface tension</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">is greater in small than in large alveoli</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">arises from the cohesive forces between the molecules of a liquid</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">increases as lung volume decreases</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">is decreased by surfactant</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">of alveolar lining fluid is higher than that of water</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q43">
+    <p class="ppq-h"><span class="ppn">43</span>Successful countershock for ventricular fibrillation requires</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">energy levels of 200 to 360 joules</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">ECG monitoring</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">simultaneous depolarisation of all myocardial fibres</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">synchronized DC countershock</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">prior administration of adrenaline</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q44">
+    <p class="ppq-h"><span class="ppn">44</span>Concerning high frequency jet ventilation</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">minute volume ventilation is independent of the entrained gas</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">an increase in l/E ratio increases the lung volume</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">a decrease in driving pressure causes a decrease in PaCO<sub>2</sub></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">it is contraindicated in patients with broncho-pleural fistula</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">CO<sub>2</sub> elimination is improved by increasing the frequency</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q45">
+    <p class="ppq-h"><span class="ppn">45</span>The reaction of carbon dioxide with soda lime includes the</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">formation of sodium carbonate</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">formation of calcium carbonate</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">release of heat</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">release of water</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">production of carbon monoxide</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q46">
+    <p class="ppq-h"><span class="ppn">46</span>Poiseuille's law states that flow rate is proportional to the</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">square of the radius of the tube</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">length of the tube</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">density of the fluid</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">viscosity of the fluid</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">pressure gradient</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q47">
+    <p class="ppq-h"><span class="ppn">47</span>Concerning the pneumotachograph:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">it measures pressure change across a resistance</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">its accuracy does not require laminar gas flow</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">it is not suitable for accurate breath-by-breath measurement</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">its accuracy is affected by temperature change</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">changes in gas composition require recalibration</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q48">
+    <p class="ppq-h"><span class="ppn">48</span>Recognised methods of effectively reducing operating room concentrations of waste volatile anaesthetic gases include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">the use of a condenser humidifier</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">the use of low flow anaesthesia</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">piping waste gases to floor level</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">passing waste gases through activated charcoal</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">passive ducting to the external atmosphere</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q49">
+    <p class="ppq-h"><span class="ppn">49</span>Concerning heat loss during anaesthesia:</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">conduction is the most important phenomenon</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">convection is decreased when the air adjacent to the body is warm</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">radiation is decreased by aluminium foil blankets</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">respiration equals 30% of the total heat loss</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">sweating is decreased when the relative humidity increases</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q50">
+    <p class="ppq-h"><span class="ppn">50</span>The humidity of the atmosphere is measured by</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">determining the dew point</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">a wet and dry bulb thermometer</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">cooling a known volume of air</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">absorption of water by a hair</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">measuring barometric pressure</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q51">
+    <p class="ppq-h"><span class="ppn">51</span>Techniques for measuring blood flow include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">ultrasound</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">dye dilution</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">plethysmography</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">thermal dilution</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">electromagnetism</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q52">
+    <p class="ppq-h"><span class="ppn">52</span>Pressure in the superior vena cava is influenced by the</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">right ventricular performance</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">position of the patient</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">intra-abdominal pressure</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">mean airway pressure</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">competence of the tricuspid valve</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q53">
+    <p class="ppq-h"><span class="ppn">53</span>It is necessary to know the arterial PCO2 in order to measure</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">carbon dioxide output</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">physiological dead space</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">minute volume of ventilation</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">residual lung volume</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">functional residual capacity</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q54">
+    <p class="ppq-h"><span class="ppn">54</span>A pressure volume loop can measure</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">lung compliance</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">airway resistance</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">intra-pleural pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">functional residual capacity</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">closing volume</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q55">
+    <p class="ppq-h"><span class="ppn">55</span>Measurement of the relationship between intracranial pressure and volume assesses</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">the integrity of the blood-brain barrier</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">cerebral compliance</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">cerebral blood flow</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">cerebral metabolic rate</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">cerebral vascular diameter</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q56">
+    <p class="ppq-h"><span class="ppn">56</span>In a supine young adult with a residual volume of 1200 ml</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">closing volume will decrease with increasing age</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">closing volume will be approximately 1000 ml</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">closing capacity will be decreased by general anesthesia</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">closing capacity is approximately 1700 ml</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">total lung capacity is about 5000 ml</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q57">
+    <p class="ppq-h"><span class="ppn">57</span>Concerning manometers:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">pressure which supports a 10mm column of mercury will support a 13.6cm column of water</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">1 kPa is equal to a pressure of 7.5mm Hg</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">the two limbs of a fluid manometer must be of equal diameter</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">a mercury barometer used to measure atmospheric pressure is sealed with a vacuum above the surface of the liquid</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">aneroid gauges do not contain liquid</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q58">
+    <p class="ppq-h"><span class="ppn">58</span>Concerning the measurement of body fluid spaces:</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">indocyanine green is excreted unchanged in the urine</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">extracellular fluid volume is measured using deuterium</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">intracellular fluid volume is measured indirectly from extracellular volume and total body water</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">plasma volume is measured with iodine labelled serum albumin</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">chromium labelled red cells are used to measure blood volume</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q59">
+    <p class="ppq-h"><span class="ppn">59</span>The following can be used in the statistical analysis of the results of a clinical investigation</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">unpaired t-test</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">X2 (chi-squared) test</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">analysis of variance</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">sequential analysis</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">paired t-test</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q60">
+    <p class="ppq-h"><span class="ppn">60</span>Concerning the following statements:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">the null hypothesis states that the two treatments are equally effective</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">the significance level is a probability value that ensures that the outcome is clinically significant</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">the standard deviation is a measure of the central value of the sample</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">the standard error is used for the estimation of confidence intervals</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">blood pressure is measured on an ordinal scale</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  </section>
+
+  <p class="src">Source: the sample questions and answer sheet published by ESAIC for the EDAIC Part&nbsp;I / in-training assessment. Reproduced here as a practice paper; the explanatory framing is this app's.</p>
+  <a class="backlink" href="index.html">← All past papers</a>
+  <footer>High yield notes · EDAIC revision</footer>
+</div>
+
+<script>
+(function () {
+  var body = document.body;
+  var qs = Array.prototype.slice.call(document.querySelectorAll('.ppq'));
+  var prog = document.getElementById('prog');
+
+  function update() {
+    if (!body.classList.contains('hide-ans')) { prog.textContent = 'all answers shown'; return; }
+    var n = qs.filter(function (q) { return q.classList.contains('shown'); }).length;
+    prog.textContent = n + ' of ' + qs.length + ' revealed';
+  }
+
+  qs.forEach(function (q) {
+    var btn = q.querySelector('.rv');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      q.classList.toggle('shown');
+      btn.textContent = q.classList.contains('shown') ? 'Hide answers ▾' : 'Reveal answers ▸';
+      update();
+    });
+  });
+
+  document.getElementById('toggleAll').addEventListener('click', function () {
+    body.classList.remove('hide-ans');
+    update();
+  });
+  document.getElementById('hideAll').addEventListener('click', function () {
+    body.classList.add('hide-ans');
+    qs.forEach(function (q) {
+      q.classList.remove('shown');
+      var b = q.querySelector('.rv');
+      if (b) b.textContent = 'Reveal answers ▸';
+    });
+    update();
+  });
+
+  update();
+})();
+</script>
+<script src="../revised.js"></script>
+<script src="../highlights.js"></script>
+</body>
+</html>

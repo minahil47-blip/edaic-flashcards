@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2016 Paper A — EDAIC Part I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../notes/notes.css">
+<style>
+.pp-toolbar{position:sticky;top:0;z-index:20;background:var(--page);padding:10px 0 12px;
+  margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--hair)}
+.pp-btn{appearance:none;border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:13.5px;
+  border-radius:9px;padding:9px 14px;background:var(--trace);color:#fff;text-decoration:none;display:inline-block}
+.pp-btn.sec{background:#E4EAE5;color:var(--trace)}
+.pp-btn:hover{filter:brightness(1.1)}
+.pp-prog{margin-left:auto;font-size:13px;color:var(--soft);font-weight:600}
+.ppq{border-top:1px solid var(--hair);padding:15px 0 8px}
+.ppq:first-of-type{border-top:0;padding-top:2px}
+.ppq-h{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:17px;
+  line-height:1.32;letter-spacing:-.01em;margin:0 0 9px}
+.ppn{display:inline-block;min-width:26px;text-align:center;background:var(--trace);color:#fff;
+  border-radius:7px;font-size:13px;font-weight:800;padding:2px 6px;margin-right:8px;vertical-align:2px}
+.ppl{list-style:none;margin:0;padding:0}
+.ppl>li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;
+  border-bottom:1px solid #EDF1ED;font-size:14.8px}
+.ppl>li:last-child{border-bottom:0}
+.ppl .ol{flex:0 0 auto;font-weight:800;color:var(--soft);width:16px;font-size:13.5px;padding-top:1px}
+.ppl .txt{flex:1 1 auto;min-width:0}
+.ppl .st{display:block}
+.ppl .why{display:block;color:var(--soft);font-style:normal;font-size:13.9px;margin-top:4px}
+.ppl .why b{color:var(--ink)}
+.ans{flex:0 0 auto;display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;
+  border-radius:7px;font-weight:800;font-size:14px;color:#fff;font-family:"Bricolage Grotesque",sans-serif}
+.ans.t{background:var(--green)}
+.ans.f{background:var(--crimson)}
+.ans.amb{background:var(--amber)}
+body.hide-ans .ans{background:#DCE2DC;color:#DCE2DC}
+body.hide-ans .ppq:not(.shown) .why{display:none}
+body.hide-ans .ppq:not(.shown) .qnote{display:none}
+body.hide-ans .ppq.shown .ans.t{background:var(--green);color:#fff}
+body.hide-ans .ppq.shown .ans.f{background:var(--crimson);color:#fff}
+body.hide-ans .ppq.shown .ans.amb{background:var(--amber);color:#fff}
+.rv{appearance:none;border:0;background:none;cursor:pointer;font:inherit;font-size:12.5px;
+  font-weight:700;color:var(--blue);padding:7px 0 0}
+body:not(.hide-ans) .rv{display:none}
+.mark{flex:0 0 auto;display:flex;gap:4px;padding-top:1px}
+.mark button{appearance:none;border:1.5px solid var(--hair);background:#fff;cursor:pointer;
+  width:26px;height:26px;border-radius:7px;font:inherit;font-weight:800;font-size:12.5px;
+  color:var(--soft);line-height:1;padding:0}
+.mark button:hover{border-color:var(--soft)}
+.mark button.on[data-v="T"]{background:var(--green);border-color:var(--green);color:#fff}
+.mark button.on[data-v="F"]{background:var(--crimson);border-color:var(--crimson);color:#fff}
+.stemonly{font-size:13.6px;color:var(--soft);font-style:italic;margin:6px 0 0}
+.nokey{font-size:12.5px;color:var(--amber);font-weight:700;margin-top:6px}
+.pend{display:inline-block;background:#F1F4F1;color:#9AA8A0;border-radius:6px;font-size:11px;
+  font-weight:800;letter-spacing:.3px;padding:3px 7px;margin-left:6px;vertical-align:1px}
+</style>
+</head>
+<body class="hide-ans">
+<div class="wrap">
+
+  <a class="backlink" href="index.html">← All past papers</a>
+
+  <div class="newflag batch5"><b>NEW · NOT YET REVIEWED</b> Added 8 December 2026. The 2016 basic-science paper, transcribed in full, with every statement worked out.</div>
+
+  <header class="top">
+    <h1>2016 — Paper A</h1>
+    <p>The basic-science paper from the 2016 sitting, transcribed from the examination document. Forty stems, two hundred statements, each with a worked answer and the reasoning behind it.</p>
+  </header>
+
+  <section class="card">
+    <h2 class="kicker">Paper A · 2016</h2>
+    <p class="sub">Forty of the forty-five stems survive in the source document; <b>questions 31 to 35 are absent</b> because a page is missing from it. Numbering is kept as printed so it matches any other copy you meet.</p>
+    <div class="note hook">
+      <h3>Every statement on this paper has been worked out</h3>
+      <ul>
+        <li><b>No key was published for this paper</b>, so each verdict here is reasoned from standard physiology and pharmacology, with the reasoning shown. Treat it as a well-argued answer, not as an official one.</li>
+        <li><b>Answers start hidden.</b> Work the paper first, then reveal — question by question, or all at once from the bar above.</li>
+        <li><b>An amber <span class="ans amb">?</span> means the statement is genuinely ambiguous as written</b>, not that the answer is unknown. Those are worth reading even if you got the rest right.</li>
+      </ul>
+    </div>
+    
+    <div class="pp-toolbar">
+      <button class="pp-btn" id="toggleAll" type="button">Show all answers</button>
+      <button class="pp-btn sec" id="hideAll" type="button">Hide all</button>
+      <a class="pp-btn sec" href="paper-2016-b.html">Paper B ▸</a>
+      <span class="pp-prog" id="prog"></span>
+    </div>
+  </section>
+
+  <section class="card">
+
+  <div class="ppq" id="q1">
+    <p class="ppq-h"><span class="ppn">1</span>An increase of PaCO<sub>2</sub> from 5.3 kPa (40 mmHg) to 8 kPa (60 mmHg) is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Increased myocardial contractility</span><span class="why">In the intact subject, yes — but by an indirect route. The <b>direct</b> effect of carbon dioxide on myocardium is <b>depressant</b>; the sympathoadrenal response to hypercapnia overrides it, so contractility and cardiac output rise. In an isolated heart preparation the statement would be false.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Cutaneous vasoconstriction</span><span class="why">Carbon dioxide causes cutaneous <b>vasodilatation</b> — the flushed, warm, sweating patient is a classic sign of hypercapnia.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Splanchnic vasoconstriction</span><span class="why">Sympathetic outflow constricts the splanchnic and renal beds while the cerebral and cutaneous circulations dilate. Carbon dioxide redistributes blood rather than simply dilating everything.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Bradycardia</span><span class="why"><b>Tachycardia</b>, from sympathetic stimulation. Bradycardia appears only in severe hypercapnia with acidosis and myocardial depression, as a pre-terminal sign.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Pulmonary hypertension</span><span class="why">Hypercapnia and the acidosis accompanying it are pulmonary <b>vaso</b>constrictors — one of the few circulations that constricts rather than dilates in response to carbon dioxide.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>The hypercapnia pattern</h3>
+      <ul>
+        <li><b>Cardiovascular</b>: tachycardia, raised cardiac output, raised blood pressure, arrhythmias, warm flushed peripheries, bounding pulse.</li>
+        <li><b>Cerebral</b>: cerebral blood flow rises roughly <b>1–2 mL/100 g/min per mmHg</b> of PaCO₂ between about 3 and 10 kPa — the basis of hyperventilation to reduce intracranial pressure.</li>
+        <li><b>Respiratory</b>: ventilatory drive rises steeply, until narcosis supervenes above about 12 kPa.</li>
+        <li><b>Other</b>: right shift of the oxyhaemoglobin curve, hyperkalaemia, and a raised catecholamine level.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q2">
+    <p class="ppq-h"><span class="ppn">2</span>The oxygen consumption of the heart</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">is related to coronary blood flow</span><span class="why">Closely. Myocardial oxygen extraction is already near-maximal at rest — about 70%, against 25% for the body as a whole — so almost any increase in demand must be met by an increase in <b>coronary flow</b> rather than extraction.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">is greater during isotonic than isovolumetric contraction</span><span class="why">The other way round. <b>Pressure work costs far more oxygen than volume work.</b> Isovolumetric (pressure-generating) contraction is the expensive phase, which is why aortic stenosis and hypertension are so much more ischaemia-provoking than regurgitation.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">is normally 250 ml/min in resting man</span><span class="why">250 mL/min is <b>whole-body</b> oxygen consumption. The heart uses roughly <b>25–30 mL/min</b> at rest — about a tenth of it, on 5% of the cardiac output.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">is increased during shivering</span><span class="why">Shivering can treble or quadruple whole-body oxygen consumption; cardiac output rises to match, and myocardial work and oxygen consumption rise with it. This is why shivering is dangerous in a patient with coronary disease.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">can increase more than five-fold during exercise</span><span class="why">Coronary blood flow and myocardial oxygen consumption can both rise four- to fivefold or more in heavy exercise — the coronary reserve.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>What drives myocardial oxygen consumption</h3>
+      <ul>
+        <li><b>Heart rate</b> — the single biggest determinant, and the one most easily manipulated. It also shortens diastole, cutting supply at the same time as raising demand.</li>
+        <li><b>Wall tension</b>, by Laplace — so preload (ventricular radius) and afterload both count.</li>
+        <li><b>Contractility.</b></li>
+        <li><b>Basal metabolism</b>, about 20% of the total, and it continues in the arrested heart — which is why cardioplegia is cooled as well as arrested.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q3">
+    <p class="ppq-h"><span class="ppn">3</span>Isovolumetric contraction of the left ventricle</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">lasts for about 20% of systole</span><span class="why">About right. At a heart rate of 75 systole lasts roughly 0.3 s and isovolumetric contraction about <b>0.05 s</b> — some 17%, which &ldquo;about 20%&rdquo; fairly describes.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">is characterised by closed tricuspid, mitral, pulmonary and aortic valves</span><span class="why"><b>All four valves are closed</b> during isovolumetric contraction. That is what makes it isovolumetric: no blood can enter or leave.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">ends when the aortic valve opens</span><span class="why">By definition. It begins with mitral closure (the first heart sound) and ends the instant left ventricular pressure exceeds aortic pressure and the aortic valve opens.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">is closely associated with the P wave of the electrocardiogram (ECG)</span><span class="why">It follows the <b>QRS complex</b>, not the P wave. The P wave is atrial depolarisation, and atrial systole precedes mitral valve closure.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">is increased by adrenaline (epinephrine)</span><span class="why">Adrenaline raises <b>dP/dt</b>, so the ventricle reaches aortic pressure sooner and isovolumetric contraction is <b>shortened</b>, not increased. <em>Read the statement as duration; if it meant the rate of pressure development it would be true, which is why the wording matters.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q4">
+    <p class="ppq-h"><span class="ppn">4</span>Which of the following increase the alveolar partial pressure for oxygen</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">an increase in barometric pressure</span><span class="why">P<sub>A</sub>O₂ = FiO₂ × (P<sub>B</sub> − P<sub>H₂O</sub>) − PaCO₂/R. Raising barometric pressure raises the first term directly — the principle behind hyperbaric oxygen.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">an increase in the saturated water vapour pressure</span><span class="why">Saturated water vapour pressure is <b>subtracted</b>, so raising it lowers alveolar oxygen tension. At 37 °C it is a fixed 6.3 kPa (47 mmHg).</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">A fall in body temperature</span><span class="why">A lower body temperature lowers the saturated vapour pressure of water, so less is subtracted and alveolar oxygen tension rises. A small effect, but in the right direction.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">a decrease in the respiratory quotient</span><span class="why">R is the <b>divisor</b> of the carbon dioxide term. Lowering R from 0.8 to 0.7 raises PaCO₂/R from 50 to 57 mmHg, so alveolar oxygen tension <b>falls</b>. <em>A sign-reversal trap: the instinct is that a smaller number means a smaller subtraction.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">an increase in the arterial partial pressure of carbon dioxide</span><span class="why">Also subtracted — hypoventilation raises PaCO₂ and lowers alveolar oxygen tension. This is the whole reason hypoventilation causes hypoxaemia, and why it is correctable with supplemental oxygen.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q5">
+    <p class="ppq-h"><span class="ppn">5</span>The total compliance of lungs and chest wall is</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">determined by dividing change in lung volume by change in end-tidal airway pressure</span><span class="why">Compliance is change in volume divided by change in pressure, measured with <b>no gas flow</b> — hence at the end of a breath rather than during one. With flow present you measure dynamic compliance, which also includes airway resistance.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">represented by the area of the loop in a pressure/volume diagram</span><span class="why">The <b>area</b> of the loop is hysteresis and the work of breathing. Compliance is the <b>slope</b>.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">the sum of the chest wall compliance and the lung compliance</span><span class="why">They add as <b>reciprocals</b>: 1/C<sub>total</sub> = 1/C<sub>lung</sub> + 1/C<sub>chest</sub>. With lung and chest wall each about 200 mL/cmH₂O the total is about 100, not 400.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">the same at all lung volumes</span><span class="why">The pressure–volume curve is sigmoid. Compliance is greatest around <b>FRC</b> and falls at both extremes — flat at residual volume from collapse, flat at total lung capacity from overdistension.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">reduced by shallow breathing 1</span><span class="why">Sustained shallow breathing without periodic sighs allows progressive <b>atelectasis</b>, and compliance falls. The reason ventilators once had a sigh function and why recruitment manoeuvres exist.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q6">
+    <p class="ppq-h"><span class="ppn">6</span>The oxyhemoglobin dissociation curve is shifted to the right in</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">prolonged exposure to high attitude</span><span class="why">Chronic hypoxia raises <b>2,3-DPG</b>, shifting the curve right to improve tissue unloading. <em>Acutely at altitude the hypocapnia of hyperventilation shifts it left, so the direction depends on how long the exposure has lasted — which is why the stem says prolonged.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">respiratory alkalosis</span><span class="why">Alkalosis shifts the curve <b>left</b> — the Bohr effect working in reverse.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">decreased plasma hydrogen ion concentration</span><span class="why">A fall in hydrogen ion concentration is alkalosis, so again a <b>left</b> shift. The same statement as B in different clothing.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">O. stored blood</span><span class="why">Stored blood is <b>2,3-DPG depleted</b>, so the curve shifts <b>left</b> and oxygen is held rather than delivered. The concentration falls substantially within a week or two of storage and takes some hours to regenerate after transfusion.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Hypothermia</span><span class="why">Hypothermia shifts the curve <b>left</b>.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q7">
+    <p class="ppq-h"><span class="ppn">7</span>In normal man, Valsalva's manoeuvre is initially accompanied by</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">a fall in central venous pressure</span><span class="why">Central venous pressure <b>rises</b> during the strain, because it is measured against atmosphere and the whole thorax is pressurised. Venous <b>return</b> falls, which is a different thing — and the distinction is the point of the question.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">systemic hypotension</span><span class="why"><b>Initially</b> the arterial pressure <b>rises</b> (phase 1), as the raised intrathoracic pressure is transmitted to the aorta and squeezes pulmonary blood into the left ventricle. Hypotension belongs to phase 2, as venous return falls away.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">tachycardia</span><span class="why">Phase 1 produces a brief <b>bradycardia</b>, because the transient rise in blood pressure loads the baroreceptors. Tachycardia comes with the phase 2 fall in pressure.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">a decrease in the pulmonary blood volume</span><span class="why">The raised intrathoracic pressure squeezes blood out of the pulmonary vascular bed, which is exactly what transiently augments left ventricular filling and produces the phase 1 pressure rise.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">decreased peripheral resistance</span><span class="why">Peripheral resistance <b>rises</b> reflexly in phase 2 as the baroreceptors unload.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>The four phases, which is really what is being asked</h3>
+      <ul>
+        <li><b>Phase 1 — onset of strain.</b> Blood pressure <b>rises</b>, heart rate falls. Mechanical transmission of intrathoracic pressure to the aorta.</li>
+        <li><b>Phase 2 — during the strain.</b> Venous return falls, so blood pressure falls and pulse pressure narrows; reflex <b>tachycardia and vasoconstriction</b> partly restore it.</li>
+        <li><b>Phase 3 — release.</b> A further brief <b>fall</b> in blood pressure as the thorax decompresses and the pulmonary bed refills.</li>
+        <li><b>Phase 4 — overshoot.</b> Venous return returns to a vasoconstricted circulation, so blood pressure <b>overshoots</b> and reflex <b>bradycardia</b> follows. <b>A missing phase 4 overshoot is the abnormal finding</b> — seen in autonomic neuropathy, and the square-wave response in cardiac failure.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q8">
+    <p class="ppq-h"><span class="ppn">8</span>Carbon dioxide</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">is mainly carried in the blood as carbaminohaemoglobin</span><span class="why">About <b>70% travels as bicarbonate</b>. Carbamino compounds account for roughly 23% and dissolved carbon dioxide about 7%.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">25% is carried in the blood in solution</span><span class="why">Nearer <b>7%</b> in solution. Carbon dioxide is far more soluble than oxygen, but solution is still the smallest of the three routes.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">diffuses across the placenta more readily than oxygen</span><span class="why">Carbon dioxide is about <b>20 times</b> more diffusible than oxygen, across the placenta as across the alveolar membrane, because it is so much more soluble.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">is carried more easily in oxygenated blood</span><span class="why"><b>Deoxygenated</b> blood carries carbon dioxide more readily — the <b>Haldane effect</b>. Deoxyhaemoglobin is a better proton acceptor and forms carbamino compounds more readily, so venous blood picks up carbon dioxide just as it gives up oxygen.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">is more soluble in body fluids than oxygen</span><span class="why">Roughly <b>20 to 24 times</b> more soluble, which is why carbon dioxide transfer is never diffusion-limited and why a raised PaCO₂ always means hypoventilation or dead space, never a diffusion defect.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q9">
+    <p class="ppq-h"><span class="ppn">9</span>Transfer of fluid from the capillary to the interstitial space is enhanced by a decrease in</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">plasma oncotic pressure</span><span class="why">Starling: filtration = K[(P<sub>c</sub> − P<sub>i</sub>) − σ(π<sub>c</sub> − π<sub>i</sub>)]. A <b>fall in plasma oncotic pressure</b> removes the force holding fluid in, so filtration increases — the oedema of hypoalbuminaemia, nephrotic syndrome and liver failure.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">mean arterial pressure</span><span class="why">A <b>fall</b> in arterial pressure lowers capillary hydrostatic pressure, so filtration <b>decreases</b>. This is the autotransfusion of haemorrhage, where interstitial fluid is drawn back into the circulation.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">protein concentration in interstitial fluid</span><span class="why">Interstitial oncotic pressure pulls fluid <b>out</b> of the capillary, so lowering it <b>reduces</b> filtration.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">venous pressure</span><span class="why">Venous pressure is the dominant influence on capillary hydrostatic pressure, since the post-capillary resistance is what the capillary sees. <b>Raised</b> venous pressure causes oedema; lowering it reduces filtration.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">plasma sodium concentration</span><span class="why">Sodium crosses the capillary wall freely, so it exerts no <b>oncotic</b> pressure across it. Only the plasma proteins, which cannot cross, do. <em>Sodium matters osmotically across cell membranes, not across capillary endothelium — the commonest conceptual error in this topic.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q10">
+    <p class="ppq-h"><span class="ppn">10</span>Physiological dead space is increased by</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">endotracheal intubation</span><span class="why">Intubation <b>halves</b> anatomical dead space by bypassing the mouth, pharynx and larynx — roughly 150 mL down to 75. <em>Apparatus dead space beyond the connector adds back, but the statement as written is false.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">anaesthesia with volatile agents</span><span class="why">General anaesthesia increases physiological dead space, typically from about 30% of tidal volume to 35–45%, through loss of bronchomotor tone, reduced cardiac output and worsened ventilation–perfusion matching.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">pulmonary embolism</span><span class="why">The textbook cause of <b>alveolar</b> dead space — alveoli ventilated but not perfused. It is why the end-tidal to arterial carbon dioxide gradient widens abruptly in pulmonary embolism.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">positive end expiratory pressure (PEEP)</span><span class="why">PEEP overdistends compliant alveoli and compresses their capillaries, converting West zone 2 to zone 1 and creating alveolar dead space. The reason excessive PEEP can raise PaCO₂.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">severe hypovolaemia</span><span class="why">A fall in pulmonary artery pressure allows alveolar pressure to exceed it at the apex, creating zone 1 and alveolar dead space. Same mechanism as PEEP, approached from the circulation.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>Keep the three kinds apart</h3>
+      <ul>
+        <li><b>Anatomical</b> — conducting airways, about <b>2 mL/kg</b> or 150 mL. Measured by <b>Fowler's</b> nitrogen washout.</li>
+        <li><b>Alveolar</b> — alveoli ventilated but not perfused. Negligible in health.</li>
+        <li><b>Physiological</b> = anatomical + alveolar, about <b>30% of tidal volume</b>. Measured by the <b>Bohr</b> equation, or in practice by the Enghoff modification using arterial rather than alveolar carbon dioxide.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q11">
+    <p class="ppq-h"><span class="ppn">11</span>Immediately after transection of the spinal cord, below the affected level there is</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">loss of motor power</span><span class="why">Complete flaccid paralysis below the lesion — the motor component of spinal shock.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">loss of sensation</span><span class="why">Complete sensory loss below the level.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">loss of spinal reflexes</span><span class="why"><b>Areflexia</b> is the defining feature of spinal shock, and the one that catches people out: the reflexes are lost, not exaggerated, in the first hours to weeks. Hyperreflexia develops later, once the cord below the lesion recovers autonomous function.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">vasoconstriction</span><span class="why"><b>Vasodilatation</b>, from loss of descending sympathetic outflow — neurogenic shock, with hypotension and a paradoxically normal or slow heart rate. Seen with lesions above about <b>T6</b>.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">spasticity</span><span class="why"><b>Flaccidity</b> initially. Spasticity, clonus and an extensor plantar response appear over the following days to weeks.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Two things not to confuse</h3>
+      <ul>
+        <li><b>Spinal shock</b> is the <b>neurological</b> state of areflexia and flaccidity below the lesion. <b>Neurogenic shock</b> is the <b>cardiovascular</b> state of hypotension with bradycardia from sympathetic denervation. A patient can have one without the other.</li>
+        <li><b>Autonomic dysreflexia</b> comes much later — weeks or more after a lesion above T6 — and is the opposite picture: a noxious stimulus below the lesion causing unopposed sympathetic discharge, severe hypertension and reflex bradycardia. <b>Suxamethonium is contraindicated from about 48–72 hours until many months after the injury</b>, because of the hyperkalaemic response to upregulated extrajunctional receptors.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q12">
+    <p class="ppq-h"><span class="ppn">12</span>Regarding stretch reflexes</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">the knee jerk is a monosynaptic reflex</span><span class="why">The only monosynaptic reflex in the body — Ia afferent straight onto the alpha motor neurone, with no interneuron.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">the latency of the human knee jerk is 200 msec</span><span class="why">About <b>20 ms</b>, not 200. A tenfold error, which is the point of offering the number.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">stretch activates gamma-motor neurones</span><span class="why">Stretch excites the <b>Ia afferents</b> from the muscle spindle, which drive <b>alpha</b> motor neurones. <b>Gamma</b> motor neurones set the sensitivity of the spindle and are driven by descending pathways, not by stretch — that is the whole purpose of a separate gamma system.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">the efferent component arises in anterior horn cells</span><span class="why">Alpha motor neurones, whose cell bodies lie in the <b>anterior (ventral) horn</b>.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">nerves conducting the afferent component are unmyelinated</span><span class="why">Ia afferents are the <b>largest and most heavily myelinated fibres in the body</b> (Aα, 12–20 µm, 70–120 m/s) — the exact opposite of unmyelinated.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q13">
+    <p class="ppq-h"><span class="ppn">13</span>Painful stimuli</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">ascend in the ventral spinothalamic tracts</span><span class="why">The <b>lateral</b> spinothalamic tract carries pain and temperature. The <b>ventral (anterior)</b> spinothalamic tract carries crude touch and pressure.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">are sensed by specific receptors</span><span class="why"><b>Nociceptors</b> — free nerve endings that respond only to noxious mechanical, thermal or chemical stimuli, with a high threshold. Pain is not simply over-stimulation of touch receptors.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">from the face travel in the facial nerve</span><span class="why">The <b>trigeminal</b> nerve. Facial sensation is V; the facial nerve (VII) is motor to the muscles of facial expression, with taste from the anterior two thirds of the tongue.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">from the feet travel in fibres that decussate in the spinal cord</span><span class="why">Second-order fibres decussate in the anterior white commissure <b>within one or two segments of entry</b>, then ascend contralaterally.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">travel in fibres whose cell bodies are in the dorsal horn</span><span class="why">The cell bodies of the first-order neurones are in the <b>dorsal root ganglion</b>. The dorsal horn is where they <b>synapse</b>, not where their cell bodies are. <em>A precise distinction that is examined repeatedly.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q14">
+    <p class="ppq-h"><span class="ppn">14</span>In the foetus at full term</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">foetal haemoglobin (HbF) has a P50 of approximately 20 mmHg (2.7 kPa)</span><span class="why">Fetal haemoglobin has a P50 of about <b>2.6 kPa (19–20 mmHg)</b>, against the adult 3.5 kPa (26.6 mmHg) — a left-shifted curve, which is what lets it take oxygen from maternal blood across the placenta.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">placental blood flow on the maternal side is higher than on the foetal side</span><span class="why">Uteroplacental flow on the maternal side is of the order of <b>600–700 mL/min</b> at term, against roughly 400 mL/min in the umbilical circulation.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">there are no cardiovascular reflexes</span><span class="why">The fetus has working <b>baroreceptor and chemoreceptor reflexes</b> from well before term — the basis of the fetal heart rate decelerations seen on cardiotocography.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">respiratory movements are common</span><span class="why">Fetal breathing movements occupy roughly <b>30% of the time</b> in the third trimester, and are a marker of wellbeing in the biophysical profile.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">the ductus arteriosus is almost obliterated</span><span class="why">The ductus arteriosus is <b>widely patent</b> in utero, carrying about 60% of the combined ventricular output away from the unventilated lungs. It closes functionally within hours of birth and anatomically over weeks.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q15">
+    <p class="ppq-h"><span class="ppn">15</span>Red cells from the following donors will be agglutinated if transfused into the recipients indicated:</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">Donor: blood group O Recipient: blood group AB</span><span class="why">Group O cells carry <b>neither A nor B antigen</b>, and an AB recipient has neither antibody. No agglutination — O is the universal red-cell donor.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">Donor: blood group AB Recipient: blood group O</span><span class="why">AB cells carry both antigens; a group O recipient has <b>both anti-A and anti-B</b>. Agglutination, and the classic fatal mismatch.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Donor: blood group AB Recipient: blood group B</span><span class="why">AB cells carry the <b>A</b> antigen; a group B recipient has <b>anti-A</b>. Agglutination.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Donor: blood group A Recipient: blood group AB</span><span class="why">An AB recipient has no ABO antibodies at all — the universal red-cell recipient.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Donor: blood group B Recipient: blood group O 3</span><span class="why">B cells meet the group O recipient's <b>anti-B</b>. Agglutination.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>The rule, and the one that reverses it</h3>
+      <ul>
+        <li><b>For red cells, match donor ANTIGEN against recipient ANTIBODY.</b> O is the universal donor, AB the universal recipient.</li>
+        <li><b>For plasma it is exactly the other way round</b>, because plasma carries antibody and no cells: <b>AB is the universal plasma donor, O the universal plasma recipient</b>. Group O plasma is the dangerous one.</li>
+        <li><b>Rhesus D</b> is separate: anti-D is not naturally occurring and appears only after sensitisation. A D-negative woman of childbearing age should never knowingly receive D-positive blood.</li>
+        <li>Antibody titres are highest in group O, which is why <b>O-negative emergency blood is given as red cells, not whole blood</b>, in most systems.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q16">
+    <p class="ppq-h"><span class="ppn">16</span>Glucagon</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">is secreted by the beta cells of the pancreas</span><span class="why"><b>Alpha</b> cells of the islets of Langerhans. Beta cells make insulin, delta cells somatostatin, PP cells pancreatic polypeptide.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">increases the force of myocardial contraction</span><span class="why">A positive inotrope, and importantly it works through <b>its own receptor</b> to raise cyclic AMP — bypassing the beta receptor entirely. That is why it is the antidote of choice in <b>beta-blocker overdose</b> and in anaphylaxis resistant to adrenaline in a beta-blocked patient.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Mobilises liver glycogen</span><span class="why">Glycogenolysis in the liver is its principal metabolic action, along with gluconeogenesis and ketogenesis. <em>It does not mobilise muscle glycogen — muscle lacks the glucagon receptor.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Is a vasodilator</span><span class="why">It relaxes smooth muscle, including vascular smooth muscle and the sphincter of Oddi — hence its use in radiology and endoscopy, and in oesophageal food-bolus impaction.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Is capable of inducing cardiac arrhythmias</span><span class="why">Tachycardia and both atrial and ventricular arrhythmias are recognised, as with anything that raises myocardial cyclic AMP. Nausea and vomiting are the commonest adverse effects.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q17">
+    <p class="ppq-h"><span class="ppn">17</span>Reabsorption of glucose in the kidney</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">occurs mainly in the distal convoluted tubule</span><span class="why">The <b>proximal convoluted tubule</b>, almost entirely — SGLT2 doing the bulk of it in the early segment and SGLT1 mopping up later.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">is directly controlled by the plasma glucose level</span><span class="why">Plasma glucose determines the <b>filtered load</b>, but it does not control the transporter. Reabsorption is a fixed-capacity process that proceeds at the rate the load demands until it saturates.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">is directly controlled by insulin secretion</span><span class="why">Renal glucose handling is <b>insulin-independent</b>. If it were not, glycosuria would not be a feature of diabetes.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">has a tubular maximum limit</span><span class="why">A tubular maximum of about <b>375 mg/min</b>, which is reached at a plasma glucose of roughly 11 mmol/L — the renal threshold. <em>Glycosuria begins a little below the calculated threshold because of "splay", the variation between individual nephrons.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">is an active process</span><span class="why"><b>Secondary</b> active transport: the sodium–glucose cotransporter uses the sodium gradient created by the basolateral Na⁺/K⁺-ATPase, then glucose leaves passively through GLUT2. This is the step the SGLT2 inhibitors block.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q18">
+    <p class="ppq-h"><span class="ppn">18</span>Respiratory changes during pregnancy include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">a decrease in tidal volume</span><span class="why">Tidal volume <b>rises</b> by about 40%, and it is the main contributor to the increased minute ventilation — respiratory rate changes little.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">a decrease in vital capacity</span><span class="why">Vital capacity is essentially <b>unchanged</b>. The diaphragm is displaced upward but the ribcage flares, so the two roughly cancel.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">a decrease in functional residual capacity at term</span><span class="why">FRC falls by about <b>20%</b> at term, and more on lying supine. Expiratory reserve volume and residual volume both fall.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">an increased risk of maternal hypoxaemia</span><span class="why">A reduced oxygen store and a raised oxygen consumption together — the reason a pregnant woman desaturates within a minute or two of apnoea where a non-pregnant adult takes several. The single most important respiratory fact in obstetric anaesthesia.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">an increase in oxygen consumption</span><span class="why">Oxygen consumption rises by roughly <b>20% at term</b>, and by up to 60% in labour.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>The numbers worth carrying</h3>
+      <ul>
+        <li><b>Minute ventilation +50%</b> (tidal volume +40%, rate +10%), giving a <b>PaCO₂ of about 4.1 kPa</b> with a compensatory bicarbonate of 20 mmol/L and a mildly alkalaemic pH.</li>
+        <li><b>FRC −20%</b>, closing capacity unchanged — so airway closure during tidal breathing is common supine and at term.</li>
+        <li><b>Oxygen consumption +20%</b>, cardiac output +40%, plasma volume +50% against red cell mass +30%, giving the physiological anaemia.</li>
+        <li><b>MAC falls by about a third</b>, and local anaesthetic requirement for a neuraxial block by about the same.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q19">
+    <p class="ppq-h"><span class="ppn">19</span>Concerning normal liver cell function</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">10% of the total body albumin pool is synthesised daily</span><span class="why">Synthesis is about <b>10–15 g a day</b> against a total exchangeable albumin pool of roughly <b>300 g</b> — nearer <b>4–5%</b>. <em>The 10% figure is sometimes quoted against the intravascular pool alone; as written, against the total body pool, it is too high.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">the mitochondrial outer leaflet contains monoamine oxidase A</span><span class="why">Monoamine oxidase, both A and B isoforms, sits on the <b>outer mitochondrial membrane</b> — in liver, gut wall, nerve terminals and elsewhere.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">drug metabolism is primarily a function of the mitochondria</span><span class="why">Drug metabolism is overwhelmingly a function of the <b>smooth endoplasmic reticulum</b> — the microsomal fraction, where the cytochrome P450 system lives.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">the smooth endoplasmic reticulum is responsible for protein synthesis</span><span class="why"><b>Rough</b> endoplasmic reticulum does protein synthesis; it is rough because it is studded with ribosomes. Smooth ER handles drug metabolism, steroid and lipid synthesis, and calcium storage.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">cytochrome P450 is responsible for the majority of phase 1 metabolic processes</span><span class="why">Cytochrome P450 accounts for the great majority of phase 1 reactions — oxidation, reduction and hydrolysis — which expose or add a functional group for phase 2 conjugation to act on.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q20">
+    <p class="ppq-h"><span class="ppn">20</span>Pathological bleeding due to excessive fibrinolysis is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">reduced fibrinogen</span><span class="why">Plasmin digests fibrinogen as well as fibrin, so the fibrinogen concentration falls. It is the most useful single laboratory marker of hyperfibrinolysis.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">elevated fibrin degradation products</span><span class="why">Fibrin degradation products, and D-dimers, are by definition the product of the process.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">reduced plasminogen</span><span class="why">Plasminogen is <b>consumed</b> as it is converted to plasmin, so the measurable plasminogen level falls. A distinguishing feature from the reactive fibrinolysis of liver disease.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">an activated partial thromboplastin time (APTT) less than 30 secs</span><span class="why">The APTT is <b>prolonged</b>, not shortened — low fibrinogen, and fibrin degradation products that themselves interfere with fibrin polymerisation and with platelet function.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">thrombocytopenia</span><span class="why">In <b>primary</b> hyperfibrinolysis the platelet count is characteristically <b>normal</b>. That is precisely what separates it from <b>DIC</b>, where consumption drops the platelet count. The question is testing that distinction.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Fibrinolysis in the exam and in theatre</h3>
+      <ul>
+        <li><b>Primary hyperfibrinolysis</b> — plasmin activation without thrombin generation. Seen in <b>prostatic surgery</b> (urokinase), <b>cardiopulmonary bypass</b>, <b>liver transplantation</b> (the anhepatic phase), and some malignancies. Low fibrinogen, high FDPs, <b>normal platelets</b>.</li>
+        <li><b>DIC</b> — thrombin first, fibrinolysis second. Low fibrinogen, high FDPs, <b>low platelets</b>, prolonged PT and APTT, falling antithrombin.</li>
+        <li><b>Tranexamic acid</b> is a lysine analogue that blocks plasminogen binding to fibrin. CRASH-2 and WOMAN both showed benefit when given <b>early</b> — within three hours — and possible harm later.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q21">
+    <p class="ppq-h"><span class="ppn">21</span>Glyceryl trinitrate (nitroglycerin)</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">dilates capacitance vessels</span><span class="why">Predominantly a <b>venodilator</b> at usual doses. Reducing preload is how it relieves angina — by cutting wall tension and so myocardial oxygen demand, rather than by dilating coronaries.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">dilates peripheral arterioles</span><span class="why">At higher doses arteriolar dilatation appears as well, reducing afterload. The venous effect simply comes first.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">causes bradycardia</span><span class="why">Reflex <b>tachycardia</b>, from the fall in blood pressure. Together with the fall in diastolic pressure this can worsen myocardial perfusion, which is why it is not a free lunch in ischaemia.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">blocks beta-2 adrenoceptors</span><span class="why">It works through <b>nitric oxide and cyclic GMP</b> in vascular smooth muscle, not at adrenoceptors. <em>The same pathway as sildenafil's target, which is why the combination causes catastrophic hypotension.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">is metabolized in the liver</span><span class="why">Extensive <b>hepatic first-pass metabolism</b> — about 90% — which is why it is given sublingually, transdermally or intravenously and never swallowed.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q22">
+    <p class="ppq-h"><span class="ppn">22</span>Milrinone</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">is a beta-adrenoceptor antagonist</span><span class="why">A <b>phosphodiesterase-3 inhibitor</b>. It raises cyclic AMP by preventing its breakdown, so it works <b>downstream of the beta receptor</b> — the reason it still works in a beta-blocked or downregulated failing heart.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">induces hypotension</span><span class="why">Hypotension is its principal adverse effect — it is an <b>inodilator</b>, and the vasodilatation often needs a vasoconstrictor alongside it.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">increases permeability of slow calcium channels</span><span class="why">Indirectly, and that is how it works: raised cyclic AMP activates protein kinase A, which phosphorylates the <b>L-type (slow) calcium channel</b> and increases calcium entry, as well as speeding calcium reuptake into the sarcoplasmic reticulum — hence the lusitropic effect.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">decreases left ventricular preload</span><span class="why">Venodilatation reduces preload, which is part of its value in decompensated heart failure.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">predisposes to arrhythmias</span><span class="why">Atrial and ventricular arrhythmias are recognised, as with anything that raises myocardial cyclic AMP.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>Why it is reached for</h3>
+      <ul>
+        <li><b>Half-life about 2.5 hours</b>, considerably longer than dobutamine's few minutes — so it is far less easily titrated, and an overdose cannot simply be turned off.</li>
+        <li><b>Renally excreted</b>, so it accumulates in renal failure.</li>
+        <li><b>It reduces pulmonary vascular resistance</b>, which is its particular value in <b>right ventricular failure</b> and pulmonary hypertension.</li>
+        <li><b>It is both inotropic and lusitropic</b> — improving relaxation as well as contraction — which dobutamine is not.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q23">
+    <p class="ppq-h"><span class="ppn">23</span>Alpha-adrenoceptor antagonism is seen with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">chlorpromazine</span><span class="why">Chlorpromazine has marked alpha-1 blocking activity, which is why postural hypotension is such a prominent adverse effect.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">carbimazole</span><span class="why">An <b>antithyroid</b> drug, inhibiting thyroid peroxidase. No adrenoceptor activity. <em>The agranulocytosis warning is the thing to remember about it.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">droperidol</span><span class="why">A butyrophenone, with alpha-1 antagonism alongside its dopamine D2 blockade — the reason it can cause hypotension as well as its antiemetic effect.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">tamsulosin</span><span class="why">A selective <b>alpha-1A</b> antagonist, chosen for prostatic rather than vascular smooth muscle. <em>It is the reason to ask about alpha blockers before cataract surgery — intraoperative floppy iris syndrome.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">indapamide</span><span class="why">A <b>thiazide-like diuretic</b> acting at the distal convoluted tubule.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q24">
+    <p class="ppq-h"><span class="ppn">24</span>Midazolam</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">is prepared in solution at a pH of between 3 and 4</span><span class="why">Formulated at about <b>pH 3.5</b>. At that pH the diazepine ring is <b>open</b> and the molecule is water-soluble — which is why it needs no organic solvent and does not cause the thrombophlebitis of diazepam.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">is highly lipophilic at physiological pH</span><span class="why">At body pH the ring <b>closes</b> and the molecule becomes highly lipid-soluble, so it crosses the blood–brain barrier rapidly. <b>That pH-dependent ring closure is the single most examined fact about midazolam.</b></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">is hydroxylated in the liver</span><span class="why">Hydroxylated by <b>CYP3A4</b> to 1-hydroxymidazolam, which is itself <b>active</b>, and then glucuronidated. The active metabolite accumulates in renal failure and in prolonged ICU infusions.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">is predominantly excreted unchanged in the urine</span><span class="why"><b>Less than 1%</b> appears unchanged in the urine.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">antagonises the central nervous system (CNS) effects of gamma-aminobutyric acid (GABA)</span><span class="why">It <b>potentiates</b> GABA. Binding at the benzodiazepine site on the GABA<sub>A</sub> receptor increases the <b>frequency</b> of chloride channel opening in the presence of GABA. <em>Barbiturates increase the duration of opening instead, and can open the channel without GABA — which is why their overdose is so much more dangerous.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q25">
+    <p class="ppq-h"><span class="ppn">25</span>Propofol</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">has a high clearance rate, which is in excess of liver blood flow</span><span class="why">Clearance of roughly <b>30–60 mL/kg/min exceeds hepatic blood flow</b>, which is direct evidence of <b>extrahepatic metabolism</b> — lung, kidney and gut.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">has higher plasma protein binding than thiopental</span><span class="why">Propofol is about <b>98%</b> protein bound, thiopentone about 80–85%.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">volume of distribution is reduced by more than 20% in elderly patients</span><span class="why">The central compartment volume falls substantially in the elderly, and clearance falls too — so induction doses should be reduced by of the order of a third and given more slowly, allowing for the prolonged arm–brain time.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">induces burst suppression of electroencephalogram (EEG) activity</span><span class="why">At high concentration propofol produces burst suppression and can produce an isoelectric EEG — the basis of its use in status epilepticus and for cerebral protection.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">clearance is higher in females than males with equal body mass index (BMI)</span><span class="why">Women clear propofol faster than men at the same body mass and wake sooner — a consistent finding, reflected in the pharmacokinetic models used by target-controlled infusion pumps.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Propofol infusion syndrome</h3>
+      <ul>
+        <li><b>Metabolic acidosis, rhabdomyolysis, hyperkalaemia, lipaemia, hepatomegaly, renal failure, arrhythmia and refractory bradycardia progressing to asystole.</b></li>
+        <li>Risk rises with <b>doses above 4 mg/kg/h</b> and with infusions <b>beyond 48 hours</b>, and is higher in <b>children</b>, in critical illness, with catecholamine or steroid use, and with a low carbohydrate intake.</li>
+        <li>The mechanism is impaired mitochondrial fatty acid oxidation and uncoupling of the respiratory chain.</li>
+        <li><b>An unexplained metabolic acidosis in a patient on a long propofol infusion is the syndrome until disproved.</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q26">
+    <p class="ppq-h"><span class="ppn">26</span>An ideal inhaled anaesthetic agent will have</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">A minimum alveolar concentration (MAC) to 100%</span><span class="why">A MAC of 100% would mean the agent is so weak that it must be given pure — leaving no room for oxygen. The ideal agent is <b>potent</b>, which means a <b>low</b> MAC.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">A saturated vapour pressure (SVP) to 90 kPa (676 mmHg)</span><span class="why">A saturated vapour pressure of 90 kPa is close to atmospheric, so the agent would boil at room temperature. That is desflurane's problem (88.5 kPa at 20 °C), and the reason it needs a heated, pressurised vaporiser. An ideal agent's SVP would allow a simple variable-bypass vaporiser.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">A blood gas partition coefficient above 20</span><span class="why">The ideal blood–gas partition coefficient is <b>low</b> — meaning the agent is insoluble, so alveolar and therefore brain partial pressure rise quickly. Desflurane 0.42 is near-ideal; a value of 20 would be unusable.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Rapid metabolism</span><span class="why">The ideal agent is <b>chemically inert and not metabolised at all</b>. Metabolism is what produces toxicity — fluoride from methoxyflurane, trifluoroacetyl from halothane.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Rapid solution in blood</span><span class="why">The same error as C in different words. Rapid <b>solution in blood</b> means high solubility and therefore <b>slow</b> onset, because the blood acts as a reservoir that must be filled before the partial pressure rises.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>The ideal agent, properly stated</h3>
+      <ul>
+        <li><b>Physical</b>: stable at room temperature and in light, non-flammable, not reactive with soda lime or metal, with an SVP allowing a simple vaporiser, cheap, and environmentally benign.</li>
+        <li><b>Pharmacokinetic</b>: <b>low blood–gas coefficient</b> (fast on and off), <b>high oil–gas coefficient</b> (potent, low MAC), and <b>no metabolism</b>.</li>
+        <li><b>Pharmacodynamic</b>: analgesic, amnesic, muscle-relaxing, non-irritant to the airway, no cardiovascular or respiratory depression, no emetic effect, not epileptogenic, not a trigger for malignant hyperthermia, and no organ toxicity.</li>
+        <li><b>Nothing in use meets all of this</b>, which is exactly why the question is asked — xenon comes closest and is prohibitively expensive.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q27">
+    <p class="ppq-h"><span class="ppn">27</span>in paediatric patients</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">sevoflurane does not irritate the airway</span><span class="why">Sevoflurane is non-pungent and well tolerated, which is why it is the agent of choice for <b>inhalational induction</b> in children.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">volatile anaesthetics depress ventilation more in older children than infants</span><span class="why">The other way round. <b>Neonates and infants are more susceptible</b> to volatile-induced respiratory depression, with a less developed ventilatory response to carbon dioxide and hypoxia and a more compliant chest wall.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">sevoflurane is associated with renal toxicity due to hepatic metabolism releasing fluoride ions</span><span class="why">Sevoflurane does release <b>inorganic fluoride</b> — it is about 3–5% metabolised — but <b>clinically significant nephrotoxicity has never been demonstrated</b>, even at fluoride concentrations that were nephrotoxic with methoxyflurane. The explanation is that methoxyflurane's fluoride was generated <b>within the kidney</b> rather than in the liver. <em>Compound A, from reaction with dry soda lime, is a separate and also theoretical concern.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">halothane has a higher therapeutic index than sevofurane</span><span class="why">Halothane's margin is <b>narrower</b> — myocardial depression, sensitisation to catecholamines with junctional and ventricular arrhythmias, and halothane hepatitis. It is why sevoflurane replaced it.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">minimum alveolar concentration (MAC) index is higher in infants compared with older children</span><span class="why">MAC is highest in <b>infants of about one to six months</b> and falls steadily thereafter, by roughly 6% per decade in adults. <em>Note the trap within the trap: MAC in the <b>neonate</b> is lower than in the infant, so the curve peaks rather than falling monotonically.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q28">
+    <p class="ppq-h"><span class="ppn">28</span>Drugs whose mechanism of action is due to a competitive antagonist effect include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">atropine</span><span class="why">A competitive, reversible antagonist at <b>muscarinic</b> receptors — which is why its effects can be surmounted by raising acetylcholine, as in organophosphate poisoning where very large doses are needed.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">propranolol</span><span class="why">A competitive antagonist at beta adrenoceptors.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">clonidine</span><span class="why">An <b>agonist</b> — a partial alpha-2 agonist. Not an antagonist of anything.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">morphine</span><span class="why">An <b>agonist</b> at the mu opioid receptor.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">phentolamine</span><span class="why">A competitive, <b>reversible</b> non-selective alpha antagonist. <em>Contrast phenoxybenzamine, which is irreversible and non-competitive — it alkylates the receptor, and that is why it is used to prepare a phaeochromocytoma for surgery.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q29">
+    <p class="ppq-h"><span class="ppn">29</span>Extrapyramidal side effects are a recognised complication of treatment with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">metoclopramide</span><span class="why">A dopamine D2 antagonist, and the commonest anaesthetic cause. Risk is highest in the <b>young, in women and at higher doses</b> — which is why its licensed dose and duration were restricted.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">hyoscine (scopolamine)</span><span class="why">An <b>antimuscarinic</b>. Far from causing extrapyramidal effects, the anticholinergics are the <b>treatment</b> for drug-induced dystonia — procyclidine or benztropine.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">phenothiazines</span><span class="why">D2 antagonists, so yes — the whole class.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">naloxone</span><span class="why">A competitive opioid antagonist, with no dopaminergic activity.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">droperidol</span><span class="why">A butyrophenone and a potent D2 antagonist. <em>Its QT prolongation is the better-known problem, but extrapyramidal effects are real.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>The four extrapyramidal syndromes</h3>
+      <ul>
+        <li><b>Acute dystonia</b> — hours to days. Oculogyric crisis, torticollis, trismus. Treated with <b>procyclidine</b> or an antihistamine.</li>
+        <li><b>Akathisia</b> — days to weeks. Motor restlessness, and frequently mistaken for anxiety or inadequate analgesia.</li>
+        <li><b>Parkinsonism</b> — weeks to months.</li>
+        <li><b>Tardive dyskinesia</b> — months to years, and often irreversible.</li>
+        <li><b>Neuroleptic malignant syndrome</b> sits alongside these: hyperthermia, rigidity, altered consciousness, autonomic instability and a very high creatine kinase. <b>Dantrolene</b> and bromocriptine; distinguish it from serotonin syndrome, which has clonus and hyperreflexia rather than lead-pipe rigidity.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q30">
+    <p class="ppq-h"><span class="ppn">30</span>The apparent volume of distribution at steady state of a drug administered intravenously</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">is characteristic of the drug</span><span class="why">It is a property of the drug — strictly, of the drug in a given population — and is what links a dose to the plasma concentration it produces.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">is closely related to the size of anatomical fluid compartments</span><span class="why">It is <b>apparent</b>, and that word is doing all the work. It is the volume that <b>would</b> be needed to contain the dose at the measured plasma concentration, and it need bear no relation to any real anatomical compartment.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">cannot exceed the total body volume</span><span class="why">It can enormously exceed total body volume whenever a drug is sequestered in tissue: digoxin about <b>500 L</b>, amiodarone of the order of <b>5000 L</b>, against a total body water of about 42 L. <em>This is the clearest demonstration that the volume is apparent rather than anatomical.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">is inversely related to plasma drug concentration</span><span class="why">V<sub>d</sub> = dose ÷ plasma concentration, so for a given dose the two are inversely related by definition.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">rises with increasing lipid solubility</span><span class="why">Greater lipid solubility means more tissue uptake, a lower plasma concentration for the same dose, and therefore a <b>larger</b> apparent volume of distribution.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>The three volumes, and what each is for</h3>
+      <ul>
+        <li><b>V<sub>d</sub> determines the LOADING dose</b>: loading dose = V<sub>d</sub> × target concentration. <b>Clearance determines the MAINTENANCE dose.</b> Keeping those two straight answers most kinetics questions.</li>
+        <li><b>Rough values</b>: 0.07 L/kg confines a drug to plasma (heparin, warfarin), 0.2 L/kg to extracellular fluid (non-depolarising blockers, which is why their doses are so predictable), 0.6 L/kg to total body water, and anything far above that means tissue sequestration.</li>
+        <li><b>Half-life depends on both</b>: t½ = 0.693 × V<sub>d</sub> ÷ clearance. So a long half-life can mean either a large volume or a low clearance, and the two have quite different implications.</li>
+        <li><b>Context-sensitive half-time</b> is the more useful idea for infusions, and it is not derivable from V<sub>d</sub> and clearance alone.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q36">
+    <p class="ppq-h"><span class="ppn">36</span>Drugs that should be avoided in a patient with renal failure include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Meperidine</span><span class="why">Pethidine is metabolised to <b>norpethidine</b>, which is renally cleared, accumulates in renal failure, and is <b>convulsant</b>. It also has no reversal — naloxone does not antagonise norpethidine toxicity. Avoid.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Fentanyl</span><span class="why">Fentanyl is <b>safe</b> in renal failure — hepatically metabolised to inactive norfentanyl. Alfentanil and remifentanil likewise. <em>Morphine is the opioid to be wary of, through morphine-6-glucuronide.</em></span></span></li>
+      <li><span class="ans amb">?</span><span class="ol">C</span><span class="txt"><span class="st">Mevacurium</span><span class="why">Debatable as written. Mivacurium is hydrolysed by <b>plasma cholinesterase</b>, whose activity falls in renal failure, so its action is <b>modestly prolonged</b> — but it is not contraindicated, and this is a far smaller effect than pancuronium's. <em>If the examiner wanted a drug that is genuinely eliminated by the kidney, this is not it; if they wanted "needs caution", it is.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Cisatracurium</span><span class="why">Cisatracurium is the agent <b>of choice</b> in renal failure — <b>Hofmann elimination</b> is spontaneous, temperature- and pH-dependent, and entirely independent of liver and kidney.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">pancuronium</span><span class="why">About <b>80% renally excreted</b>, with a markedly prolonged action in renal failure. The clearest answer in the question.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>The renal-failure drug list in full</h3>
+      <ul>
+        <li><b>Avoid</b>: pethidine, morphine (M6G), <b>NSAIDs</b>, pancuronium, gallamine, aminoglycosides, <b>enflurane</b> and <b>methoxyflurane</b> (fluoride), metformin, and gadolinium contrast.</li>
+        <li><b>Safe</b>: <b>cisatracurium and atracurium</b>, fentanyl family, propofol, <b>isoflurane, sevoflurane and desflurane</b>, paracetamol, and the local anaesthetics.</li>
+        <li><b>Suxamethonium</b> is not contraindicated by renal failure itself, but is by a potassium above about 5.5 mmol/L — and in the dialysis-dependent patient the potassium should be checked on the day.</li>
+        <li><b>Reduce the dose</b> of everything renally cleared, and remember that acidosis and hypoalbuminaemia both raise the free fraction of protein-bound drugs.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q37">
+    <p class="ppq-h"><span class="ppn">37</span>Effects of long-term thiazide therapy include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">Intracellular fluid depletion</span><span class="why">Thiazides deplete the <b>extracellular</b> compartment and cause <b>hyponatraemia</b> — and a low extracellular sodium draws water <b>into</b> cells, so if anything the intracellular volume expands.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">Metabolic alkalosis</span><span class="why">A hypokalaemic, hypochloraemic <b>metabolic alkalosis</b>, from increased distal sodium delivery driving hydrogen and potassium secretion, with secondary hyperaldosteronism.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Hypokalaemia</span><span class="why">The commonest and most clinically important effect, and the reason potassium is monitored.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Inhibition of carbonic anhydrase</span><span class="why">Thiazides act by blocking the <b>Na⁺/Cl⁻ cotransporter</b> in the distal convoluted tubule. <em>They are sulphonamide derivatives and do have weak carbonic anhydrase activity, but it is not their mechanism — and it is the wrong answer here.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">gout</span><span class="why"><b>Hyperuricaemia and gout.</b> Thiazides compete with urate for the proximal organic acid secretory pathway, and the volume depletion they cause increases urate reabsorption.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>Thiazide against loop — the differences that are examined</h3>
+      <ul>
+        <li><b>Calcium</b>: thiazides cause <b>hyper</b>calcaemia (used in recurrent calcium stones); loops cause <b>hypo</b>calcaemia (used in hypercalcaemia). <b>The single most asked contrast.</b></li>
+        <li><b>Magnesium</b>: both cause hypomagnesaemia, loops more.</li>
+        <li><b>Glucose and lipids</b>: thiazides impair glucose tolerance and raise cholesterol.</li>
+        <li><b>Efficacy</b>: thiazides fail once the glomerular filtration rate falls below about 30 mL/min; loops still work.</li>
+        <li><b>Other adverse effects</b>: impotence, photosensitivity, thrombocytopenia, pancreatitis, and <b>hyponatraemia</b>, which in the elderly can be profound.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q38">
+    <p class="ppq-h"><span class="ppn">38</span>Regarding the actions of steroids on airways</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">They have a direct bronchodilator effect</span><span class="why">Steroids have <b>no direct bronchodilator action at all</b>. Everything they do in the airway is anti-inflammatory and genomic.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">the peak effect is seen almost immediately after intravenous administration</span><span class="why">The peak effect takes <b>four to six hours</b>, because it requires gene transcription and new protein synthesis. <em>This is why a steroid is given early in acute asthma and why it never substitutes for a bronchodilator.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">they sensitise beta-2 adrenergic receptors to improve agonist efficacy</span><span class="why">They restore beta-2 receptor responsiveness and reverse the tachyphylaxis that develops with repeated agonist use — which is why the two classes are genuinely synergistic rather than merely additive.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">they are a first-line treatment in acute severe asthma</span><span class="why"><b>Systemic steroids are first-line in acute severe asthma</b>, alongside oxygen and a nebulised beta-2 agonist. Oral prednisolone and intravenous hydrocortisone are equally effective; the oral route is not inferior.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">they increase the beta-2 adrenergic receptor density in airways</span><span class="why">They <b>upregulate beta-2 receptor transcription</b>, increasing receptor density in airway smooth muscle — the molecular basis of C.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q39">
+    <p class="ppq-h"><span class="ppn">39</span>Depolarising neuromuscular block is characterised by</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">potentiation of block by nondepolarising muscle relaxants</span><span class="why">The opposite: a non-depolarising agent <b>antagonises</b> phase 1 depolarising block, because it occupies the receptor and prevents depolarisation. This is the basis of <b>precurarisation</b> to reduce fasciculation — and of the need for a larger suxamethonium dose afterwards.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">post-tetanic facilitation</span><span class="why"><b>No post-tetanic facilitation</b> in phase 1 block. Post-tetanic facilitation is a feature of <b>non-depolarising</b> block, where tetanus mobilises acetylcholine and transiently overcomes the competitive blockade.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">absence of fade</span><span class="why"><b>No fade</b> on train-of-four or on tetanic stimulation, and a train-of-four ratio that stays near 1 — the defining monitoring signature of phase 1 depolarising block. <em>Fade appearing is the sign that phase 2 block has developed.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">muscle fasciculation</span><span class="why">Fasciculation, from the initial depolarisation of the motor end plate, and the source of the postoperative myalgia.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">potentiation of block by anticholinesterases</span><span class="why">Anticholinesterases <b>prolong</b> phase 1 block, by two routes: more acetylcholine at the junction maintains the depolarisation, and neostigmine also inhibits <b>plasma</b> cholinesterase, slowing the breakdown of suxamethonium itself. <em>Never give neostigmine to reverse a phase 1 block.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q40">
+    <p class="ppq-h"><span class="ppn">40</span>Vecuronium</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">is less cardiovascularly stable than atracurium</span><span class="why">Vecuronium is the <b>more</b> cardiovascularly stable of the two — no histamine release and no vagolytic or ganglion-blocking action at clinical doses. Atracurium releases histamine, so it can cause hypotension, flushing and bronchospasm.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">is absolutely contraindicated in hepatic failure</span><span class="why">Prolonged, not absolutely contraindicated. About 80% of vecuronium is cleared by the liver and biliary tract, so hepatic failure prolongs it — use neuromuscular monitoring, or choose <b>cisatracurium</b> instead.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">can be reversed using sugammadex</span><span class="why">Sugammadex encapsulates the aminosteroid blockers. Its affinity is <b>rocuronium &gt; vecuronium &gt; pancuronium</b>, so vecuronium is reversed effectively, though a slightly larger dose may be needed. <em>It does nothing for the benzylisoquinoliniums.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">is potentiated by phenytoin</span><span class="why"><b>Chronic</b> phenytoin causes <b>resistance</b> to non-depolarising blockers, through receptor upregulation and enzyme induction. <em>A single acute dose potentiates — the opposite effect, and the reason the question is worth asking.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">is metabolised by pseudocholinesterase</span><span class="why">Vecuronium is <b>deacetylated in the liver</b>. Plasma (pseudo)cholinesterase metabolises only <b>suxamethonium and mivacurium</b>, plus the ester local anaesthetics.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Vecuronium in one block</h3>
+      <ul>
+        <li><b>Aminosteroid</b>, intermediate duration, intubating dose 0.1 mg/kg, onset 2–3 minutes, duration 30–40 minutes.</li>
+        <li><b>Elimination</b>: about 80% hepatic and biliary, 20–30% renal. Its <b>3-desacetyl metabolite is active</b> at about half the potency and is renally cleared — the reason for prolonged weakness after long ICU infusions in renal failure.</li>
+        <li><b>No histamine release, no vagolysis</b> — hence its cardiovascular stability, and the reason it can produce a bradycardia when paired with an opioid, since it blocks nothing to oppose it.</li>
+        <li><b>Presented as a powder</b> requiring reconstitution, unlike atracurium, which must be kept refrigerated.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q41">
+    <p class="ppq-h"><span class="ppn">41</span>A pressure transducer for use with a small diameter catheter should possess a</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">small chamber</span><span class="why">A <b>small chamber volume</b> means less fluid to accelerate, which raises the natural frequency. Exactly what is wanted.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">High compliance</span><span class="why"><b>Low</b> compliance — a stiff system. A compliant one absorbs the pressure wave and damps the signal.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">Soft diaphragm</span><span class="why">A <b>stiff</b> diaphragm, for the same reason.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Resonant frequency less than 5 hz</span><span class="why">The natural frequency must be <b>high</b> — ideally above <b>40 Hz</b>, and at the very least well clear of the highest harmonic of interest in the arterial waveform. A resonant frequency of 5 Hz sits squarely among the signal's own harmonics and would produce gross resonance and overshoot.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Large displacement of the diaphragm</span><span class="why"><b>Minimal</b> displacement. Any significant movement of the diaphragm means the system is compliant, which damps and distorts the trace.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Damping and natural frequency, which is what this is really about</h3>
+      <ul>
+        <li>The arterial waveform's <b>fundamental frequency is the heart rate</b> — 1–2 Hz — and faithful reproduction needs about the first <b>ten harmonics</b>, so a system responding flat to roughly 20 Hz and with a natural frequency above <b>40 Hz</b>.</li>
+        <li><b>Optimal damping coefficient is about 0.64</b>, a compromise: it gives the fastest response with the least overshoot.</li>
+        <li><b>Underdamped</b> (long, narrow, stiff tubing; catheter whip): <b>systolic overshoot, diastolic undershoot</b>, exaggerated pulse pressure. <b>Mean pressure stays accurate</b>, which is why mean is the number to trust when the trace looks wrong.</li>
+        <li><b>Overdamped</b> (air bubbles, clot, kinks, three-way taps, compliant tubing): a slurred trace, <b>underestimated systolic and overestimated diastolic</b>, again with an accurate mean.</li>
+        <li>Test it with the <b>fast-flush (square wave) test</b>: count the oscillations after the flush. One to two is about right; none means overdamped, many means underdamped.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q42">
+    <p class="ppq-h"><span class="ppn">42</span>The reaction of carbon dioxide with soda lime includes the</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Formation of sodium carbonate</span><span class="why">Sodium carbonate forms as an <b>intermediate</b>: carbon dioxide dissolves to carbonic acid, which reacts with sodium hydroxide to give sodium carbonate and water.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">Formation of calcium carbonate</span><span class="why">The <b>final</b> product. Sodium carbonate then reacts with calcium hydroxide to give calcium carbonate and regenerate the sodium hydroxide — so the small amount of sodium hydroxide acts catalytically.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Release of heat</span><span class="why">Strongly <b>exothermic</b>. A warm canister is the sign that absorption is taking place, and a cold one in a working circuit means exhausted absorbent.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Release of water</span><span class="why">Water is produced in the reaction, and water is also required for it — which is why soda lime contains about <b>15% water</b> and why a <b>dried-out</b> canister is both ineffective and dangerous.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">production of carbon monoxide</span><span class="why">With <b>desiccated</b> absorbent, and particularly with the older barium-containing formulations, the volatile agents degrade to <b>carbon monoxide</b> — most with desflurane and enflurane, least with sevoflurane. <em>Classically after a machine is left with the gas flows running over a weekend.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>Soda lime facts that get asked</h3>
+      <ul>
+        <li><b>Composition</b>: about <b>80% calcium hydroxide</b>, <b>4% sodium hydroxide</b>, 15% water, with silica as a hardener and a pH indicator. Potassium hydroxide has been removed from most modern formulations because of the carbon monoxide and Compound A risk.</li>
+        <li><b>Capacity</b> is of the order of <b>25 L of carbon dioxide per 100 g</b>.</li>
+        <li><b>Granule size 4–8 mesh</b> — a compromise between surface area for absorption and resistance to gas flow. Channelling is the practical failure mode.</li>
+        <li><b>Sevoflurane plus dry absorbent gives Compound A</b> (nephrotoxic in rats, never demonstrated in humans); <b>other volatiles plus dry absorbent give carbon monoxide</b>; <b>trichloroethylene plus soda lime gives dichloroacetylene</b> and cranial nerve palsies, which is why it was abandoned.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q43">
+    <p class="ppq-h"><span class="ppn">43</span>The solubility of a gas in a liquid</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">is inversely related to the temperature of the liquid</span><span class="why">Solubility falls as temperature rises — a warm fizzy drink loses its gas. <em>Clinically: hypothermia raises the blood–gas coefficient of a volatile, so more dissolves and the alveolar tension rises more slowly.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">depends upon the partial pressure of the gas in contact with the liquid</span><span class="why"><b>Henry's law.</b> The amount dissolved is directly proportional to the partial pressure of that gas above the liquid, at a given temperature.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">depends upon the type of gas</span><span class="why">Markedly. Compare the blood–gas coefficients of desflurane (0.42) and halothane (2.4), or the twentyfold difference between carbon dioxide and oxygen in water.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">is quantified using Dalton's Law</span><span class="why"><b>Henry's</b> law, not Dalton's. <b>Dalton's law</b> concerns the <b>partial pressures of gases in a mixture</b> — that each exerts the pressure it would exert if it alone occupied the volume. A straightforward swap, and a common one.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">is not affected by the nature of the liquid</span><span class="why">Very much affected — the whole concept of the <b>oil–gas</b> as against the <b>blood–gas</b> partition coefficient depends on it, and the difference between the two is what separates potency from speed of onset.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q44">
+    <p class="ppq-h"><span class="ppn">44</span>The following are true of critical temperature</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">the critical temperature for nitrous oxide is 48.5 c</span><span class="why"><b>36.5 °C</b> is the critical temperature of nitrous oxide, and it is a number worth knowing exactly, because it sits just below body temperature and only just above a hot summer day.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">the critical temperature is the temperature above which a gas cannot be liquified by pressure alone</span><span class="why">The definition: the temperature above which a substance cannot be liquefied however much pressure is applied.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">it is the temperature at which a gas begins to condense at normal atmospheric pressure</span><span class="why">That describes the <b>boiling point</b> — or more precisely the condensation point, which is the same temperature approached from the other side.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">it is the temperature at which a gas exists in equilibrium with its liquid phase</span><span class="why">A liquid and its vapour are in equilibrium at <b>any</b> temperature in a closed vessel, which is what saturated vapour pressure means. Nothing specific to the critical temperature.</span></span></li>
+      <li><span class="ans amb">?</span><span class="ol">E</span><span class="txt"><span class="st">it is the temperature above which a vapour obeys Boyle's law</span><span class="why"><b>Loosely true but not the definition, and best treated as false.</b> Above its critical temperature a substance is a <b>gas</b> rather than a vapour, and it does approximate ideal behaviour and so roughly obey Boyle's law — but real gases deviate from Boyle's law to some degree at any temperature, and obeying it is not what defines the critical temperature. <b>B is the statement the question is looking for.</b></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Vapour against gas, and why it matters at the cylinder</h3>
+      <ul>
+        <li><b>A vapour is below its critical temperature; a gas is above it.</b> That one sentence settles most of these questions.</li>
+        <li><b>Nitrous oxide, critical temperature 36.5 °C, critical pressure 72 bar.</b> In the cylinder at room temperature it is a <b>liquid under its own saturated vapour pressure</b> — so the gauge reads about 44 bar until the last of the liquid has gone, whatever the contents. <b>You weigh the cylinder</b>, and subtract the tare weight.</li>
+        <li><b>Oxygen, critical temperature −118 °C.</b> At room temperature it is far above critical, so it is a <b>compressed gas</b> and the gauge pressure <b>is</b> proportional to the contents.</li>
+        <li><b>Entonox has a pseudocritical temperature of about −7 °C</b>, below which the mixture can separate into a liquid nitrous oxide layer — the reason for the inversion procedure and for storage above 10 °C.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q45">
+    <p class="ppq-h"><span class="ppn">45</span>Concerning diffusion</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Fick's law relates rate of diffusion to concentration gradient</span><span class="why">Fick's law of diffusion: rate is proportional to <b>area</b> and the <b>concentration (or partial pressure) gradient</b>, and inversely proportional to <b>thickness</b>.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">at tissue level, carbon dioxide equilibration takes place in less than 0.1 sec</span><span class="why">Carbon dioxide equilibrates extremely fast at both ends of the circulation — well within the 0.75 s capillary transit time, and faster than oxygen, which takes about 0.25 s. <em>This is why carbon dioxide transfer is perfusion-limited and effectively never diffusion-limited.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">nitrous oxide diffuses more slowly than carbon dioxide at equal concentration gradients</span><span class="why">Nitrous oxide and carbon dioxide have the <b>same molecular weight of 44</b>, so Graham's law cannot separate them — the difference is entirely one of <b>solubility</b>, and carbon dioxide is far the more soluble. A neat question, because it forces you to use the right half of the diffusion equation.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Carbon monoxide is used in the measurement of pulmonary diffusing capacity</span><span class="why"><b>DLCO</b>. Carbon monoxide is used because its avid binding to haemoglobin keeps its capillary partial pressure near zero, so transfer is purely <b>diffusion-limited</b> — exactly what you want to measure. <em>Nitrous oxide is the standard example of a perfusion-limited gas.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Graham's law describes a direct correlation between rate of diffusion of a substance and its molecular size</span><span class="why"><b>Inversely</b>, and to the <b>square root</b> of molecular weight. Graham's law: lighter molecules diffuse faster — which is why helium is used to beat large-airway obstruction.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  </section>
+
+  <p class="src">Transcribed from the 2016 EDAIC Part I examination paper. Statement wording is as printed, including two obvious typesetting slips left uncorrected. The answers and explanations are this app’s.</p>
+  <a class="backlink" href="index.html">← All past papers</a>
+  <footer>High yield notes · EDAIC revision</footer>
+</div>
+
+<script>
+(function () {
+  var body = document.body;
+  var qs = [].slice.call(document.querySelectorAll('.ppq'));
+  var answered = qs.filter(function (q) { return q.querySelector('.rv'); });
+  var prog = document.getElementById('prog');
+
+  function update() {
+    if (!prog) return;
+    if (!body.classList.contains('hide-ans')) { prog.textContent = 'all answers shown'; return; }
+    var n = answered.filter(function (q) { return q.classList.contains('shown'); }).length;
+    prog.textContent = n + ' of ' + answered.length + ' revealed';
+  }
+
+  answered.forEach(function (q) {
+    var btn = q.querySelector('.rv');
+    btn.addEventListener('click', function () {
+      q.classList.toggle('shown');
+      btn.textContent = q.classList.contains('shown') ? 'Hide answers ▾' : 'Reveal answers ▸';
+      update();
+    });
+  });
+
+  var all = document.getElementById('toggleAll');
+  if (all) all.addEventListener('click', function () { body.classList.remove('hide-ans'); update(); });
+  var none = document.getElementById('hideAll');
+  if (none) none.addEventListener('click', function () {
+    body.classList.add('hide-ans');
+    answered.forEach(function (q) {
+      q.classList.remove('shown');
+      q.querySelector('.rv').textContent = 'Reveal answers ▸';
+    });
+    update();
+  });
+
+  // Self-marking, for statements that have no worked answer yet.
+  var KEY = 'edaic-pp-marks-v1';
+  var page = location.pathname.split('/').pop() || 'paper';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { store = {}; }
+  var mine = store[page] || (store[page] = {});
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+  var marks = [].slice.call(document.querySelectorAll('.ppl > li .mark'));
+  marks.forEach(function (m) {
+    var li = m.parentNode;
+    var q = li.closest('.ppq');
+    var id = (q ? q.id : '') + '-' + ((li.querySelector('.ol') || {}).textContent || '').trim();
+    [].slice.call(m.querySelectorAll('button')).forEach(function (b) {
+      if (mine[id] === b.dataset.v) b.classList.add('on');
+      b.addEventListener('click', function () {
+        var was = mine[id] === b.dataset.v;
+        [].slice.call(m.querySelectorAll('button')).forEach(function (o) { o.classList.remove('on'); });
+        if (was) delete mine[id]; else { mine[id] = b.dataset.v; b.classList.add('on'); }
+        save();
+      });
+    });
+  });
+
+  update();
+})();
+</script>
+<script src="../revised.js"></script>
+<script src="../highlights.js"></script>
+</body>
+</html>

@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2016 Paper B — EDAIC Part I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../notes/notes.css">
+<style>
+.pp-toolbar{position:sticky;top:0;z-index:20;background:var(--page);padding:10px 0 12px;
+  margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--hair)}
+.pp-btn{appearance:none;border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:13.5px;
+  border-radius:9px;padding:9px 14px;background:var(--trace);color:#fff;text-decoration:none;display:inline-block}
+.pp-btn.sec{background:#E4EAE5;color:var(--trace)}
+.pp-btn:hover{filter:brightness(1.1)}
+.pp-prog{margin-left:auto;font-size:13px;color:var(--soft);font-weight:600}
+.ppq{border-top:1px solid var(--hair);padding:15px 0 8px}
+.ppq:first-of-type{border-top:0;padding-top:2px}
+.ppq-h{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:17px;
+  line-height:1.32;letter-spacing:-.01em;margin:0 0 9px}
+.ppn{display:inline-block;min-width:26px;text-align:center;background:var(--trace);color:#fff;
+  border-radius:7px;font-size:13px;font-weight:800;padding:2px 6px;margin-right:8px;vertical-align:2px}
+.ppl{list-style:none;margin:0;padding:0}
+.ppl>li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;
+  border-bottom:1px solid #EDF1ED;font-size:14.8px}
+.ppl>li:last-child{border-bottom:0}
+.ppl .ol{flex:0 0 auto;font-weight:800;color:var(--soft);width:16px;font-size:13.5px;padding-top:1px}
+.ppl .txt{flex:1 1 auto;min-width:0}
+.ppl .st{display:block}
+.ppl .why{display:block;color:var(--soft);font-style:normal;font-size:13.9px;margin-top:4px}
+.ppl .why b{color:var(--ink)}
+.ans{flex:0 0 auto;display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;
+  border-radius:7px;font-weight:800;font-size:14px;color:#fff;font-family:"Bricolage Grotesque",sans-serif}
+.ans.t{background:var(--green)}
+.ans.f{background:var(--crimson)}
+.ans.amb{background:var(--amber)}
+body.hide-ans .ans{background:#DCE2DC;color:#DCE2DC}
+body.hide-ans .ppq:not(.shown) .why{display:none}
+body.hide-ans .ppq:not(.shown) .qnote{display:none}
+body.hide-ans .ppq.shown .ans.t{background:var(--green);color:#fff}
+body.hide-ans .ppq.shown .ans.f{background:var(--crimson);color:#fff}
+body.hide-ans .ppq.shown .ans.amb{background:var(--amber);color:#fff}
+.rv{appearance:none;border:0;background:none;cursor:pointer;font:inherit;font-size:12.5px;
+  font-weight:700;color:var(--blue);padding:7px 0 0}
+body:not(.hide-ans) .rv{display:none}
+.mark{flex:0 0 auto;display:flex;gap:4px;padding-top:1px}
+.mark button{appearance:none;border:1.5px solid var(--hair);background:#fff;cursor:pointer;
+  width:26px;height:26px;border-radius:7px;font:inherit;font-weight:800;font-size:12.5px;
+  color:var(--soft);line-height:1;padding:0}
+.mark button:hover{border-color:var(--soft)}
+.mark button.on[data-v="T"]{background:var(--green);border-color:var(--green);color:#fff}
+.mark button.on[data-v="F"]{background:var(--crimson);border-color:var(--crimson);color:#fff}
+.stemonly{font-size:13.6px;color:var(--soft);font-style:italic;margin:6px 0 0}
+.nokey{font-size:12.5px;color:var(--amber);font-weight:700;margin-top:6px}
+.pend{display:inline-block;background:#F1F4F1;color:#9AA8A0;border-radius:6px;font-size:11px;
+  font-weight:800;letter-spacing:.3px;padding:3px 7px;margin-left:6px;vertical-align:1px}
+</style>
+</head>
+<body class="hide-ans">
+<div class="wrap">
+
+  <a class="backlink" href="index.html">← All past papers</a>
+
+  <div class="newflag batch5"><b>NEW · NOT YET REVIEWED</b> Added 8 December 2026. The 2016 clinical paper as sat, transcribed in full.</div>
+
+  <header class="top">
+    <h1>2016 — Paper B</h1>
+    <p>The clinical paper from the 2016 sitting. Sixty stems, three hundred statements, complete.</p>
+  </header>
+
+  <section class="card">
+    <h2 class="kicker">Paper B · 2016</h2>
+    <p class="sub">All sixty stems are present. Paper B is the clinical half — anaesthetic management, obstetrics, paediatrics, regional technique and intensive care — against Paper A’s basic science.</p>
+    <div class="note hook">
+      <h3>Every statement on this paper has been worked out</h3>
+      <ul>
+        <li><b>No key was published for this paper</b>, so each verdict here is reasoned from standard physiology and pharmacology, with the reasoning shown. Treat it as a well-argued answer, not as an official one.</li>
+        <li><b>Answers start hidden.</b> Work the paper first, then reveal — question by question, or all at once from the bar above.</li>
+        <li><b>An amber <span class="ans amb">?</span> means the statement is genuinely ambiguous as written</b>, not that the answer is unknown. Those are worth reading even if you got the rest right.</li>
+      </ul>
+    </div>
+    
+    <div class="pp-toolbar">
+      <button class="pp-btn" id="toggleAll" type="button">Show all answers</button>
+      <button class="pp-btn sec" id="hideAll" type="button">Hide all</button>
+      <a class="pp-btn sec" href="paper-2016-a.html">Paper A ▸</a>
+      <span class="pp-prog" id="prog"></span>
+    </div>
+  </section>
+
+  <section class="card">
+
+  <div class="ppq" id="q1">
+    <p class="ppq-h"><span class="ppn">1</span>A decrease in thoraco-pulmonary compliance is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">Hyperventilation</span><span class="why">Hyperventilation does not of itself reduce compliance. <em>Ventilating at very large tidal volumes approaches total lung capacity, where the pressure–volume curve flattens — but that is overdistension, not the statement as written.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Acute bronchospasm</span><span class="why">Bronchospasm is a problem of <b>resistance</b>, not compliance. <em>It lowers <b>dynamic</b> compliance, because that measurement includes the resistive component — but static thoraco-pulmonary compliance is unchanged. The distinction is the point of the option.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">Reverse trenbelenburg (head up) position</span><span class="why">Head-up positioning lets the diaphragm and abdominal contents fall away from the thorax, so FRC and compliance both <b>improve</b>. The reason an obese or pregnant patient is positioned head-up for induction.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Pulmonary oedema</span><span class="why">Alveolar and interstitial fluid make the lung stiff. One of the most reliable causes, and the reason a falling compliance on the ventilator is an early warning of pulmonary oedema.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Induction of general anaesthesia</span><span class="why">General anaesthesia reduces compliance, principally by reducing FRC — some 15–20% beyond the fall already caused by lying supine — with atelectasis in dependent lung within minutes of induction.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>The causes, sorted</h3>
+      <ul>
+        <li><b>Lung</b>: pulmonary oedema, ARDS, fibrosis, consolidation, atelectasis, loss of surfactant, pulmonary congestion from any cause.</li>
+        <li><b>Chest wall</b>: obesity, kyphoscoliosis, circumferential burns, abdominal distension, pneumoperitoneum, pregnancy, Trendelenburg position, and simple muscle tension in a lightly anaesthetised patient.</li>
+        <li><b>Pleural</b>: effusion, haemothorax, pneumothorax.</li>
+        <li><b>A sudden intraoperative fall in compliance</b> should prompt: bronchial intubation, pneumothorax, circuit obstruction, light anaesthesia, pulmonary oedema, bronchospasm and surgical compression — in roughly that order of speed of correction.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q2">
+    <p class="ppq-h"><span class="ppn">2</span>In a patient with a hiatus hernia, anaesthetic complications at induction can be induced by</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">The use of ketamine for induction</span><span class="why">Ketamine is a poor choice here. Onset is slower than thiopentone or propofol, so the unprotected period is longer; it increases salivation; and emergence vomiting is common. <em>Its preservation of airway reflexes is a point in its favour, which is why this is the weakest of the five — but it is not the induction agent for a full stomach.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">preoperative therapy with histamine H2-receptor antagonists</span><span class="why">H₂ antagonists raise gastric pH and reduce gastric volume. <b>Protective</b>, not causative — this is the option asking you to read the stem carefully.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">the use of cricoid pressure</span><span class="why">Cricoid pressure causes complications of its own: it worsens the laryngoscopic view in up to half of cases, can obstruct the airway and make mask ventilation harder, reduces lower oesophageal sphincter tone, and <b>risks oesophageal rupture if the patient vomits actively against it</b> — which is why it is released if active vomiting occurs.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">the use of a laryngeal mask</span><span class="why">A laryngeal mask does <b>not</b> protect against aspiration of regurgitated gastric contents, and is the wrong device in a patient with a hiatus hernia.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">atropine premedication</span><span class="why">Atropine <b>reduces lower oesophageal sphincter tone</b> — an antimuscarinic effect on smooth muscle — so it increases the risk of reflux. <em>Glycopyrronium does the same. Metoclopramide does the opposite.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q3">
+    <p class="ppq-h"><span class="ppn">3</span>Likely causes of hypoxic, hypercarbic respiratory distress developing four hours after general anaesthesia for elective cholecystectomy include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">atelectasis</span><span class="why">Atelectasis is near-universal after upper abdominal surgery, and when extensive it produces both hypoxaemia and, through increased work of breathing and shallow splinted respiration, carbon dioxide retention.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">blood loss</span><span class="why">Blood loss causes hypotension, tachycardia and a metabolic acidosis — it does not cause <b>hypercarbia</b>. If anything the acidosis drives hyperventilation and lowers PaCO₂.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">metabolic acidosis</span><span class="why">Metabolic acidosis produces compensatory hyperventilation and therefore <b>hypo</b>carbia. The stem specifies hypercarbic, which rules this out.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">aspiration</span><span class="why">Aspiration causes hypoxaemia through shunt, and hypercarbia once the work of breathing becomes unsustainable.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">hypoventilation</span><span class="why">The direct and commonest answer — residual opioid, residual neuromuscular block, or both. <b>Hypoventilation is the only mechanism that raises PaCO₂ while lowering PaO₂ in a patient breathing air.</b></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q4">
+    <p class="ppq-h"><span class="ppn">4</span>Inherited disorders likely to cause morbidity during anaesthesia include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">malignant hyperpyrexia</span><span class="why">Autosomal dominant, usually a ryanodine receptor mutation on <b>chromosome 19</b>. The single most important inherited anaesthetic disease.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">acute porphyria</span><span class="why">The acute porphyrias — autosomal dominant. Thiopentone and the other barbiturates are absolutely contraindicated, as are etomidate, phenytoin and the sulphonamides.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Pierre Robin syndrome</span><span class="why">Micrognathia, glossoptosis and cleft palate — a <b>difficult airway</b> that is difficult in a specific and predictable way, and which improves with growth.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">phenylketonuria</span><span class="why">Phenylketonuria is managed by diet and causes <b>no specific anaesthetic morbidity</b>. The odd one out.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">dystrophia myotonica</span><span class="why">Dystrophia myotonica is one of the most dangerous conditions to anaesthetise: <b>suxamethonium provokes generalised myotonia</b> that may make ventilation impossible, there is marked sensitivity to opioids and induction agents, cardiac conduction defects are common, and bulbar and respiratory weakness make postoperative respiratory failure and aspiration likely. <em>Neostigmine can also provoke myotonia.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q5">
+    <p class="ppq-h"><span class="ppn">5</span>The in-vitro muscle test used to detect susceptibility to malignant hyperthermia is based upon the response of the muscle to</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">succinylcholine</span><span class="why">Suxamethonium is a <b>trigger</b> in vivo but is not used in the in-vitro contracture test.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">caffeine</span><span class="why"><b>Caffeine</b> and <b>halothane</b> are the two agents of the in-vitro contracture test, applied to a fresh muscle biopsy, usually from vastus medialis.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">halothane</span><span class="why">See B. The European protocol tests both separately; the North American protocol is similar with slightly different thresholds.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">dibucaine</span><span class="why">The <b>dibucaine number</b> is the test for atypical <b>plasma cholinesterase</b> — a completely different condition with a completely different problem. A deliberate and effective distractor.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">edrophonium (tensilon)</span><span class="why">The <b>Tensilon test</b> is for myasthenia gravis.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Malignant hyperthermia in brief</h3>
+      <ul>
+        <li><b>Autosomal dominant</b>, ryanodine receptor <b>RYR1</b> on chromosome 19 in the majority. Incidence roughly 1 in 15,000 paediatric and 1 in 50,000 adult anaesthetics.</li>
+        <li><b>Triggers</b>: all the volatile agents and <b>suxamethonium</b>. <b>Safe</b>: propofol, all the intravenous agents, nitrous oxide, the non-depolarising blockers, opioids and local anaesthetics.</li>
+        <li><b>The earliest sign is a rising end-tidal carbon dioxide</b> that will not respond to increased ventilation, with tachycardia; masseter spasm after suxamethonium; then rigidity, hyperthermia, acidosis, hyperkalaemia, arrhythmias, rhabdomyolysis and disseminated intravascular coagulation.</li>
+        <li><b>Dantrolene 2.5 mg/kg</b> repeated to 10 mg/kg, plus stop the trigger, 100% oxygen at high flow, hyperventilate, cool actively, and treat the hyperkalaemia and acidosis.</li>
+        <li><b>The IVCT remains the diagnostic standard</b>; genetic testing is useful when positive but a negative result does not exclude susceptibility, because of genetic heterogeneity.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q6">
+    <p class="ppq-h"><span class="ppn">6</span>Factors which increases the possibility of regurgitation at induction include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Obesity</span><span class="why">Raised intra-abdominal pressure, a higher incidence of hiatus hernia, larger gastric volume and a lower gastric pH — all increase the risk.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">Atropine premedication</span><span class="why">Antimuscarinics reduce lower oesophageal sphincter tone.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">The presence of nasogastric tube</span><span class="why">A nasogastric tube <b>splints the sphincter open</b> and renders it incompetent. <em>It should still be passed and aspirated when the stomach needs emptying — the point is that leaving it in does not make the patient safe, and it does not need removing before induction.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Face mask ventilation</span><span class="why">Mask ventilation, particularly at pressures above about 20 cmH₂O, insufflates the stomach, raising intragastric pressure and overcoming the barrier pressure.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Metoclopramide premedication</span><span class="why">Metoclopramide <b>raises</b> lower oesophageal sphincter tone and speeds gastric emptying. Protective, and given for exactly that purpose.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q7">
+    <p class="ppq-h"><span class="ppn">7</span>Major factors used to identify patients likely to develop postoperative pulmonary complications include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Site of operation</span><span class="why"><b>The single strongest predictor.</b> Upper abdominal and thoracic surgery carry by far the highest risk, because of diaphragmatic splinting and the inability to cough.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">smoking</span><span class="why">Smoking roughly doubles the risk. Stopping for 8 weeks or more gives the full benefit; stopping for 24–48 hours still lowers carboxyhaemoglobin and improves oxygen delivery.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">type of anaesthesia</span><span class="why">General anaesthesia carries a higher risk than regional for the same procedure, and a long duration — beyond about three hours — is itself a risk factor.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">sepsis</span><span class="why">Sepsis, and any acute respiratory infection, raise the risk substantially — the usual reason for deferring elective surgery.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">marked obesity</span><span class="why">Marked obesity reduces FRC, raises closing capacity above it, and makes effective coughing difficult. <em>Note that obesity is a weaker independent predictor than is often assumed once other factors are adjusted for — but it is a recognised one.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>The risk factors worth being able to list</h3>
+      <ul>
+        <li><b>Patient</b>: age over 60, <b>COPD</b>, smoking, heart failure, ASA grade 3 or more, poor exercise tolerance, obstructive sleep apnoea, hypoalbuminaemia, recent respiratory infection.</li>
+        <li><b>Procedure</b>: <b>site</b> (thoracic and upper abdominal worst), emergency surgery, duration over 3 hours, aortic surgery, general anaesthesia, long-acting neuromuscular blockade.</li>
+        <li><b>What reduces it</b>: stopping smoking, preoperative physiotherapy and incentive spirometry, <b>epidural analgesia</b>, lung-protective ventilation, avoiding residual neuromuscular block, and early mobilisation.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q8">
+    <p class="ppq-h"><span class="ppn">8</span>Clinical signs of congestive cardiac failure developing during general anaesthesia include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">distention of neck veins</span><span class="why">Raised jugular venous pressure from right-sided failure — though it is harder to see under the drapes than in clinic, and a central venous pressure trace usually gets there first.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">decrease in pulmonary compliance</span><span class="why">Pulmonary congestion stiffens the lung, so a <b>falling compliance</b> with rising airway pressures on a volume-controlled ventilator is often the first mechanical sign.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">hypotension</span><span class="why">Falling cardiac output and blood pressure.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">tachycardia</span><span class="why">Compensatory sympathetic response.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">bronchospasm</span><span class="why"><b>Cardiac asthma</b> — wheeze from peribronchial oedema and bronchial mucosal congestion. <em>Easily and dangerously mistaken for bronchospasm, and the mistake is important because the treatment is opposite.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q9">
+    <p class="ppq-h"><span class="ppn">9</span>Hoarseness or alteration in quality of the voice has been atributed to injury of the recurrent laryngeal nerve</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">by ischaemia resulting from an overinflated endotracheal cuff</span><span class="why">Cuff pressure exceeding mucosal capillary perfusion pressure — about <b>30 cmH₂O</b> — compresses the anterior branch of the recurrent laryngeal nerve against the thyroid cartilage. Hence cuff pressure monitoring, and the particular risk with nitrous oxide diffusing into the cuff.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">during ligation of a patent ductus arteriosus</span><span class="why">The <b>left</b> recurrent laryngeal nerve hooks under the arch of the aorta immediately beside the ductus arteriosus. A classic complication of ductal ligation.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">during surgery for carotid-subclavian bypass grafting</span><span class="why">The <b>right</b> recurrent laryngeal nerve hooks under the right subclavian artery.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">during carotid endarterectomy</span><span class="why">A recognised complication, along with hypoglossal and marginal mandibular nerve injury. <em>Bilateral carotid surgery risks bilateral recurrent laryngeal palsy and complete airway obstruction — which is why the vocal cords are checked before the second side is done.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">during pneumonectomy</span><span class="why">Particularly left pneumonectomy with mediastinal node dissection, where the nerve lies in the subaortic window.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q10">
+    <p class="ppq-h"><span class="ppn">10</span>Likely postoperative neurological deficits following a prolonged operation with the patient in lithotomy and a steep Trendelenburg position with shoe supports include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">foot drop</span><span class="why"><b>Common peroneal nerve</b> compressed against the head of the fibula by the lithotomy support — the commonest lower limb nerve injury in this position, and the reason for padding at that point.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">numbness of the lateral surface of both thighs</span><span class="why"><b>Lateral femoral cutaneous nerve</b>, compressed beneath the inguinal ligament by extreme hip flexion — meralgia paraesthetica. Bilateral, because the position is.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">numbness of the perineum</span><span class="why">Pudendal injury is associated with the <b>perineal post of a traction (fracture) table</b>, not with lithotomy supports.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">wrist drop</span><span class="why">Wrist drop is a <b>radial</b> nerve injury — an arm positioning problem, from compression against the vertical bar of the screen or the edge of the table. <em>Steep Trendelenburg does threaten the upper limb, but through the <b>brachial plexus</b> and shoulder braces, which gives a different pattern.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">incontinence</span><span class="why">Not a recognised consequence of positioning.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Positioning injuries worth knowing cold</h3>
+      <ul>
+        <li><b>Ulnar</b> — the commonest of all. Compression at the medial epicondyle; pronated, extended arm; men more than women. <b>Supinate the forearm and pad the elbow.</b></li>
+        <li><b>Brachial plexus</b> — arm abducted beyond 90°, shoulder braces in Trendelenburg, head turned away, sternal retraction. The second commonest.</li>
+        <li><b>Common peroneal</b> — lithotomy supports at the fibular head. Foot drop and loss of sensation over the dorsum of the foot.</li>
+        <li><b>Saphenous</b> — medial tibial condyle against the lithotomy support.</li>
+        <li><b>Radial</b> — spiral groove of the humerus against the table edge or screen bar.</li>
+        <li><b>Compartment syndrome of the calf</b> — prolonged lithotomy with the legs elevated, over about four hours. <b>Lower the legs periodically.</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q11">
+    <p class="ppq-h"><span class="ppn">11</span>Concerning preoperative investigations</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">The degree of tracheal obstruction caused by retrosternal thyroid enlargement can be assessed on a routine chest x-ray</span><span class="why">A plain chest radiograph may show tracheal <b>deviation</b> or retrosternal shadowing, but it cannot quantify the <b>degree of narrowing</b>. That needs <b>CT</b>, and the functional consequence is best shown by <b>flow–volume loops</b> — flattening of the inspiratory limb for an extrathoracic lesion, the expiratory limb for an intrathoracic one.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Haemoglobin and serum electrolytes are indicated before outpatient anaesthesia</span><span class="why">Investigations should be driven by the patient and the procedure, not by the fact of anaesthesia. Routine haemoglobin and electrolytes before day-case surgery in a fit adult are <b>not</b> indicated — a position formalised by the NICE preoperative testing guidance.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">A normal electrocardiogram (ECG) does not exclude severe coronary disease</span><span class="why">A resting electrocardiogram is normal in roughly <b>half</b> of patients with stable angina, and it may be normal between episodes in much more severe disease. <em>A normal ECG excludes nothing; functional capacity is the more useful bedside test.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Coagulation parameters are important in patients receiving low-dose aspirin therapy</span><span class="why">Aspirin impairs platelet <b>function</b>, which a routine coagulation screen does not measure at all — the prothrombin time and APTT are both normal. Testing them is a waste.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Serum creatine phosphokinase (CPK) concentration is a reliable indicator of the risk developing malignant hyperthermia</span><span class="why">Creatine kinase is raised in some susceptible individuals but is <b>neither sensitive nor specific</b>, and a normal value excludes nothing. The in-vitro contracture test is the standard, with genetic testing as an adjunct.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q12">
+    <p class="ppq-h"><span class="ppn">12</span>Factors contributing to the hypotension, which follows release of the aortic clamp after resection of an abdominal aortic aneurysm, include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Unreplaced blood loss</span><span class="why">Blood loss during the dissection is frequently underestimated, and the clamp masks it until it is released.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">Metabolic acidosis</span><span class="why">Washout of lactate and other acid metabolites from the ischaemic lower body depresses myocardial contractility and blunts the response to catecholamines.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Loss of fluid into the bowel</span><span class="why">Third-space loss into an ischaemic, handled bowel and into the retroperitoneum is substantial and continues after the operation.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Endotoxaemia</span><span class="why">Gut ischaemia during cross-clamping allows bacterial translocation and endotoxin release — part of the systemic inflammatory response that follows.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">A sudden decrease in systemic vascular resistance</span><span class="why"><b>Declamping shock.</b> Reactive hyperaemia in the ischaemic bed produces an abrupt fall in systemic vascular resistance. <em>Mitigated by releasing the clamp slowly, loading with fluid beforehand to a higher filling pressure, and warning the surgeon before release.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q13">
+    <p class="ppq-h"><span class="ppn">13</span>The intraoperative development of a 2 mm ST segment depression in lead of the electrocardiogram (ECG) associated with hypertension is evidence of</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">rotation of the cardiac axis</span><span class="why">Axis rotation changes QRS morphology, not the ST segment.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">adrenergic stimulation</span><span class="why">The <b>hypertension</b> is evidence of adrenergic stimulation. The <b>ST depression</b> is evidence of what the adrenergic stimulation has caused — ischaemia. <em>Read what the question attaches the evidence to.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">acute myocardial infarction</span><span class="why">ST <b>depression</b> indicates subendocardial ischaemia. Infarction is a diagnosis made on the combination of symptoms, serial ECG changes and a rise and fall in troponin — not on a single intraoperative ST shift.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">myocardial ischaemia</span><span class="why"><b>1 mm or more of horizontal or downsloping ST depression</b> is the accepted criterion for myocardial ischaemia; 2 mm is unambiguous. <em>Lead II detects inferior ischaemia and V5 anterolateral; the combination catches about 80% of events, which is why both are monitored.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">sevoflurane induced myocardial depression</span><span class="why">Volatile-induced myocardial depression lowers blood pressure; it does not produce ST depression, and the stem specifies hypertension.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q14">
+    <p class="ppq-h"><span class="ppn">14</span>prolonged postoperative respiratory insufficiency following the use of vecuronium can occur in patients treated with</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">ondansetron</span><span class="why">A 5-HT₃ antagonist with no action at the neuromuscular junction.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">gentamicin</span><span class="why"><b>Aminoglycosides</b> impair presynaptic acetylcholine release and reduce postsynaptic sensitivity. The classic antibiotic cause, along with the polymyxins, clindamycin and lincomycin. <em>Partially reversed by calcium.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">an infusion of magnesium sulfate</span><span class="why"><b>Magnesium</b> competes with calcium at the prejunctional membrane and reduces acetylcholine release, as well as stabilising the postsynaptic membrane. Clinically important in a woman treated for pre-eclampsia.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">penicillin</span><span class="why">Penicillins have no neuromuscular effect.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Procaine</span><span class="why">Local anaesthetics potentiate non-depolarising blockade, by reducing acetylcholine release and by a direct membrane effect. <em>Procaine is also hydrolysed by plasma cholinesterase, so it competes with the metabolism of suxamethonium and mivacurium — relevant to a different question, but worth keeping straight.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q15">
+    <p class="ppq-h"><span class="ppn">15</span>In a patient with sickle-cell anaemia, anaesthetic problems are associated with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Hypothermia</span><span class="why">Cold causes vasoconstriction and stasis, both of which promote sickling. <b>Keep the patient warm</b> — one of the four pillars, with oxygenation, hydration and analgesia.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Metabolic alkalosis</span><span class="why">It is <b>acidosis</b> that promotes sickling, by right-shifting the dissociation curve and increasing deoxyhaemoglobin S. Alkalosis is not a trigger.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">the use of a tourniquet</span><span class="why">A tourniquet creates exactly the conditions that provoke sickling — stasis, hypoxia and acidosis in the isolated limb. <b>Relatively contraindicated</b>; if used, exsanguinate carefully and keep the time short.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">dehydration</span><span class="why">Dehydration raises blood viscosity and intracellular haemoglobin concentration, both of which promote polymerisation. Generous hydration throughout the perioperative period.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">hyperventilation</span><span class="why">Hyperventilation produces alkalosis, which is not a trigger. <em>Hypoventilation and hypoxaemia are what to avoid.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Sickle cell in the perioperative period</h3>
+      <ul>
+        <li><b>Screen before anaesthetising anyone of African, Caribbean, Mediterranean, Middle Eastern or Indian origin whose status is unknown.</b> Sickledex detects HbS but does <b>not</b> distinguish trait from disease — <b>electrophoresis does</b>.</li>
+        <li><b>HbS polymerises when deoxygenated.</b> Trait (HbAS, about 40% HbS) sickles only at an oxygen tension of about 2.5 kPa and is generally safe; disease (HbSS, 80–95% HbS) sickles at about 5.5 kPa, which is within the venous range.</li>
+        <li><b>Transfuse to a haemoglobin of about 100 g/L</b> before major surgery — and <b>no higher</b>, because hyperviscosity itself provokes crisis. Simple transfusion is as effective as exchange for most surgery.</li>
+        <li><b>Avoid</b>: hypoxia, hypothermia, dehydration, acidosis, stasis, pain and infection. <b>Regional anaesthesia is not contraindicated</b>, but the hypotension and consequent stasis must be prevented.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q16">
+    <p class="ppq-h"><span class="ppn">16</span>When performing an interscalene brachial plexus block</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">The superficial cervical plexus may be blocked</span><span class="why">Spread cephalad in the interscalene groove commonly blocks the superficial cervical plexus, giving anaesthesia over the cape of the shoulder. Often useful rather than unwanted.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">The volume of anaesthetic necessary is greater than for a block at the axilla</span><span class="why">The other way round. An interscalene block needs <b>less</b> volume — classically 20–30 mL, and as little as 5–10 mL under ultrasound — because the trunks are tightly packed. An axillary block needs 40 mL or more to reach four separate terminal nerves.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">An ultrasound guided technique avoids blocking the phrenic nerve</span><span class="why">Ultrasound and low volumes <b>reduce</b> the incidence substantially, but do not abolish it. <b>Phrenic palsy approaches 100% with landmark techniques</b> and remains common even with 5 mL. <em>Hence the block is relatively contraindicated in significant respiratory disease and absolutely so with a contralateral phrenic palsy.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Subarachnoid injection of anaesthetic is a potential complication</span><span class="why">The needle points toward the intervertebral foramen, so injection into a dural cuff can produce a <b>total spinal</b>, and epidural spread is also described. <b>Vertebral artery injection</b> — causing an immediate seizure after a tiny dose — is the other catastrophic complication.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">The onset of the block occurs at the distal portion of the arm and progresses proximally</span><span class="why">Onset is <b>proximal first</b>. The upper trunk (C5–C6) is closest to the needle, so the shoulder and lateral arm go first, and the <b>ulnar border (C8–T1) is characteristically spared</b> — which is why interscalene is a shoulder block and not a hand block.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q17">
+    <p class="ppq-h"><span class="ppn">17</span>Which of the following are accepted standard landmark for median nerve block at the elbow?</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">basilic vein</span><span class="why">Not a landmark for the median nerve.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">olecranon process</span><span class="why">The olecranon, with the medial epicondyle, is the landmark for the <b>ulnar</b> nerve in its groove.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">medial head of the triceps</span><span class="why">Not a recognised landmark.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">brachial artery</span><span class="why"><b>The brachial artery is the landmark.</b> At the elbow the median nerve lies <b>immediately medial to the brachial artery</b>, on the line between the two epicondyles, medial to the biceps tendon.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">cephalic vein</span><span class="why">Not a landmark.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>The three nerves at the elbow and wrist</h3>
+      <ul>
+        <li><b>Median — elbow</b>: medial to the brachial artery at the intercondylar line. <b>Wrist</b>: between palmaris longus and flexor carpi radialis, about 2 cm proximal to the crease.</li>
+        <li><b>Ulnar — elbow</b>: in the groove between the medial epicondyle and the olecranon, though injection there risks pressure injury. <b>Wrist</b>: beside the ulnar artery, under flexor carpi ulnaris.</li>
+        <li><b>Radial — elbow</b>: lateral to the biceps tendon, between brachioradialis and brachialis. <b>Wrist</b>: a subcutaneous field block over the anatomical snuffbox, because it has already divided.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q18">
+    <p class="ppq-h"><span class="ppn">18</span>Appropriate sites for blockade of the lateral femoral cutaneous nerve include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">the greater trochanter of the femur</span><span class="why">Not a landmark for this nerve.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">the anterior superior iliac spine</span><span class="why"><b>The anterior superior iliac spine is the landmark</b> — the nerve passes beneath the inguinal ligament about 1–2 cm medial and inferior to it. Injection is made there, above and below the fascia lata.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">the pubis</span><span class="why">Too medial — the obturator nerve territory.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">the femoral artery above inguinal ligament</span><span class="why">Not a reliable approach for this nerve. <em>A fascia iliaca block, made lateral to the femoral artery and <b>below</b> the inguinal ligament, does reach it — but that is a different block, and the statement specifies above the ligament.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">1-3 and L4 paravertebrally</span><span class="why">A <b>lumbar plexus (psoas compartment) block</b> at L3–L4 reliably covers the lateral femoral cutaneous nerve along with the femoral and obturator nerves. <em>The option is garbled in the source but the intended answer is paravertebral lumbar plexus blockade.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q19">
+    <p class="ppq-h"><span class="ppn">19</span>Peribulbar block</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">dilates the pupil</span><span class="why">The short ciliary nerves and ciliary ganglion are blocked, so the pupil becomes <b>fixed and dilated</b>. Expected, and not a sign of catastrophe — though it does mean the pupil is useless as a neurological sign afterwards.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">prevents lacrimation</span><span class="why">The parasympathetic secretomotor supply to the lacrimal gland runs within the orbit, so lacrimation is reduced. <em>Which is why the eye needs protecting from drying.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">initially increases intraocular pressure</span><span class="why">Injecting 6–10 mL into a closed bony orbit <b>raises intraocular pressure immediately</b>. This is precisely why <b>ocular compression</b> is applied afterwards — to lower the pressure again and to help the local anaesthetic spread.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">reliably prevents the oculocardiac reflex</span><span class="why">It does <b>not</b> reliably prevent the oculocardiac reflex, and the block itself — through pressure and traction on the globe — can <b>provoke</b> it. Monitor the ECG during placement.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">prohibits the use of ocular compression</span><span class="why">The opposite: ocular compression is <b>routinely used after</b> a peribulbar block, for the reasons in C. <em>It is avoided after an open-globe injury or where there is any question of a ruptured globe.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Peribulbar against retrobulbar</h3>
+      <ul>
+        <li><b>Peribulbar</b>: needle stays <b>outside the muscle cone</b>, shorter (25 mm), larger volume (6–10 mL), slower onset, two injections often needed, and less akinesia. <b>Safer</b>, and the reason it largely replaced retrobulbar.</li>
+        <li><b>Retrobulbar</b>: inside the cone, 3–5 mL, fast and dense. But a much higher risk of <b>retrobulbar haemorrhage, globe perforation, optic nerve damage and brainstem anaesthesia</b> from injection along the optic nerve sheath.</li>
+        <li><b>Brainstem anaesthesia</b> presents within minutes as drowsiness, contralateral amaurosis, convulsions, respiratory arrest and cardiac arrest. Supportive treatment; it resolves in an hour or two.</li>
+        <li><b>Sub-Tenon's block</b> is the modern alternative — a blunt cannula, no sharp needle in the orbit, and far the best safety record.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q20">
+    <p class="ppq-h"><span class="ppn">20</span>A combined sciatic and femoral nerve block will produce anaesthesia in the areas supplied by the following nerves</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">peroneal</span><span class="why">The common peroneal nerve is a terminal branch of the sciatic.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">obturator</span><span class="why">The <b>obturator</b> nerve is a separate branch of the lumbar plexus and is covered by <b>neither</b> block. It supplies the medial thigh and part of the hip and knee joint capsule — which is why a sciatic plus femoral block can leave medial thigh sensation and why a separate obturator block is needed for bladder-wall surgery near the obturator nerve.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">tibial</span><span class="why">The tibial nerve is the other terminal branch of the sciatic.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">lateral cutaneous nerve of the thigh</span><span class="why">The <b>lateral cutaneous nerve of the thigh</b> is a separate lumbar plexus branch and is not covered. <em>It may be caught by a high-volume "3-in-1" or fascia iliaca technique, but not by a femoral nerve block proper.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">saphenous</span><span class="why">The saphenous nerve is the terminal <b>sensory</b> branch of the femoral nerve, supplying the medial leg below the knee down to the medial malleolus — the reason a femoral block is needed as well as a popliteal block for foot and ankle surgery.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q21">
+    <p class="ppq-h"><span class="ppn">21</span>Appropriate management of an Afro-Caribean child requiring open reduction of a compound lower limb fracture, who has haemoglobin of 7.8 g/dL (78 g/l or 4.84 mmol/l) and haematocrit of 23% despite apparently minimal blood loss includes</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">obtaining haemoglobin electrophoresis</span><span class="why"><b>Haemoglobin electrophoresis is essential.</b> An anaemia out of proportion to the blood loss in a child of this background is sickle cell disease until proved otherwise, and electrophoresis — unlike a sickle solubility test — distinguishes disease from trait.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">preoperative transfusion to a haemoglobin of 100 g/L (10 g/dl, 6.206 mmol/L)</span><span class="why"><b>Simple transfusion to a haemoglobin of about 100 g/L</b> before major surgery is standard, and the TAPS trial supported it for medium-risk procedures. <em>Not higher, because hyperviscosity itself provokes crisis; exchange transfusion is reserved for very high-risk surgery or a very high HbS fraction.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">intravenous administration of hydrocortisone</span><span class="why">There is no role for hydrocortisone. Steroids are not part of sickle cell management and have been associated with rebound crisis.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">using hypotensive anaesthesia to avoid further blood loss</span><span class="why"><b>Hypotensive anaesthesia is wrong here.</b> Sickling is driven by hypoxia, acidosis, stasis and hypothermia, and deliberate hypotension delivers low flow to a limb that is already compromised. Keep the child warm, well filled, well oxygenated and normotensive instead.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">using a thigh tourniquet</span><span class="why">A thigh tourniquet produces stasis, hypoxia and acidosis in the limb — the precise conditions that provoke sickling. <b>Relatively contraindicated.</b></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>Sickle cell disease — the perioperative checklist</h3>
+      <ul>
+        <li><b>Confirm the diagnosis</b> with haemoglobin <b>electrophoresis</b> (or HPLC), which quantifies HbS and separates disease from trait. A sickle solubility test (Sickledex) is positive in both and so settles nothing.</li>
+        <li><b>Transfuse to about 100 g/L</b>, no higher — hyperviscosity itself precipitates crisis. The TAPS trial showed preoperative transfusion reduced complications in medium-risk surgery.</li>
+        <li><b>The four triggers to avoid</b>: hypoxia, acidosis, dehydration and stasis — add hypothermia and pain, which drive the same pathway.</li>
+        <li><b>Practical consequences</b>: generous warmed fluids, high inspired oxygen, active warming, good analgesia, early mobilisation, and <b>avoid tourniquets and deliberate hypotension</b>.</li>
+        <li><b>Watch for</b> acute chest syndrome in the first 72 hours — the commonest serious postoperative complication and the commonest cause of death.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q22">
+    <p class="ppq-h"><span class="ppn">22</span>In patients with right-to-left intracardiac shunts</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">shunting is reduced with systemic hypotension</span><span class="why">The opposite. Right-to-left shunting is driven by the balance of pulmonary and systemic vascular resistance, so <b>a fall in systemic resistance increases</b> right-to-left flow. Maintaining systemic vascular resistance is the central haemodynamic goal — which is why phenylephrine is the pressor of choice in a tetralogy spell.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">induction of intravenous anaesthesia is slower than normal</span><span class="why"><b>Faster.</b> Shunted blood bypasses the pulmonary circulation and carries the drug straight to the brain, so the effect-site concentration rises sooner. <b>Reduce the dose and give it slowly.</b></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">shunting is reduced by positive end-expiratory pressure (PEEP)</span><span class="why">PEEP <b>raises</b> pulmonary vascular resistance, which increases right-to-left shunting. Avoid high airway pressures.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">induction of inhalation anaesthesia is slower than normal</span><span class="why"><b>Slower</b>, because some of the cardiac output never reaches the alveoli to pick up agent, so arterial partial pressure rises more slowly. <em>The two statements together are the examinable pair: intravenous faster, inhalational slower.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">central cyanosis occurs</span><span class="why">Desaturated blood entering the systemic circulation — the defining consequence, and one that will not correct with oxygen.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q23">
+    <p class="ppq-h"><span class="ppn">23</span>causes of failure to pace a heart by an implanted pacemaker include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">fibrosis over myocardial electrodes</span><span class="why">Fibrosis at the electrode–myocardium interface <b>raises the pacing threshold</b>, so a previously adequate output no longer captures. The commonest late cause.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">heart rate faster than the pacemaker rate</span><span class="why">A demand pacemaker is <b>inhibited</b> by an intrinsic rate above its programmed rate, so no spikes appear. <em>Strictly this is correct function rather than failure, which is exactly why it is offered — "failure to pace" on the trace is not the same as pacemaker malfunction.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">pacemaker power loss</span><span class="why">Battery depletion. Characteristically preceded by a fall in the magnet rate, which is why the magnet rate is checked at follow-up.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">decrease in pacing threshold of the heart</span><span class="why">A <b>decrease</b> in threshold makes capture <b>easier</b>. It is an <b>increase</b> in threshold that causes failure to capture — from fibrosis, infarction at the lead tip, hyperkalaemia, acidosis, hypoxia, or antiarrhythmic drugs.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">digitalis toxicity</span><span class="why">Digoxin, like the class I antiarrhythmics, <b>raises the pacing threshold</b> and can cause loss of capture.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Pacemakers in theatre</h3>
+      <ul>
+        <li><b>Know the indication, the mode and the dependence.</b> A pacemaker-dependent patient needs a plan for asystole; a patient with an intrinsic rhythm does not.</li>
+        <li><b>Use bipolar diathermy.</b> If monopolar is unavoidable: short bursts, lowest power, return plate so the current path is nowhere near the device, and have external pacing and defibrillation immediately available.</li>
+        <li><b>A magnet converts most pacemakers to asynchronous (VOO/DOO) mode</b> — but over an <b>ICD</b> it suspends tachyarrhythmia detection and does <b>not</b> change the pacing mode. The two devices respond quite differently, and confusing them is dangerous.</li>
+        <li><b>Suxamethonium fasciculation</b> can be sensed as intrinsic activity and inhibit a demand pacemaker. So can shivering and diathermy.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q24">
+    <p class="ppq-h"><span class="ppn">24</span>In a patient with traumatic quadriplegia of one week duration, likely problems include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">hypotension resulting from intermittent positive pressure ventilation (IPPV)</span><span class="why">With sympathetic outflow interrupted there is no compensatory vasoconstriction, so the fall in venous return caused by positive pressure ventilation produces <b>marked hypotension</b>. These patients need generous filling and often a vasopressor.</span></span></li>
+      <li><span class="ans amb">?</span><span class="ol">B</span><span class="txt"><span class="st">adductor spasm of the legs</span><span class="why">Depends on exactly where in the course the patient is. <b>Spinal shock — flaccidity and areflexia — typically lasts days to a few weeks</b>, so at one week most patients are still flaccid. Reflex activity and adductor spasm appear as it resolves. <em>At one week it could genuinely be either, which is why the timing in the stem matters.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">increased resistance to succinylcholine</span><span class="why">Not resistance — <b>a lethal hyperkalaemic response</b>. Upregulated extrajunctional acetylcholine receptors cause massive potassium release and cardiac arrest. <b>Suxamethonium is contraindicated from about 72 hours after the injury until several months later.</b> <em>The option is offered as "resistance" precisely because the real danger is the opposite.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">hyperthermia</span><span class="why"><b>Poikilothermia.</b> With thermoregulation lost below the lesion — no vasoconstriction, no shivering, no sweating — the patient drifts toward ambient temperature, so hyperthermia in a warm environment is as real a risk as hypothermia in a cold one.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Bladder distension</span><span class="why">An atonic bladder with retention and overflow during spinal shock. <em>Later, a distended bladder becomes the commonest trigger of <b>autonomic dysreflexia</b>.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q25">
+    <p class="ppq-h"><span class="ppn">25</span>End-tidal C02 concentration during anaesthesia for craniotomy in a paralyse ventilated patient</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">varies significantly with the depth of anaesthesia</span><span class="why">In a <b>paralysed, ventilated</b> patient minute ventilation is fixed by the machine, so end-tidal carbon dioxide does not track depth of anaesthesia. <em>In a spontaneously breathing patient it very much would.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">rises as a result of air embolism</span><span class="why">Venous air embolism causes end-tidal carbon dioxide to <b>FALL</b>, often abruptly — air in the pulmonary circulation creates alveolar dead space. <b>A sudden unexplained drop in end-tidal carbon dioxide is one of the earliest and most useful signs</b>, together with a rise in end-tidal nitrogen and the mill-wheel murmur. <em>Getting this direction the wrong way round is the trap.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">should be maintained below 2.5 kPa (18 mmHg)</span><span class="why">Far too low. <b>Aim for about 4.0–4.5 kPa.</b> Below roughly 3.5 kPa the vasoconstriction becomes severe enough to risk cerebral ischaemia, and the effect on intracranial pressure is in any case transient as bicarbonate equilibrates.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">is inaccurate in patients in the sitting position</span><span class="why">The sitting position reduces pulmonary artery pressure at the apex, creating West zone 1 and alveolar dead space, so the <b>arterial to end-tidal gradient widens</b> and end-tidal carbon dioxide underestimates arterial. Confirm against a blood gas.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">is related to cardiac output</span><span class="why">End-tidal carbon dioxide depends on delivery of carbon dioxide to the lungs, so it falls with cardiac output. <b>The basis of its use as a measure of chest compression quality and as the earliest indicator of return of spontaneous circulation.</b></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q26">
+    <p class="ppq-h"><span class="ppn">26</span>In a patient with low intracranial compliance, cerebrospinal pressure is increased by</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">hypercapnea</span><span class="why">Cerebral vasodilatation. Cerebral blood flow changes by roughly <b>1–2 mL/100 g/min per mmHg</b> of PaCO₂, and in a non-compliant skull a small volume increase produces a large pressure rise.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">hypocapnea</span><span class="why">Hypocapnia causes vasoconstriction and <b>lowers</b> intracranial pressure — the basis of acute hyperventilation as a holding measure. <em>The effect wanes over hours as cerebrospinal fluid bicarbonate equilibrates, and profound hypocapnia risks ischaemia.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Halothane</span><span class="why"><b>Halothane is the most potent cerebral vasodilator of the volatile agents</b>, and raises intracranial pressure most. The order is halothane &gt; enflurane &gt; desflurane &gt; isoflurane &gt; sevoflurane. <em>All of them uncouple flow from metabolism to some degree; below about 1 MAC the effect is small.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Ketamine</span><span class="why">Ketamine classically raises intracranial pressure, by cerebral vasodilatation and increased metabolic rate. <em>The modern evidence in sedated, ventilated patients with controlled carbon dioxide is far less alarming, and ketamine is used in head injury in some units — but for the examination, it raises it.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">propofol</span><span class="why">Propofol <b>reduces</b> cerebral metabolic rate and, with flow–metabolism coupling intact, cerebral blood flow and intracranial pressure fall with it. <em>The reason it is the induction agent of choice in neuroanaesthesia — with the caveat that it also lowers mean arterial pressure, and cerebral perfusion pressure is the difference between the two.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q27">
+    <p class="ppq-h"><span class="ppn">27</span>Relaxation of the gravid uterus is rapidly achieved with</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">Spinal anaesthesia</span><span class="why">A spinal blocks the <b>somatic and sympathetic</b> supply but has no relaxant effect on uterine muscle, which is myogenic. <em>It does not cause uterine atony, and it does not relieve it.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Nitrous oxide</span><span class="why">Nitrous oxide has no uterine relaxant effect — the reason it can be used in obstetric anaesthesia without concern for tone.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Isoflurane</span><span class="why">All the volatile agents relax the uterus in a dose-dependent way, significantly above about <b>1 MAC</b>. Useful when relaxation is wanted; a cause of atony and haemorrhage when it is not.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Nitroglycerin</span><span class="why"><b>Glyceryl trinitrate is the fastest and the usual first choice</b> — 50–100 µg intravenously, or sublingual spray — because its onset is within seconds and it wears off within minutes. Used for retained placenta, uterine inversion, cord prolapse, breech extraction and a difficult delivery at caesarean section.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Salbutamol</span><span class="why">Beta-2 agonists relax uterine muscle and are used as tocolytics. <b>Slower in onset than glyceryl trinitrate</b>, and with the usual beta-2 effects — tachycardia, tremor, hypokalaemia, hyperglycaemia and, in pregnancy, a real risk of pulmonary oedema.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q28">
+    <p class="ppq-h"><span class="ppn">28</span>Induction of sevoflurane anaesthesia is faster during the last trimester of pregnancy because</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">the minimum alveolar concentration (MAC) of sevoflurane is lower</span><span class="why"><b>MAC falls by about a third</b> in pregnancy, from progesterone and endogenous endorphins. So although strictly MAC affects the <b>dose</b> required rather than the <b>rate</b> of rise, the clinical end-point is reached sooner — which is what the question means by faster.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">cardiac output is higher</span><span class="why"><b>The odd one out.</b> Cardiac output rises by about 40% in pregnancy, and a <b>high cardiac output SLOWS</b> the rise of alveolar partial pressure, because more agent is removed from the alveolus per unit time. This single option opposes the others.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">anaemia decreases the blood-gas solubility coefficient</span><span class="why">The physiological anaemia and the fall in plasma protein concentration both reduce the <b>blood–gas partition coefficient</b> slightly, so less agent dissolves and the alveolar partial pressure rises faster. A small effect, but in the right direction.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">functional residual capacity is lower</span><span class="why"><b>FRC falls by about 20%</b>, so there is a smaller reservoir to wash out — probably the single largest contributor.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">minute ventilation is higher</span><span class="why"><b>Minute ventilation rises by about 50%</b>, delivering agent to the alveoli faster. Together with the reduced FRC this gives a markedly increased alveolar ventilation to FRC ratio.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>The same physiology, read as a hazard</h3>
+      <ul>
+        <li>Everything that speeds inhalational induction in pregnancy also speeds <b>desaturation</b>: a reduced oxygen store and a raised oxygen consumption.</li>
+        <li><b>Reduced MAC plus faster uptake means it is easy to overdose</b> — hypotension, and uterine relaxation above 1 MAC.</li>
+        <li><b>Preoxygenate properly</b> — three minutes of tidal breathing or eight vital capacity breaths — and expect to have less time than instinct suggests.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q29">
+    <p class="ppq-h"><span class="ppn">29</span>Appropriate airway management in a child with Pierre Robin syndrome undergoing cleft palate repair includes</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">awake extubation</span><span class="why">Awake, fully reversed, and in full control of the airway before the tube comes out. The combination of a shared airway, a fresh repair and a difficult airway leaves no margin.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">leaving a traction suture in the tongue</span><span class="why">A <b>tongue stitch</b> is standard practice after cleft palate repair in a child with Pierre Robin sequence — traction on it pulls the tongue forward if glossoptosis obstructs the airway afterwards, without instrumenting the repair.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">placing the patient in a prone position after extubation</span><span class="why">Prone or lateral positioning lets the tongue fall forward under gravity, relieving glossoptosis. <b>The same manoeuvre that relieves the airway obstruction in infancy.</b></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">oropharyngeal airway after extubation</span><span class="why">An oropharyngeal airway risks damaging the fresh palatal repair. Avoid.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">routine insertion of a nasopharyngeal airway after extubation</span><span class="why">Not <b>routine</b>, for the same reason — though a nasopharyngeal airway, carefully placed and often left in by the surgeon at the end, is used in selected children. <em>The word "routine" is doing the work.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q30">
+    <p class="ppq-h"><span class="ppn">30</span>Induction of anaesthesia with in halation agents is more rapid in infants than in Adults because infants have a</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">relatively larger tidal volume (mL/kg)</span><span class="why">Tidal volume per kilogram is much the same as in the adult, about <b>6–8 mL/kg</b>. It is the <b>respiratory rate</b> that is far higher, which is what raises alveolar ventilation to 100–150 mL/kg/min against the adult's 60.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">Greater cardiac index</span><span class="why">A higher cardiac index would ordinarily slow induction — but in the infant a <b>much greater proportion of the cardiac output goes to the vessel-rich group</b>, the brain included, so the effect site equilibrates faster. One of the three accepted reasons.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">Relatively larger blood volume (ml/kg)</span><span class="why">A larger blood volume per kilogram would, if anything, <b>slow</b> induction by providing a larger reservoir. It is not the explanation.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">smaller functional residual capacity (FRC) to minute ventilation ratio</span><span class="why"><b>The principal reason.</b> The ratio of alveolar ventilation to FRC is about <b>5:1</b> in the infant against <b>1.5:1</b> in the adult, so the functional residual capacity is washed out and replaced with anaesthetic-containing gas several times faster.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">lower minimum alveolar concentration (MAC)</span><span class="why">MAC is <b>higher</b> in the infant, peaking at about one to six months of age. A higher MAC means more agent is needed, which if anything works against rapid induction — though the lower blood solubility of volatiles in neonatal blood does help.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q31">
+    <p class="ppq-h"><span class="ppn">31</span>The use of large quantities of glycine containing solutions for irrigation during Prolonged transurethral prostatic resection can result in</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Hyponatremia</span><span class="why"><b>Dilutional hyponatraemia</b> — the central feature of TUR syndrome. Absorption can reach 20 mL/min through open prostatic venous sinuses.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">Haemolysis</span><span class="why">Glycine 1.5% is <b>hypo-osmolar</b> at about 200 mOsm/kg, so large volumes cause haemolysis. <em>Less severe than with sterile water, which is why water was abandoned as an irrigant.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Haemodilution</span><span class="why">Absorbed irrigant expands the intravascular space — the haemodilution that produces the hyponatraemia and a falling haematocrit.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Hypoglycaemia</span><span class="why">Glycine is an <b>amino acid</b>, not a sugar, and causes no hypoglycaemia. <em>Its own metabolism matters for a different reason: it is a central inhibitory neurotransmitter, and it is converted to <b>ammonia</b> — hence the transient blindness and the encephalopathy of TUR syndrome.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Hyperkalemi</span><span class="why">Not a feature. If anything the potassium is <b>diluted</b>.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>TUR syndrome</h3>
+      <ul>
+        <li><b>Risk rises with</b>: resection time over an hour, a bag height over 60 cm, a large gland, open venous sinuses, and capsular perforation.</li>
+        <li><b>Presentation under regional anaesthesia</b> (the reason spinal is preferred): restlessness, confusion, nausea, visual disturbance and <b>transient blindness</b>, bradycardia, hypertension then hypotension, and seizures. <b>Under general anaesthesia it is silent until it is severe.</b></li>
+        <li><b>Treat</b>: stop the resection, give oxygen, restrict fluid, <b>furosemide</b>, and correct the sodium <b>slowly</b> — no faster than about 1 mmol/L per hour, and hypertonic saline only for seizures or a sodium below about 120 mmol/L. <b>Rapid correction risks osmotic demyelination.</b></li>
+        <li><b>Bipolar resection with normal saline irrigation largely abolishes the problem</b>, and is why the syndrome is now much less common.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q32">
+    <p class="ppq-h"><span class="ppn">32</span>During anaesthesia with one lung ventilation</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">The use of total intravenous anaesthesia (TIVA) avoids the need to increase FIO2</span><span class="why">Total intravenous anaesthesia preserves hypoxic pulmonary vasoconstriction better than a volatile does, which helps oxygenation — but it does <b>not</b> remove the need for a high inspired oxygen concentration. One-lung ventilation is usually started at an FiO₂ of 1.0 and reduced as tolerated.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Hypoxic pulmonary vasoconstriction reduces arterial PO2</span><span class="why">Hypoxic pulmonary vasoconstriction <b>improves</b> arterial oxygen tension, by diverting blood away from the non-ventilated lung and so reducing the shunt. It is the body's own defence against exactly this situation — the direction of the statement is reversed.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">CO<sub>2</sub> production is increased</span><span class="why">Carbon dioxide <b>production</b> is a metabolic variable and is unchanged by how the lungs are ventilated. <em>Carbon dioxide <b>elimination</b> may be impaired, which is a different statement.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Airway pressure increases</span><span class="why">The whole tidal volume now goes into one lung, so <b>peak and plateau pressures rise</b> — typically by about half. Protective ventilation matters more here than almost anywhere: tidal volume 4–6 mL/kg of predicted body weight for the ventilated lung, PEEP to the dependent lung, and CPAP to the non-dependent one if needed.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Isoflurane is contraindicated</span><span class="why">Isoflurane is not contraindicated and is widely used. <b>All volatiles blunt hypoxic pulmonary vasoconstriction in a dose-dependent way</b>, but below about 1 MAC the effect is clinically small.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q33">
+    <p class="ppq-h"><span class="ppn">33</span>The following are recognised treatments for severe pain radiating to the back in a patient with pancreatic cancer</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">epidural analgesia</span><span class="why">Epidural analgesia is effective and is a recognised option, particularly where a neurolytic block is unsuitable or has failed.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">splanchnic neurolysis</span><span class="why">Splanchnic nerve neurolysis is an accepted alternative to coeliac plexus block, reaching the same afferents at a different level — useful when tumour has distorted the coeliac anatomy.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">coeliac ganglion neurolysis</span><span class="why"><b>Coeliac plexus neurolysis is the classical answer</b>, and the evidence for it in pancreatic cancer is good: better pain relief, less opioid use and fewer opioid side effects. Done percutaneously under CT, or endoscopically under ultrasound.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">gabapentin</span><span class="why">Pancreatic cancer pain has a substantial <b>neuropathic</b> component from coeliac plexus infiltration, so gabapentin and the tricyclics are appropriate adjuvants alongside opioids.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">fentanyl patch</span><span class="why">A transdermal fentanyl patch is a recognised way of giving background opioid in cancer pain, especially where swallowing is difficult. <em>It suits stable pain; it is unsuitable for rapid titration or for breakthrough pain, which needs an immediate-release opioid.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>Coeliac plexus block — the facts examined</h3>
+      <ul>
+        <li><b>Anatomy</b>: the plexus lies <b>anterior to the aorta at the level of L1</b>, around the origin of the coeliac trunk, formed from the greater (T5–T9), lesser (T10–T11) and least (T12) splanchnic nerves.</li>
+        <li><b>It covers</b> the foregut derivatives: distal oesophagus to the splenic flexure, with the liver, pancreas, spleen, gallbladder and adrenals.</li>
+        <li><b>Neurolytic agents</b>: alcohol 50–100% (painful on injection, so give local anaesthetic first) or phenol 6–10% (painless but less effective).</li>
+        <li><b>Complications</b>: <b>hypotension</b> from unopposed splanchnic vasodilatation (pre-load with fluid) and <b>diarrhoea</b>, both common and expected; retroperitoneal haematoma, pneumothorax, and — rarely but catastrophically — <b>paraplegia</b> from injury to the artery of Adamkiewicz.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q34">
+    <p class="ppq-h"><span class="ppn">34</span>Appropriate anaesthetic techniques for laser microsurgery of the larynx include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">a laryngeal mask airway</span><span class="why">A laryngeal mask obstructs the surgical view and is combustible. Not appropriate.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">sevoflurane in oxygen</span><span class="why">Not because of the agent but because of the carrier: <b>a high inspired oxygen concentration is the principal fire hazard</b>. Keep FiO₂ below about <b>30%</b> and avoid nitrous oxide entirely, since it supports combustion as readily as oxygen does. <em>Volatile agents are themselves combustible at high concentration.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">apnoeic insufflation</span><span class="why">Intermittent apnoea with apnoeic oxygenation is a recognised technique: it leaves the field completely clear and removes any tube from the path of the laser. <b>Limited by the patient's oxygen reserve and by carbon dioxide accumulation.</b></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">intratracheal jet ventilation</span><span class="why">Jet ventilation — supraglottic, subglottic or transtracheal — is standard for laser laryngeal surgery. <b>Barotrauma and pneumothorax are the risks</b>, so a free path for expiration must be confirmed.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">controlled ventilation</span><span class="why">Controlled ventilation through a <b>laser-resistant tube</b> is entirely appropriate, with the cuff <b>filled with saline, often dyed with methylene blue</b> so that a perforation is immediately obvious, and ideally two cuffs.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Airway fire — the drill</h3>
+      <ul>
+        <li><b>The fire triad</b>: fuel (tube, swabs, drapes), oxidiser (<b>oxygen and nitrous oxide</b>), ignition (laser or diathermy). Remove any one of the three.</li>
+        <li><b>Prevention</b>: FiO₂ below 30% in air, no nitrous oxide, laser-resistant tube, saline-filled dyed cuff, wet swabs around the operative field, eye protection for everyone, and the lowest effective laser power.</li>
+        <li><b>If fire occurs</b>: <b>stop the gases and disconnect the circuit, remove the burning tube, flood the field with saline</b> — then mask-ventilate on air, reintubate, and bronchoscope to assess the damage. Consider steroids and keep the patient intubated; the airway oedema is delayed.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q35">
+    <p class="ppq-h"><span class="ppn">35</span>When providing anaesthesia for post-tonsillectomy bleeding</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">a nasogastric tube should be inserted pre-operatively to empty the stomach</span><span class="why">Passing a nasogastric tube in a bleeding, frightened child risks provoking <b>further haemorrhage</b> and more vomiting, and will not reliably remove clot. <em>The stomach is emptied under direct vision after the airway is secured.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">rapid sequence induction (RSI) is the preferred choice of induction</span><span class="why">A stomach full of swallowed blood, in a hypovolaemic child. <b>Rapid sequence induction after adequate resuscitation</b>, with two suckers, a range of tube sizes and a skilled assistant.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">awake fibreoptic intubation is the safest method</span><span class="why">Awake fibreoptic intubation is impractical in a distressed child and the blood obscures the view entirely. <em>Blood defeats a fibreoptic scope faster than almost anything.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">the procedure could safely be performed using a laryngeal mask airway</span><span class="why">A laryngeal mask offers no protection against aspiration of blood and clot.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">insertion of an intravenous cannula is essential before induction</span><span class="why"><b>Essential.</b> These children are hypovolaemic — often far more than they look, because they have swallowed much of the loss — and must be resuscitated with fluid and have blood cross-matched <b>before</b> induction, not after.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>The five classic hazards</h3>
+      <ul>
+        <li><b>Hypovolaemia that is underestimated</b>, because the blood has been swallowed rather than seen. Tachycardia and a narrow pulse pressure come long before hypotension in a child.</li>
+        <li><b>A full stomach</b> of blood and clot.</li>
+        <li><b>A difficult, bloody laryngoscopy</b> — have a second sucker and a smaller tube than you used first time.</li>
+        <li><b>Residual anaesthetic effect</b> from the first operation, hours earlier.</li>
+        <li><b>A potentially difficult airway</b> if there is oedema. <em>And remember the child has already been starved and is likely to be hypoglycaemic.</em></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q36">
+    <p class="ppq-h"><span class="ppn">36</span>using a volume preset ventilator, a fall in the pulmonary compliance will increase the</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">Tidal volume</span><span class="why">Tidal volume is the <b>set</b> variable on a volume-preset ventilator — that is what makes it volume-preset. It is delivered whatever happens to compliance, which is precisely the danger.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Airway resistance</span><span class="why">Airway resistance is a property of the airways, independent of lung compliance.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Inflation pressure</span><span class="why"><b>Inflation pressure rises.</b> To deliver a fixed volume into a stiffer lung requires a higher pressure — which is why a rising peak pressure at a fixed tidal volume is the alarm that compliance has fallen.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Intrinsic positive end expiratory pressure (PEEP)</span><span class="why">Intrinsic PEEP arises from <b>incomplete expiration</b> — high resistance, a short expiratory time, or a high respiratory rate. <em>A low compliance actually shortens the expiratory time constant (τ = R × C), so emptying is faster and gas trapping less likely.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Inspiratory flow rate</span><span class="why">Inspiratory flow rate is set on the machine.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>Volume control against pressure control</h3>
+      <ul>
+        <li><b>Volume control</b> guarantees the <b>minute volume</b>; the <b>pressure</b> varies. Risk: barotrauma if compliance falls.</li>
+        <li><b>Pressure control</b> guarantees the <b>pressure</b>; the <b>volume</b> varies. Risk: hypoventilation if compliance falls — and it can fall silently.</li>
+        <li><b>Peak pressure</b> reflects resistance <b>and</b> compliance; <b>plateau pressure</b> reflects compliance alone. <b>A rise in peak with an unchanged plateau means a resistance problem</b> (bronchospasm, secretions, a kinked tube); <b>a rise in both means a compliance problem</b> (pneumothorax, oedema, bronchial intubation, abdominal distension). <b>That one comparison is the most useful bedside test on a ventilator.</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q37">
+    <p class="ppq-h"><span class="ppn">37</span>Appropriate treatment for grand mal seizures occurring after surgical removal of a cortical meningioma includes</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">intravenous phenytoin</span><span class="why">Intravenous phenytoin is standard second-line anticonvulsant therapy, and is particularly appropriate after neurosurgery where ongoing cover is wanted.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">thiopental infusion</span><span class="why">A thiopentone infusion is a recognised treatment for seizures refractory to benzodiazepines and phenytoin, and has the additional benefit of lowering cerebral metabolic rate and intracranial pressure. <em>Requires intubation, ventilation and usually EEG monitoring to burst suppression.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">intravenous mannitol</span><span class="why">Mannitol treats <b>raised intracranial pressure</b>, not seizures. <em>It may well be indicated in this patient for another reason — but it is not a treatment for the fit.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">intravenous diazepam</span><span class="why">A benzodiazepine is <b>first-line</b>. Lorazepam is preferred to diazepam for its longer duration of anticonvulsant action, but diazepam is entirely appropriate.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">hyperventilation</span><span class="why">Hyperventilation is not an anticonvulsant, and <b>hypocapnia lowers the seizure threshold</b> — it is used deliberately to provoke absence seizures during EEG recording. It would make things worse.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q38">
+    <p class="ppq-h"><span class="ppn">38</span>Postoperative cerebral vasospasm in a patient with a subarachnoid haemorrhage</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">does not occur provided that the aneurysm has boon clipped successfully</span><span class="why">Clipping or coiling prevents <b>rebleeding</b>. It does nothing to prevent <b>vasospasm</b>, which is caused by breakdown products of the blood already in the subarachnoid space. The two complications are quite separate, and this is the central misconception the question targets.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">may be treated with 'triple H' (Hypertension, Hypervolaemia. and Haemodilution) therapy</span><span class="why">Triple-H therapy — hypertension, hypervolaemia, haemodilution — is the classical treatment, and the question asks what is recognised. <em>Modern practice has moved toward <b>euvolaemic induced hypertension</b>, since the hypervolaemia and haemodilution components cause harm without clear benefit — but only once the aneurysm is secured.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">usually occurs two weeks after operation</span><span class="why">Vasospasm begins around <b>day 3</b>, peaks at <b>days 6 to 8</b>, and resolves by about day 14. <b>Two weeks is when it is going away, not when it arrives.</b></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">is prevented by postoperative ventilation</span><span class="why">Ventilation does not prevent it. <b>Oral nimodipine 60 mg six-hourly for 21 days</b> is what reduces the incidence of delayed ischaemic deficit and improves outcome — note it is given orally, and intravenously only if the oral route is impossible, because of hypotension.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">may produce hemiplegia</span><span class="why"><b>Delayed ischaemic neurological deficit</b> — a new focal deficit such as hemiplegia or dysphasia, or a fall in conscious level, typically around day 6 to 8. Often the first clinical sign.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q39">
+    <p class="ppq-h"><span class="ppn">39</span>Recognised treatments of flail chest include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">hyperbaric therapy</span><span class="why">No role for hyperbaric oxygen in flail chest.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">controlled ventilation with positive end-expiratory pressure (PEEP)</span><span class="why"><b>Internal pneumatic splinting</b> — the historical mainstay. <em>Modern practice avoids ventilating purely to splint the chest wall, because of the complications of prolonged ventilation; it is reserved for those who fail to oxygenate or ventilate adequately. Surgical rib fixation is increasingly used.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">epidural analgesia</span><span class="why"><b>Thoracic epidural analgesia is the single most useful intervention</b> in flail chest. It allows coughing, deep breathing and physiotherapy, and reduces the need for ventilation and the incidence of pneumonia.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">patient controlled analgesia (PCA)</span><span class="why">Patient-controlled analgesia is a recognised option where an epidural is contraindicated — though less effective than regional analgesia, and at the cost of sedation and respiratory depression. <em>Paravertebral blockade and intercostal blocks are the other alternatives.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">spontaneous ventilation with continuous positive airway pressure (CPAP)</span><span class="why">Spontaneous ventilation with CPAP, with good analgesia and physiotherapy, is an accepted strategy and avoids intubation. <b>The underlying pulmonary contusion, not the flail segment itself, is what determines the respiratory failure.</b></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q40">
+    <p class="ppq-h"><span class="ppn">40</span>Severe vomiting from pyloric stenosis in a 2 month old child will result in</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">an arterial pH of less than 7.20</span><span class="why">The pH is <b>high</b>, not low. Vomiting gastric contents loses hydrogen and chloride ion, producing a <b>metabolic alkalosis</b>. <em>A pH below 7.20 would mean something has gone badly wrong — late, profound hypovolaemia with a lactic acidosis.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">low urinary osmolality</span><span class="why">A dehydrated infant concentrates the urine, so osmolality is <b>high</b>.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">high peaked T waves on an electrocardiogram</span><span class="why">Tall peaked T waves are <b>hyper</b>kalaemia. Pyloric stenosis causes <b>hypo</b>kalaemia — flattened T waves, ST depression and <b>U waves</b>.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">hypochloraemia</span><span class="why"><b>Hypochloraemia is the defining abnormality</b>, and the chloride is the number used to judge whether resuscitation is adequate — aim above 100 mmol/L before theatre.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">hypernatraemia</span><span class="why">Sodium is <b>normal or low</b>. Hypernatraemia is not a feature.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>The sequence, and the paradoxical aciduria</h3>
+      <ul>
+        <li><b>Early</b>: vomiting loses H⁺ and Cl⁻. The kidney excretes the excess bicarbonate, so the urine is <b>alkaline</b>, and sodium and potassium go with it.</li>
+        <li><b>Late</b>: volume and potassium are now depleted. Aldosterone drives distal sodium reabsorption, but with no potassium left to exchange, <b>H⁺ is secreted instead — so the urine turns ACID while the patient is systemically alkalotic.</b> That worsens the alkalosis, which is why it is called paradoxical.</li>
+        <li><b>This is a medical emergency and a surgical routine.</b> Resuscitate with <b>0.9% saline plus potassium</b> and operate only once chloride is above 100, bicarbonate below 30, potassium above 3.5 and sodium above 135.</li>
+        <li><b>Postoperative apnoea</b> is the hazard afterwards — cerebrospinal fluid alkalosis corrects more slowly than plasma and depresses respiratory drive. Avoid long-acting opioids and monitor overnight.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q41">
+    <p class="ppq-h"><span class="ppn">41</span>Secondary brain haemorrhage after traumatic brain injury can be increased by</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">profound hypocapnea</span><span class="why"><b>Profound hypocapnia causes cerebral vasoconstriction severe enough to cause ischaemia</b> in a brain whose autoregulation is already impaired. Prophylactic hyperventilation is specifically advised against; a PaCO₂ of 4.5–5.0 kPa is the target, with brief hyperventilation only for acute herniation.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">hypercapnea</span><span class="why">Hypercapnia causes cerebral vasodilatation, raising cerebral blood volume and intracranial pressure, which reduces cerebral perfusion pressure.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">rapid increase of serum sodium concentration</span><span class="why">A rapid <b>rise</b> in serum sodium is <b>therapeutic</b> — hypertonic saline is given deliberately to draw water out of the brain. <em>It is a rapid <b>fall</b> in sodium that is dangerous, worsening cerebral oedema; and over-rapid correction of a <b>chronic</b> hyponatraemia risks osmotic demyelination. The direction matters.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">hyperthermia</span><span class="why"><b>Pyrexia is strongly and independently associated with worse outcome after brain injury</b> — it raises cerebral metabolic rate, worsens excitotoxicity and increases intracranial pressure. Treat it aggressively; normothermia is the target.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">hyperglycemia</span><span class="why">Hyperglycaemia worsens secondary injury through anaerobic metabolism and lactate accumulation in ischaemic tissue. <em>But avoid tight control, which risks hypoglycaemia — a target of roughly 6–10 mmol/L.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Primary against secondary injury</h3>
+      <ul>
+        <li><b>Primary injury</b> happens at the moment of impact and cannot be treated — only prevented. <b>Everything the anaesthetist does is directed at secondary injury.</b></li>
+        <li><b>The insults that cause it</b>: hypoxia (PaO₂ below 8 kPa), <b>hypotension</b> (a single systolic below 90 mmHg roughly doubles mortality), hypercapnia and profound hypocapnia, hyperthermia, hyperglycaemia and hypoglycaemia, seizures, anaemia, and raised intracranial pressure.</li>
+        <li><b>Targets</b>: cerebral perfusion pressure <b>60–70 mmHg</b>, intracranial pressure below <b>22 mmHg</b>, PaCO₂ 4.5–5.0 kPa, PaO₂ above 13 kPa, normothermia, normoglycaemia, 30° head-up with no venous obstruction.</li>
+        <li><b>CPP = MAP − ICP.</b> Which is why hypotension is as dangerous as intracranial hypertension, and why the two must be treated together.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q42">
+    <p class="ppq-h"><span class="ppn">42</span>In patients with acute respiratory distress syndrome cardiac failure or fluid overload is ruled out using</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">central venous pressure</span><span class="why">Central venous pressure is a <b>poor</b> indicator of volume status and a worse one of left ventricular filling. It has repeatedly failed to predict fluid responsiveness.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">cardiac index</span><span class="why">Cardiac index tells you the output, not whether the oedema is cardiogenic.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">systemic vascular resistance</span><span class="why">Systemic vascular resistance does not distinguish the two.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Echocardiography</span><span class="why"><b>Echocardiography</b> — and this is the modern answer. The Berlin definition of ARDS requires that the oedema is <b>not fully explained by cardiac failure or fluid overload</b>, and states that <b>objective assessment, usually echocardiography, is needed</b> if no risk factor is present.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">pulmonary artery pressure</span><span class="why">Pulmonary <b>artery</b> pressure is not the same as pulmonary artery <b>occlusion (wedge)</b> pressure, and it is raised in ARDS anyway from hypoxic vasoconstriction. <em>The old American–European Consensus definition used a wedge pressure of 18 mmHg or less; the Berlin definition dropped it altogether, because pulmonary artery catheters fell out of use and because the two conditions coexist.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>The Berlin definition</h3>
+      <ul>
+        <li><b>Timing</b>: within one week of a known insult or new or worsening respiratory symptoms.</li>
+        <li><b>Imaging</b>: bilateral opacities not fully explained by effusion, collapse or nodules.</li>
+        <li><b>Origin</b>: respiratory failure not fully explained by cardiac failure or fluid overload — <b>objective assessment, usually echocardiography, if no risk factor is present</b>.</li>
+        <li><b>Oxygenation</b>, with PEEP or CPAP of at least 5 cmH₂O: <b>mild</b> PaO₂/FiO₂ 200–300 mmHg, <b>moderate</b> 100–200, <b>severe</b> ≤100.</li>
+        <li><b>Treatment that changes mortality</b>: tidal volume <b>6 mL/kg predicted body weight</b>, plateau pressure below 30 cmH₂O, <b>prone positioning</b> for 16 hours a day in severe disease, and a conservative fluid strategy.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q43">
+    <p class="ppq-h"><span class="ppn">43</span>Severe metabolic alkalosis is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">increased plasma bicarbonate concentration</span><span class="why">By definition — a primary rise in bicarbonate, with a compensatory rise in PaCO₂ of roughly 0.7 mmHg for each 1 mmol/L rise in bicarbonate.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">decreased ionised calcium concentration</span><span class="why">Alkalosis increases the binding of calcium to albumin, so the <b>ionised</b> calcium falls while the total stays the same. <b>Hence the tetany, perioral paraesthesiae and carpopedal spasm of acute hyperventilation</b>, and why the ionised value is the one to measure.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">an increase in P50</span><span class="why">Alkalosis shifts the oxyhaemoglobin curve <b>left</b>, so P50 <b>falls</b>. Affinity is higher and unloading is impaired — part of why severe alkalosis is harmful.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">decreased urinary potassium excretion</span><span class="why">Urinary potassium excretion is <b>increased</b>, which is how the hypokalaemia that accompanies metabolic alkalosis arises and is maintained.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">cardiac dysrhythmias</span><span class="why">From the combination of hypokalaemia and a low ionised calcium. <em>Also: reduced cerebral blood flow, confusion, hypoventilation, and a left-shifted curve — severe metabolic alkalosis is not benign.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q44">
+    <p class="ppq-h"><span class="ppn">44</span>In the first three days after major abdominal surgery, examination of the urine shows a reduction in the daily excretion of</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">potassium</span><span class="why">Potassium excretion <b>increases</b>. Aldosterone drives distal sodium reabsorption in exchange for potassium, and tissue damage releases intracellular potassium that must be excreted.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">sodium</span><span class="why"><b>Sodium is retained</b>, through aldosterone — urinary sodium can fall below 20 mmol/L. One of the two cardinal renal features of the stress response.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">nitrogen</span><span class="why">Nitrogen excretion <b>increases</b> markedly — the catabolic phase, with a <b>negative nitrogen balance</b> that can reach 15 g a day after major surgery, reflecting skeletal muscle breakdown.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">water</span><span class="why"><b>Water is retained</b>, through antidiuretic hormone, giving the characteristic postoperative oliguria with concentrated urine. <em>Which is why oliguria in the first 24 hours after major surgery is not automatically a reason to give more fluid.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">chloride</span><span class="why">Chloride follows sodium.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>The stress response in one block</h3>
+      <ul>
+        <li><b>Up</b>: ACTH and cortisol, ADH, aldosterone, renin and angiotensin, catecholamines, growth hormone, glucagon, prolactin, and the cytokines (IL-1, IL-6, TNF-α).</li>
+        <li><b>Down</b>: insulin (and insulin resistance), testosterone, and in the early phase tri-iodothyronine.</li>
+        <li><b>Metabolic result</b>: <b>hyperglycaemia</b>, protein catabolism with negative nitrogen balance, lipolysis, salt and water retention, potassium loss.</li>
+        <li><b>What blunts it</b>: <b>regional anaesthesia, and especially a neuraxial block extending to T4 for lower body surgery</b> — the single most effective intervention; also high-dose opioids, deep general anaesthesia, clonidine, and minimally invasive surgery. <b>A thoracic epidural does not abolish it for upper abdominal surgery</b>, because the afferent pathways are not all blocked.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q45">
+    <p class="ppq-h"><span class="ppn">45</span>Inappropriate secretion of antidiuretic hormone (ADH) in the postoperative period is characterised by</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">hypernatraemia</span><span class="why"><b>Hypo</b>natraemia — the defining feature, from water retention with continued sodium excretion.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">decreased urinary osmolarity</span><span class="why">Urine osmolality is <b>inappropriately HIGH</b> — above 100 mOsm/kg, and usually higher than plasma — in the face of a dilute plasma. That inappropriateness is the whole diagnosis.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">hypovolaemia</span><span class="why"><b>Euvolaemia</b> is a diagnostic criterion. A hypovolaemic patient with hyponatraemia has a different problem, and ADH secretion in hypovolaemia is entirely appropriate.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">normal renal function</span><span class="why">Normal renal, adrenal, thyroid and cardiac function are all required before the diagnosis can be made — it is a diagnosis of exclusion.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">hypoglycaemia</span><span class="why">Glucose is unaffected. <em>Although a high glucose causes a <b>translocational</b> hyponatraemia that must be excluded first — correct the sodium by about 2.4 mmol/L for every 10 mmol/L the glucose is raised.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Diagnosis and correction</h3>
+      <ul>
+        <li><b>Criteria</b>: hyponatraemia with <b>low plasma osmolality</b>, <b>inappropriately concentrated urine</b> (&gt;100 mOsm/kg), <b>urinary sodium above 20–40 mmol/L</b>, clinical <b>euvolaemia</b>, and normal renal, adrenal and thyroid function.</li>
+        <li><b>Causes relevant to theatre</b>: pain, nausea, opioids, positive pressure ventilation, intracranial pathology, chest disease, carbamazepine, SSRIs, and small-cell lung cancer.</li>
+        <li><b>Treatment</b>: <b>fluid restriction</b> first. Hypertonic saline only for seizures or severe symptoms. <b>Correct no faster than 8–10 mmol/L in 24 hours</b> — osmotic demyelination is the catastrophe to avoid, and it appears days later.</li>
+        <li><b>Distinguish from cerebral salt wasting</b>, which looks similar but the patient is <b>hypovolaemic</b> — and there the treatment is salt and water, not restriction. Getting this wrong after subarachnoid haemorrhage is harmful.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q46">
+    <p class="ppq-h"><span class="ppn">46</span>On examination of the hand and wrist</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">wrist drop is compatible with a lesion of the radial nerve</span><span class="why">Wrist drop is the classic <b>radial</b> nerve lesion, from loss of the wrist and finger extensors. <em>A lesion in the spiral groove spares triceps; one in the axilla does not.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">inability to abduct or adduct the fingers with the hand flat on a table is suggestive of a median nerve lesion</span><span class="why">Finger abduction and adduction are the <b>interossei</b>, supplied by the <b>ULNAR</b> nerve. <em>With all the long flexors relaxed by resting the hand flat, this isolates the intrinsics — which is exactly why the test is described that way.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Wasting of the thenar eminence is compatible with a median nerve lesion</span><span class="why">The thenar muscles — abductor pollicis brevis, opponens pollicis and the superficial head of flexor pollicis brevis — are <b>median</b>. Thenar wasting with sparing of the hypothenar eminence is a median lesion.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">weakness of flection of the wrist could be due to carpal tunnel syndrome</span><span class="why">Carpal tunnel syndrome compresses the median nerve <b>at the wrist</b>, distal to the branches supplying the long flexors — which arise in the forearm. <b>Wrist flexion is therefore normal.</b> It causes thenar weakness and wasting, and sensory loss over the radial three and a half digits, <b>sparing the thenar eminence itself</b> because the palmar cutaneous branch passes over the retinaculum.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">lack of sensation in the 5th finger is consistent with a median nerve lesion</span><span class="why">The fifth finger is <b>ulnar</b> territory.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q47">
+    <p class="ppq-h"><span class="ppn">47</span>In Wolff-Parkinson-White Syndrome</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">The PR interval is short</span><span class="why"><b>PR below 120 ms</b>, because the accessory pathway conducts without the delay imposed by the atrioventricular node.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">The QRS interval is short</span><span class="why">The QRS is <b>WIDE</b> — above 120 ms — because ventricular activation begins early and slowly through myocardium rather than through the conducting system. That slurred upstroke is the <b>delta wave</b>.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Patients are prone to dysrthythmias</span><span class="why">Atrioventricular re-entrant tachycardia is the usual one. <b>The dangerous combination is atrial fibrillation conducting down the accessory pathway</b>, which gives a very fast, irregular, broad-complex tachycardia and can degenerate into ventricular fibrillation.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">The prognosis is poor</span><span class="why">The prognosis is <b>generally good</b> — the risk of sudden death is of the order of 0.1% a year — and <b>radiofrequency ablation of the pathway is curative</b> in over 95%.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Atrial pacing is frequently necessary</span><span class="why">Not indicated. <em>Atrial pacing is used in electrophysiological study to characterise the pathway, but it is not a treatment.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>The drugs that can kill in pre-excited AF</h3>
+      <ul>
+        <li><b>Never give an agent that blocks the atrioventricular node</b> when atrial fibrillation is conducting down an accessory pathway: <b>adenosine, verapamil, diltiazem, digoxin and beta blockers</b> all do. Blocking the node diverts conduction entirely down the fast pathway and can precipitate <b>ventricular fibrillation</b>.</li>
+        <li><b>Use</b>: <b>synchronised DC cardioversion</b> if unstable, or <b>flecainide, procainamide or amiodarone</b> if stable.</li>
+        <li><b>In theatre</b>: avoid anything that increases sympathetic tone — light anaesthesia, ketamine, pancuronium, atropine, ephedrine. Have a defibrillator with pads on.</li>
+        <li><b>Recognise it on the resting ECG</b>: short PR, delta wave, wide QRS, often with secondary ST and T changes that can be mistaken for ischaemia or infarction.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q48">
+    <p class="ppq-h"><span class="ppn">48</span>Patients with Addison's disease require replacement therapy with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Glucocorticoids</span><span class="why"><b>Hydrocortisone</b>, typically 15–25 mg a day in divided doses, weighted to the morning to mimic the circadian rhythm.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Adrenocorticotropic hormone (ACTH)</span><span class="why">ACTH is useless: in <b>primary</b> adrenal failure the gland cannot respond to it. <em>Replacement is of the end hormone, not of the trophic stimulus — and the failure to respond to Synacthen is how the diagnosis is made.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Mineralocorticoids</span><span class="why"><b>Fludrocortisone</b>, because the zona glomerulosa is destroyed too. <em>This is the key difference from <b>secondary</b> adrenal insufficiency, where aldosterone secretion is preserved — it is driven by angiotensin II and potassium, not by ACTH — so no mineralocorticoid is needed.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Potassium</span><span class="why">Addison's causes <b>hyper</b>kalaemia, from aldosterone deficiency. Giving potassium would be actively harmful.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Testosterone</span><span class="why">Not standard replacement. <em>DHEA is sometimes given to women with adrenal insufficiency and poor wellbeing, but testosterone replacement is not part of the regimen.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Perioperative steroid cover</h3>
+      <ul>
+        <li><b>Who needs it</b>: anyone on the equivalent of <b>prednisolone 5 mg a day or more for more than three months</b>, anyone who has stopped such a dose within the last three months, and anyone with known adrenal insufficiency.</li>
+        <li><b>Minor surgery</b>: hydrocortisone 25 mg at induction. <b>Moderate</b>: 25 mg at induction then 25 mg eight-hourly for 24 hours. <b>Major</b>: 50 mg at induction then 50 mg eight-hourly for 48–72 hours, then taper.</li>
+        <li><b>Addisonian crisis</b>: hypotension unresponsive to fluid and vasopressors, hyponatraemia, <b>hyperkalaemia</b>, hypoglycaemia, abdominal pain and fever. <b>Treat on suspicion</b> with hydrocortisone 100 mg and fluid — take the cortisol sample, but do not wait for it.</li>
+        <li><b>Etomidate inhibits 11β-hydroxylase</b> and suppresses cortisol synthesis for up to 24 hours after a single dose — relevant in anyone with marginal adrenal reserve.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q49">
+    <p class="ppq-h"><span class="ppn">49</span>An unchanged pulse rate occurring during and immediately after a Valsava's Manoeuvre is found in</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">Aortic incompetence</span><span class="why">Aortic incompetence alters the pulse character but does not abolish the heart-rate response to Valsalva.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Horner's syndrome</span><span class="why">Horner's syndrome is a <b>localised</b> sympathetic lesion affecting the eye and face, not a generalised autonomic failure. The reflex is intact.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Beta adrenoceptor blockade</span><span class="why">Beta blockade blunts the chronotropic response at both ends — the tachycardia of phase 2 and, in part, the bradycardia of phase 4.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Diabetes mellitus</span><span class="why"><b>Diabetic autonomic neuropathy</b>, and this is exactly why the <b>Valsalva ratio</b> — the longest R-R after release divided by the shortest during the strain, normally above 1.21 — is used as a bedside test of it. <em>Autonomic neuropathy in a diabetic patient predicts perioperative cardiovascular instability, gastroparesis and silent ischaemia.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Heart failure</span><span class="why">Congestive cardiac failure gives the <b>square-wave response</b>: blood pressure is sustained through the strain because the congested pulmonary circulation keeps filling the left ventricle, and there is <b>no phase 4 overshoot and no reflex bradycardia</b>.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q50">
+    <p class="ppq-h"><span class="ppn">50</span>Common findings in a patient with acute renal failure include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">metabolic acidosis</span><span class="why">Failure to excrete the daily acid load, with retention of sulphate and phosphate — a <b>raised anion gap</b> metabolic acidosis.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">hyperkalaemia</span><span class="why">The complication that kills first, and the one to look for before anything else.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">hypophosphataemia</span><span class="why"><b>Hyper</b>phosphataemia, from failure of excretion — along with hypocalcaemia and hypermagnesaemia.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">decreased circulating fluid volume</span><span class="why">In <b>established</b> acute kidney injury the usual problem is <b>fluid overload</b>, with pulmonary oedema a leading indication for dialysis. <em>Pre-renal injury is of course hypovolaemic, and is the commonest cause — but the question asks about findings in acute renal failure itself.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">hyperparathyroidim</span><span class="why">Secondary hyperparathyroidism is a feature of <b>chronic</b> kidney disease, where it develops over months in response to hyperphosphataemia and reduced calcitriol. Not an acute finding.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>Indications for urgent renal replacement</h3>
+      <ul>
+        <li><b>A</b>cidosis — refractory, pH below 7.1.</li>
+        <li><b>E</b>lectrolytes — refractory hyperkalaemia, usually above 6.5 mmol/L or with ECG changes.</li>
+        <li><b>I</b>ntoxication — the dialysable poisons: <b>lithium, salicylate, methanol, ethylene glycol, metformin</b>. Small, water-soluble, poorly protein-bound.</li>
+        <li><b>O</b>verload — pulmonary oedema unresponsive to diuretics.</li>
+        <li><b>U</b>raemia — encephalopathy, pericarditis, bleeding.</li>
+        <li><b>Note that the absolute creatinine does not appear on this list.</b> The decision is clinical.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q51">
+    <p class="ppq-h"><span class="ppn">51</span>Electrocardiogram (ECG) changes associated with hyperkalemia include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Prolonged PR interval</span><span class="why">The PR interval lengthens, then the P wave flattens and finally disappears as atrial conduction fails.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">High pitched T wave</span><span class="why"><b>Tall, tented T waves</b> — the earliest change, usually above about 5.5 mmol/L. "High pitched" is unusual phrasing for peaked, but that is what is meant.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">Low T waves with U waves</span><span class="why">Flattened T waves with prominent <b>U waves</b> are the signature of <b>HYPO</b>kalaemia, along with ST depression and a prolonged QT.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">Prolongation of QT interval</span><span class="why">Hyperkalaemia <b>shortens</b> the QT. <em>QT prolongation goes with hypokalaemia, hypocalcaemia, hypomagnesaemia and hypothermia.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Ventricular extrasystole</span><span class="why">Ventricular ectopics, then ventricular tachycardia and fibrillation. The progression is: tented T waves → prolonged PR and flattened P → <b>widened QRS</b> → <b>sine wave</b> → asystole.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Treatment, in order of speed</h3>
+      <ul>
+        <li><b>Stabilise the membrane</b>: <b>calcium chloride 10 mL of 10%</b> (or calcium gluconate 30 mL) — works within minutes, lasts about 30, and does nothing to the potassium itself. <b>Give it first if there are ECG changes.</b></li>
+        <li><b>Shift it into cells</b>: <b>insulin 10 units with 50 mL of 50% glucose</b> (onset 15 minutes, lasts 4–6 hours) and <b>nebulised salbutamol 10–20 mg</b>. <b>Bicarbonate only if acidotic.</b></li>
+        <li><b>Remove it</b>: dialysis, or an oral binder such as calcium resonium, patiromer or sodium zirconium cyclosilicate. <b>These are the only measures that actually lower total body potassium.</b></li>
+        <li><b>Recheck within an hour</b> — the shift is temporary and rebound is the usual reason a patient deteriorates after apparently successful treatment.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q52">
+    <p class="ppq-h"><span class="ppn">52</span>A person suffering from diabetes insipidus will</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Excrete urine of low specific gravity</span><span class="why"><b>Dilute urine, specific gravity below about 1.005</b> and osmolality below 300 mOsm/kg — the defining abnormality, and inappropriate in the face of a rising plasma osmolality.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Produce a quantity of urine per day equal in volume to the glomerular filtrate</span><span class="why">The glomerular filtrate is about <b>180 litres a day</b>. Even severe diabetes insipidus produces 3 to 20 litres. <em>Complete failure to reabsorb any water would be rapidly fatal, and is a useful reminder of how much reabsorption the tubule normally does.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">Have low glucose in urine</span><span class="why">No glycosuria — which is precisely what distinguishes it from diabetes <b>mellitus</b>. The two share only the polyuria and the Latin name, which means "passing through".</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Suffer from increasing thirst</span><span class="why">Intense polydipsia, driven by the rising plasma osmolality. <b>A conscious patient with an intact thirst mechanism and access to water can maintain a normal sodium</b>; it is the unconscious, sedated or postoperative patient who becomes dangerously hypernatraemic.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Have low blood sugar levels</span><span class="why">Blood sugar is normal.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Cranial against nephrogenic</h3>
+      <ul>
+        <li><b>Cranial (central)</b> — failure of ADH secretion. After pituitary surgery, head injury, tumour, infiltration, or brainstem death. <b>Responds to DDAVP.</b></li>
+        <li><b>Nephrogenic</b> — renal resistance to ADH. <b>Lithium</b>, hypercalcaemia, hypokalaemia, chronic kidney disease, demeclocycline. <b>Does not respond to DDAVP</b> — treated with thiazides (paradoxically), a low-salt diet, and NSAIDs.</li>
+        <li><b>The water deprivation test</b> distinguishes them, with DDAVP given at the end.</li>
+        <li><b>Perioperatively</b>: polyuria after pituitary surgery is cranial diabetes insipidus until proved otherwise. Match the losses, measure the sodium frequently, and correct hypernatraemia <b>slowly</b>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q53">
+    <p class="ppq-h"><span class="ppn">53</span>Regular preoperative low dose acetylsalicylic acid (aspirin) ingestion for cardiovascular disease is associated with a</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">decreased prothrombin concentration</span><span class="why">Aspirin does not touch the coagulation factors, so the prothrombin time is normal.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">decreased platelet count</span><span class="why">The platelet <b>count</b> is normal. It is the <b>function</b> that is impaired — which is why a full blood count is useless for assessing aspirin effect.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">defect in platelet aggregation</span><span class="why">Impaired aggregation, through loss of thromboxane A₂. Demonstrable on platelet function testing and by a prolonged bleeding time.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">reversible blockade of thromboxane A2 in platelets</span><span class="why"><b>IRREVERSIBLE.</b> Aspirin <b>acetylates serine-530</b> of cyclo-oxygenase-1, forming a covalent bond, and the anucleate platelet cannot make more enzyme — so the effect lasts the <b>platelet lifespan of 7 to 10 days</b>, with about 10% of the pool replaced each day. <em>Every other NSAID is a reversible competitive inhibitor; this contrast is the examinable point.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">increase in fibrinotytic activity</span><span class="why">Aspirin has no fibrinolytic action.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note hook qnote">
+      <h3>What to do with it before surgery</h3>
+      <ul>
+        <li><b>Continue low-dose aspirin</b> through most surgery, including most regional techniques. The thrombotic risk of stopping it usually exceeds the bleeding risk of continuing — and this is especially true after coronary stenting.</li>
+        <li><b>Stop it for</b>: intracranial, posterior eye chamber, and some spinal surgery, where even minor bleeding is catastrophic.</li>
+        <li><b>Regional anaesthesia</b>: aspirin alone is <b>not</b> a contraindication to neuraxial block. Clopidogrel needs <b>7 days</b>, ticagrelor 5, prasugrel 7.</li>
+        <li><b>If bleeding is a problem</b>: platelet transfusion is the only effective reversal, with desmopressin and tranexamic acid as adjuncts.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q54">
+    <p class="ppq-h"><span class="ppn">54</span>In a patient admitted to hospital with acute asthma who is breathing spontaneously</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">pulsus paradoxus can be observed</span><span class="why"><b>Pulsus paradoxus</b> — an exaggerated inspiratory fall in systolic pressure beyond 10 mmHg, from the large swings in intrathoracic pressure. A marker of severity, and worth knowing it also occurs in cardiac tamponade and constrictive pericarditis.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">forced vital capacity (FVC) is reduced</span><span class="why">Forced vital capacity falls because of air trapping and the increased work of expiration. <em>Peak expiratory flow is the more practical bedside measure — below 50% of predicted is acute severe, below 33% life-threatening.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">residual volume is increased</span><span class="why"><b>Gas trapping raises residual volume and FRC</b>, so the patient breathes at a high lung volume where compliance is poor and the inspiratory muscles are mechanically disadvantaged — which is a large part of why the work of breathing becomes unsustainable.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">accessory muscles of respiration include the scalene muscles</span><span class="why">The scalenes and sternocleidomastoids are the accessory muscles of <b>inspiration</b>; the abdominal muscles and internal intercostals assist expiration. Their use is a clinical marker of severity.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">PaC02 is elevated</span><span class="why">In a patient presenting with acute asthma the PaCO₂ is characteristically <b>LOW</b>, from hyperventilation. <b>A normal or rising PaCO₂ is a LIFE-THREATENING sign</b>, meaning the patient is tiring, and it mandates urgent senior help and consideration of ventilation. <em>The statement is false as a general description, and that falseness is the most clinically important thing in this question.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>The severity grades</h3>
+      <ul>
+        <li><b>Moderate</b>: increasing symptoms, peak flow 50–75% of best or predicted, no features of acute severe.</li>
+        <li><b>Acute severe</b>: peak flow <b>33–50%</b>, respiratory rate ≥25, heart rate ≥110, unable to complete sentences in one breath.</li>
+        <li><b>Life-threatening</b>: peak flow <b>below 33%</b>, <b>SpO₂ below 92%</b>, <b>PaO₂ below 8 kPa</b>, <b>a NORMAL PaCO₂</b>, <b>a silent chest</b>, cyanosis, feeble respiratory effort, bradycardia, arrhythmia, hypotension, exhaustion, confusion, coma.</li>
+        <li><b>Near-fatal</b>: a <b>raised</b> PaCO₂, or requiring ventilation with raised airway pressures.</li>
+        <li><b>A silent chest and a normal PaCO₂ are the two findings that reassure the inexperienced and terrify everyone else.</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q55">
+    <p class="ppq-h"><span class="ppn">55</span>The following conditions result in metabolic acidosis</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">prolonged vomiting</span><span class="why">Prolonged vomiting loses gastric acid, producing a <b>hypochloraemic, hypokalaemic metabolic ALKALOSIS</b>.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">chronic renal failure</span><span class="why">Failure to excrete the daily acid load and to regenerate bicarbonate — a <b>raised anion gap</b> acidosis from retained sulphate, phosphate and organic acids.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">severe diarrhoea</span><span class="why">Loss of bicarbonate-rich intestinal fluid — a <b>normal anion gap, hyperchloraemic</b> acidosis. <em>The classic contrast with vomiting, and the reason the two ends of the gut produce opposite acid–base pictures.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">hyperventilation</span><span class="why">Hyperventilation blows off carbon dioxide and produces a <b>respiratory ALKALOSIS</b>.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">ureterocolic anastomosis</span><span class="why">A ureterocolic anastomosis exposes urine to colonic mucosa, which <b>exchanges chloride for bicarbonate and reabsorbs ammonium</b> — giving a <b>hyperchloraemic, normal anion gap</b> acidosis, often with hypokalaemia. <em>The same mechanism in an ileal conduit, which is why a conduit is preferred — the contact time is shorter.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q56">
+    <p class="ppq-h"><span class="ppn">56</span>Appropriate treatment for a febrile 3 years old complaining of dysphagia, sore throat and difficulty in breathing includes</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">Obtaining urgent lateral cervical x-ray</span><span class="why"><b>Do not send this child to the radiology department.</b> A febrile three-year-old with dysphagia, sore throat and stridor is epiglottitis until proved otherwise, and the single most dangerous thing is to upset, move or lie down a child whose airway is being held open by their own position and effort. <em>A lateral neck film may show the thumb sign, but it is never worth the risk, and a normal film does not exclude it.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">Insertion of a laryngeal mask airway (LMA)</span><span class="why">A laryngeal mask will not reliably pass a swollen supraglottis, and attempting it in an awake child risks complete obstruction. <b>The airway is secured by gaseous induction in theatre, in the sitting position, with an ENT surgeon scrubbed for a rigid bronchoscope or tracheostomy.</b></span></span></li>
+      <li><span class="ans amb">?</span><span class="ol">C</span><span class="txt"><span class="st">Administration of nebulized adrenaline by mask</span><span class="why">Defensible as a <b>temporising</b> measure in upper airway obstruction, and it is in the guidelines for that purpose — but it is the established treatment for <b>croup</b>, not for epiglottitis, and it does not alter the need for a definitive airway. <em>Whether this is keyed true depends entirely on whether the examiner intended croup or epiglottitis, and the stem fits epiglottitis.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">A salbutamol infusion</span><span class="why">This is <b>upper</b> airway obstruction. A beta-2 agonist does nothing for a swollen epiglottis and wastes time.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt"><span class="st">Intravenous dexamethasone</span><span class="why">Intravenous dexamethasone is given — though the priorities in order are <b>keep the child calm and upright, give oxygen, go to theatre, secure the airway under inhalational induction, take blood cultures, and give a third-generation cephalosporin</b>. <em>Cefotaxime or ceftriaxone; the organism is classically Haemophilus influenzae type b, now uncommon since vaccination, so Streptococcus and Staphylococcus matter more.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>Epiglottitis against croup</h3>
+      <ul>
+        <li><b>Epiglottitis</b>: 2–6 years, onset over <b>hours</b>, <b>high fever</b>, toxic, <b>drooling and dysphagia</b>, soft stridor, muffled "hot potato" voice, <b>no cough</b>, sitting forward. <b>A true emergency.</b></li>
+        <li><b>Croup</b>: 6 months–3 years, onset over <b>days</b>, low fever, <b>barking cough</b>, hoarse voice, loud stridor, no drooling, child looks well between episodes. <b>Treated medically</b> — dexamethasone, nebulised budesonide, nebulised adrenaline if severe.</li>
+        <li><b>The rule for epiglottitis</b>: no cannula, no examination of the throat, no tongue depressor, no lying flat, no distress. <b>Nothing until the airway is secure.</b></li>
+        <li><b>Also consider</b>: inhaled foreign body, retropharyngeal abscess, bacterial tracheitis, and anaphylaxis.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q57">
+    <p class="ppq-h"><span class="ppn">57</span>First-line treatment of a hypotensive patient with a penetrating chest injury whose central venous pressure is 25 cm H20 includes</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">Dopamine infusion</span><span class="why">An inotrope is not first-line, and it treats none of the causes. This is <b>obstructive</b> shock, and no amount of dopamine will refill a ventricle that cannot fill.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt"><span class="st">Using a high flow, non rebreathing oxygen mask</span><span class="why">High-flow oxygen through a non-rebreathing mask, always and immediately, while the cause is identified.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">Rapid infusion of colloid</span><span class="why"><b>A central venous pressure of 25 cmH₂O tells you the problem is not an empty circulation.</b> The combination of hypotension and a high filling pressure after penetrating chest trauma means <b>tension pneumothorax or cardiac tamponade</b>. <em>Fluid may temporise in tamponade while preparing for pericardiocentesis or thoracotomy, but it is not the first-line answer and will not fix anything.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">Insertion of a chest drain</span><span class="why"><b>Tension pneumothorax is the immediately reversible cause</b> and must be excluded and relieved first — needle or finger decompression, then a chest drain. It is a clinical diagnosis; do not wait for a radiograph.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">Tracheal intubation</span><span class="why">Not first-line, and potentially lethal here: <b>positive pressure ventilation converts a simple pneumothorax into a tension pneumothorax</b> and worsens the haemodynamics of tamponade by further reducing venous return. <b>Decompress the chest before you intubate.</b></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q58">
+    <p class="ppq-h"><span class="ppn">58</span>Features of hypoglycaemic coma include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">Dilated pupils</span><span class="why">Dilated pupils, from the sympathoadrenal response to a falling glucose — alongside sweating, tremor, tachycardia, pallor and anxiety.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">low blood pressure</span><span class="why">Blood pressure is <b>normal or raised</b>, from the catecholamine surge. Hypotension is not a feature, and its presence should make you look for another cause.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">reduced tendon reflexes</span><span class="why">Tendon reflexes are typically <b>brisk</b>, often with an extensor plantar response, and there may be focal signs or seizures. <em>Depression of reflexes occurs only very late, with profound and prolonged neuroglycopenia.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">laboured breathing</span><span class="why">Respiration is normal or shallow. <b>Laboured, deep Kussmaul breathing belongs to diabetic KETOacidosis</b> — the opposite metabolic problem, and the differential the question is really about.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">metabolic acidosis</span><span class="why">There is no acidosis. <em>Again the contrast with ketoacidosis: hypoglycaemia gives a normal pH, normal respiration and a normal blood pressure, with a sympathetic and neuroglycopenic picture instead.</em></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note blue qnote">
+      <h3>Why this matters under anaesthesia</h3>
+      <ul>
+        <li><b>General anaesthesia masks every adrenergic warning sign</b>, and beta blockade masks the rest. <b>An unexplained failure to wake up is hypoglycaemia until the glucose has been measured.</b></li>
+        <li><b>Measure the glucose</b> — it takes a minute and costs nothing. Treat with 50 mL of 50% glucose, or 100 mL of 20%, or glucagon 1 mg if there is no access.</li>
+        <li><b>Highest risk</b>: long-acting sulphonylureas, prolonged fasting, children, chronic liver disease, adrenal insufficiency, and the patient on a variable-rate insulin infusion whose glucose infusion has been disconnected.</li>
+        <li><b>Prolonged hypoglycaemia causes permanent neurological injury</b>, which is why it is treated before it is investigated.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ppq" id="q59">
+    <p class="ppq-h"><span class="ppn">59</span>Appropriate agents in the treatment of arrhythmias of ventricular origin include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt"><span class="st">lidocaine</span><span class="why">Class Ib. <b>Lidocaine binds preferentially to depolarised, ischaemic myocardium</b> — use-dependent block — which is exactly what makes it a ventricular rather than a supraventricular agent. <em>Now second-line to amiodarone in shock-refractory VF.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">digoxin</span><span class="why">Digoxin is for ventricular rate control in <b>atrial</b> fibrillation. It has no place in ventricular arrhythmias, and in toxicity it <b>causes</b> them.</span></span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt"><span class="st">phenytoin</span><span class="why">Phenytoin is a class Ib antiarrhythmic and is the <b>specific</b> treatment for ventricular arrhythmias caused by <b>digoxin toxicity</b>, where it suppresses the arrhythmia without slowing conduction further. <em>Magnesium and digoxin-specific antibody fragments are the other components.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt"><span class="st">amiodarone</span><span class="why">Class III, and <b>first-line</b>: 300 mg after the third shock in shock-refractory ventricular fibrillation or pulseless ventricular tachycardia, and the drug of choice for stable broad-complex tachycardia.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">verapamil</span><span class="why"><b>Verapamil is dangerous here.</b> A class IV calcium channel blocker given for a broad-complex tachycardia that turns out to be ventricular tachycardia causes profound hypotension and can cause cardiac arrest. <b>Never give verapamil for a broad-complex tachycardia of uncertain origin.</b></span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+  </div>
+
+  <div class="ppq" id="q60">
+    <p class="ppq-h"><span class="ppn">60</span>Primary treatment of extensive full thickness burns should include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt"><span class="st">20 mL fluid per percentage burn area given over 48 hours</span><span class="why">No recognised formula reads like this, and it contains <b>no weight term</b>, which makes it meaningless. <b>Parkland: 4 mL × body weight in kg × %TBSA of crystalloid in 24 hours from the time of the BURN, half in the first 8 hours.</b> <em>Modern practice starts at 2 mL/kg/% and titrates to a urine output of 0.5–1 mL/kg/h, because Parkland systematically over-resuscitates.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt"><span class="st">colloids</span><span class="why"><b>Crystalloid — Hartmann's solution — is first-line.</b> Colloid has no advantage in the first 24 hours, when capillary leak is maximal, and some units introduce albumin only after that.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt"><span class="st">transfusion of red blood cells</span><span class="why">Not primary. The early picture is <b>haemoconcentration</b> from plasma loss, not anaemia — the haematocrit rises. Transfusion becomes relevant later, and at operation.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt"><span class="st">antibiotic therapy</span><span class="why"><b>Prophylactic systemic antibiotics are NOT indicated</b> and increase resistant infection. Topical antimicrobials and meticulous wound care are what matter.</span></span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt"><span class="st">steroids</span><span class="why">No role for steroids in burn resuscitation.</span></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <div class="note warn qnote">
+      <h3>What primary treatment actually is</h3>
+      <ul>
+        <li><b>Airway first.</b> Suspect inhalational injury with facial burns, singed nasal hair, soot in the mouth, hoarseness, stridor or a history of fire in an enclosed space — and <b>intubate early with an uncut tube</b>, because the oedema progresses for 24–36 hours and the window closes.</li>
+        <li><b>Carbon monoxide</b>: a pulse oximeter reads <b>falsely normal</b>. Measure carboxyhaemoglobin and give 100% oxygen, which cuts the half-life from 4 hours to about 40 minutes. <b>Consider cyanide</b> too, from burning plastics — treat with hydroxocobalamin.</li>
+        <li><b>Suxamethonium is safe within the first 24 hours</b>, then <b>contraindicated from about 24–48 hours until a year or more</b> because of the hyperkalaemic response. Resistance to <b>non-depolarising</b> blockers develops over the same period.</li>
+        <li><b>Escharotomy</b> for circumferential chest burns impairing ventilation or limb burns impairing perfusion.</li>
+        <li><b>Keep them warm</b> — a burned patient loses heat catastrophically, and hypothermia worsens coagulopathy and mortality.</li>
+      </ul>
+    </div>
+  </div>
+
+  </section>
+
+  <p class="src">Transcribed from the 2016 EDAIC Part I examination paper.</p>
+  <a class="backlink" href="index.html">← All past papers</a>
+  <footer>High yield notes · EDAIC revision</footer>
+</div>
+
+<script>
+(function () {
+  var body = document.body;
+  var qs = [].slice.call(document.querySelectorAll('.ppq'));
+  var answered = qs.filter(function (q) { return q.querySelector('.rv'); });
+  var prog = document.getElementById('prog');
+
+  function update() {
+    if (!prog) return;
+    if (!body.classList.contains('hide-ans')) { prog.textContent = 'all answers shown'; return; }
+    var n = answered.filter(function (q) { return q.classList.contains('shown'); }).length;
+    prog.textContent = n + ' of ' + answered.length + ' revealed';
+  }
+
+  answered.forEach(function (q) {
+    var btn = q.querySelector('.rv');
+    btn.addEventListener('click', function () {
+      q.classList.toggle('shown');
+      btn.textContent = q.classList.contains('shown') ? 'Hide answers ▾' : 'Reveal answers ▸';
+      update();
+    });
+  });
+
+  var all = document.getElementById('toggleAll');
+  if (all) all.addEventListener('click', function () { body.classList.remove('hide-ans'); update(); });
+  var none = document.getElementById('hideAll');
+  if (none) none.addEventListener('click', function () {
+    body.classList.add('hide-ans');
+    answered.forEach(function (q) {
+      q.classList.remove('shown');
+      q.querySelector('.rv').textContent = 'Reveal answers ▸';
+    });
+    update();
+  });
+
+  // Self-marking, for statements that have no worked answer yet.
+  var KEY = 'edaic-pp-marks-v1';
+  var page = location.pathname.split('/').pop() || 'paper';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { store = {}; }
+  var mine = store[page] || (store[page] = {});
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+  var marks = [].slice.call(document.querySelectorAll('.ppl > li .mark'));
+  marks.forEach(function (m) {
+    var li = m.parentNode;
+    var q = li.closest('.ppq');
+    var id = (q ? q.id : '') + '-' + ((li.querySelector('.ol') || {}).textContent || '').trim();
+    [].slice.call(m.querySelectorAll('button')).forEach(function (b) {
+      if (mine[id] === b.dataset.v) b.classList.add('on');
+      b.addEventListener('click', function () {
+        var was = mine[id] === b.dataset.v;
+        [].slice.call(m.querySelectorAll('button')).forEach(function (o) { o.classList.remove('on'); });
+        if (was) delete mine[id]; else { mine[id] = b.dataset.v; b.classList.add('on'); }
+        save();
+      });
+    });
+  });
+
+  update();
+})();
+</script>
+<script src="../revised.js"></script>
+<script src="../highlights.js"></script>
+</body>
+</html>

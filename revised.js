@@ -98,7 +98,11 @@
       '.rp-meta b{color:#3ddc97}' +
       '.rp-backup{margin:10px 2px 2px;font-size:12.5px;color:#9d8fc4;line-height:1.9}' +
       '.rp-backup button{font:600 12.5px inherit;font-family:inherit;color:#fff;background:rgba(203,184,255,.16);' +
-        'border:1px solid rgba(203,184,255,.35);border-radius:8px;padding:3px 10px;margin:0 4px 0 0;cursor:pointer}'
+        'border:1px solid rgba(203,184,255,.35);border-radius:8px;padding:3px 10px;margin:0 4px 0 0;cursor:pointer}' +
+      // The clear button is tinted apart from the two backup buttons, because
+      // it throws work away and they do not.
+      '.rp-backup button[data-rp="clear"]{background:rgba(255,145,120,.14);border-color:rgba(255,145,120,.4)}' +
+      '.rp-backup button[data-rp="clear"][disabled]{opacity:.4;cursor:default}'
     );
 
     function tick(kind, id, name) {
@@ -118,13 +122,20 @@
       return { fill: wrap.querySelector('.rp-fill'), meta: wrap.querySelector('.rp-meta') };
     }
 
-    function backupRow(container) {
+    var clearBtns = [];
+
+    // `scope` is 'n' for notes or 'd' for decks, so each section's clear
+    // button only clears its own ticks and can say so plainly.
+    function backupRow(container, scope) {
       var row = document.createElement('div');
       row.className = 'rp-backup';
       row.innerHTML = 'Ticks are saved on this device only. ' +
         '<button type="button" data-rp="copy">Copy progress code</button>' +
-        '<button type="button" data-rp="paste">Paste code</button>';
+        '<button type="button" data-rp="paste">Paste code</button>' +
+        '<button type="button" data-rp="clear" data-scope="' + scope + '">' +
+          'Clear all ' + (scope === 'n' ? 'note' : 'deck') + ' ticks</button>';
       container.appendChild(row);
+      clearBtns.push(row.querySelector('[data-rp="clear"]'));
     }
 
     // ---- notes: turn each group's inline list into a checklist ----
@@ -155,7 +166,7 @@
         groups.push({ el: g, sum: sum });
       });
       notesMeter = meter(menu.querySelector('summary'));
-      backupRow(menu.querySelector(':scope > div'));
+      backupRow(menu.querySelector(':scope > div'), 'n');
     }
 
     // ---- decks: a tick inside every deck tab ----
@@ -174,7 +185,7 @@
       n.insertAdjacentElement('afterend', sum);
       subSums[id] = sum;
     });
-    if (picker) backupRow(picker.querySelector(':scope > div'));
+    if (picker) backupRow(picker.querySelector(':scope > div'), 'd');
 
     function decorateTabs() {
       [].slice.call(document.querySelectorAll('.deck-tab')).forEach(function (b) {
@@ -233,6 +244,11 @@
       if (subSums.nTopic) subSums.nTopic.textContent = '✓ ' + topic.done + '/' + topic.total;
       if (subSums.nMcq) subSums.nMcq.textContent = '✓ ' + mcq.done + '/' + mcq.total;
       setMeter(decksMeter, topic.done + mcq.done, topic.total + mcq.total, 'decks');
+
+      // Nothing ticked in a section means nothing for its clear button to do.
+      clearBtns.forEach(function (b) {
+        b.disabled = !Object.keys(s[b.dataset.scope] || {}).length;
+      });
     }
 
     // Capture phase, so tapping a tick never also opens the note, switches
@@ -249,8 +265,32 @@
       var b = e.target.closest ? e.target.closest('.rp-backup button') : null;
       if (!b) return;
       e.stopPropagation();
-      if (b.dataset.rp === 'copy') copyCode(); else pasteCode();
+      if (b.dataset.rp === 'copy') copyCode();
+      else if (b.dataset.rp === 'clear') clearTicks(b.dataset.scope);
+      else pasteCode();
     }, true);
+
+    // Untick everything in one section at once. There is no way back from
+    // this, so it asks first and says how many ticks it is about to remove —
+    // and it leaves highlights and note boxes alone, since those are a
+    // separate feature under their own keys.
+    function clearTicks(scope) {
+      var s = load();
+      var ids = Object.keys(s[scope] || {});
+      var noun = scope === 'n' ? 'note' : 'deck';
+      if (!ids.length) {
+        alert('No ' + noun + ' ticks to clear.');
+        return;
+      }
+      var ok = window.confirm(
+        'Clear all ' + ids.length + ' ' + noun + ' ' + (ids.length === 1 ? 'tick' : 'ticks') + '?\n\n' +
+        'This cannot be undone. Your highlights and notes are not affected.\n\n' +
+        'If you want a backup first, cancel and tap "Copy progress code".');
+      if (!ok) return;
+      s[scope] = {};
+      save(s);
+      renderAll();
+    }
 
     // Highlights and note boxes (highlights.js) live under their own keys;
     // the code carries all three.

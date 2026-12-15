@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Official sample Paper B — EDAIC Part I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../notes/notes.css">
+<style>
+.pp-toolbar{position:sticky;top:0;z-index:20;background:var(--page);padding:10px 0 12px;
+  margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+  border-bottom:1px solid var(--hair)}
+.pp-btn{appearance:none;border:0;cursor:pointer;font-family:inherit;font-weight:700;
+  font-size:13.5px;border-radius:9px;padding:9px 14px;background:var(--trace);color:#fff}
+.pp-btn.sec{background:#E4EAE5;color:var(--trace)}
+.pp-btn:hover{filter:brightness(1.1)}
+.pp-prog{margin-left:auto;font-size:13px;color:var(--soft);font-weight:600}
+.ppq{border-top:1px solid var(--hair);padding:15px 0 6px}
+.ppq:first-of-type{border-top:0;padding-top:2px}
+.ppq-h{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;
+  font-size:17px;line-height:1.32;letter-spacing:-.01em;margin:0 0 9px}
+.ppn{display:inline-block;min-width:26px;text-align:center;background:var(--trace);
+  color:#fff;border-radius:7px;font-size:13px;font-weight:800;padding:2px 6px;
+  margin-right:8px;vertical-align:2px}
+.ppl{list-style:none;margin:0;padding:0}
+.ppl>li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;
+  border-bottom:1px solid #EDF1ED;font-size:14.8px}
+.ppl>li:last-child{border-bottom:0}
+.ppl .ol{flex:0 0 auto;font-weight:800;color:var(--soft);width:16px;font-size:13.5px;padding-top:2px}
+.ppl .txt{flex:1 1 auto;min-width:0}
+.ans{flex:0 0 auto;display:inline-block;width:26px;height:26px;line-height:26px;
+  text-align:center;border-radius:7px;font-weight:800;font-size:14px;color:#fff;
+  font-family:"Bricolage Grotesque",sans-serif}
+.ans.t{background:var(--green)}
+.ans.f{background:var(--crimson)}
+body.hide-ans .ans{background:#DCE2DC;color:#DCE2DC}
+body.hide-ans .ppq.shown .ans.t{background:var(--green);color:#fff}
+body.hide-ans .ppq.shown .ans.f{background:var(--crimson);color:#fff}
+.rv{appearance:none;border:0;background:none;cursor:pointer;font:inherit;
+  font-size:12.5px;font-weight:700;color:var(--blue);padding:6px 0 0}
+body:not(.hide-ans) .rv{display:none}
+.tally{font-size:12.5px;color:var(--soft);margin-top:6px}
+</style>
+</head>
+<body class="hide-ans">
+<div class="wrap">
+
+  <a class="backlink" href="index.html">← All past papers</a>
+
+  <div class="newflag batch5"><b>NEW · NOT YET REVIEWED</b> Added 8 December 2026. This is the sample paper ESAIC publishes itself, with its own answer key — the only fully authoritative key in this section.</div>
+
+  <header class="top">
+    <h1>Official sample paper B</h1>
+    <p>Sixty Type&nbsp;A multiple-true/false stems, three hundred statements, every one with the <b>published</b> answer. Answers start hidden — work the paper, then reveal.</p>
+  </header>
+
+  <section class="card">
+    <h2 class="kicker">Paper B</h2>
+    <p class="sub">Each statement is marked true or false <b>independently</b>: there is no single best answer and any number from nought to five may be true. <b>The key is ESAIC's own</b>, taken from the answer sheet published with the paper, not worked out here — so where it looks surprising, it is still the key.</p>
+    <div class="note hook">
+      <h3>How to use it</h3>
+      <ul>
+        <li><b>Answer every statement before revealing anything.</b> The count of true statements is shown under each question, which is itself a hint — cover it if you want a clean run.</li>
+        <li><b>Mark each statement, not each question.</b> Scoring is per statement, so partial knowledge earns marks and the habit of looking for "the answer" costs them.</li>
+        <li><b>Paper A is basic science, Paper B is clinical.</b> Both are an hour for sixty stems — about a minute each, which is the real constraint.</li>
+      </ul>
+    </div>
+    <div class="pp-toolbar">
+      <button class="pp-btn" id="toggleAll" type="button">Show all answers</button>
+      <button class="pp-btn sec" id="hideAll" type="button">Hide all</button>
+      <a class="pp-btn sec" href="official-sample-a.html">Paper A ▸</a>
+      <span class="pp-prog" id="prog"></span>
+    </div>
+  </section>
+
+  <section class="card">
+
+  <div class="ppq" id="q1">
+    <p class="ppq-h"><span class="ppn">1</span>Mechanical hyperventilation in a normal patient during the entire course of anaesthesia is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">markedly diminished requirements for post-operative analgesia</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">a shift to the right of the oxyhaemoglobin dissociation curve</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">a decrease in PaO<sub>2</sub></span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">postoperative hypoventilation</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">cutaneous vasodilatation</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q2">
+    <p class="ppq-h"><span class="ppn">2</span>Predictors of cardiac morbidity and mortality include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">aortic stenosis</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">myocardial infarction occurring 2 months previously</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">a prolonged QT (frequency corrected) interval</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">occasional ventricular extra-systoles</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">intra-operative nodal rhythm</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q3">
+    <p class="ppq-h"><span class="ppn">3</span>Patients with untreated hypothyroidism show</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">resistance to hypnotics</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">depression of cardiac performance</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">high voltage T waves on the ECG</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">increased sensitivity to non-depolarising neuromuscular blocking drugs</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">delayed return of conciousness after anaesthesia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q4">
+    <p class="ppq-h"><span class="ppn">4</span>Concerning therapy with anticholinergic drugs:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">the action of glycopyrrolate is longer than atropine</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">atropine increases dead space</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">atropine premedication should be avoided in febrile children</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">1.0 mg atropine produces complete vagal blockade in a 70 kg man</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">hyoscine (scopolamine) premedication should be avoided in elderly patients</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q5">
+    <p class="ppq-h"><span class="ppn">5</span>Intense peripheral vasoconstriction can be reversed with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">phentolamine</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">sodium nitroprusside</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">esmolol</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">nifedipine</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">high spinal anaesthesia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q6">
+    <p class="ppq-h"><span class="ppn">6</span>Drugs known to increase barrier pressure at the gastro-oesophageal junction include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">droperidol</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">atropine</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">metoclopramide</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">fentanyl</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">neostigmine</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q7">
+    <p class="ppq-h"><span class="ppn">7</span>Recognised treatment of a post-operative thyrotoxic crisis includes</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">sedation</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">plasmapheresis</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">corticosteroids</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">propranolol</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">calcitonin</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q8">
+    <p class="ppq-h"><span class="ppn">8</span>Recognised complications of abdomino-perineal resection of the rectum include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">deep venous thrombosis</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">paralytic ileus</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">air embolism</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">postoperative atelectasis</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">uraemia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q9">
+    <p class="ppq-h"><span class="ppn">9</span>Factors associated with the development of postoperative atelectasis include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">abdominal pain</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">COPD</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">ankylosing spondylitis</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">thoracic surgery</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">spinal anaesthesia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q10">
+    <p class="ppq-h"><span class="ppn">10</span>Impairment of left ventricular function resulting from ischaemia during general anaesthesia</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">occurs prior to ST segment depression</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">fully recovers when ST segment depression returns to normal</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">is best recognised by monitoring the pulmonary capillary wedge pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">involves a decrease in left ventricular compliance</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">can occur in a normal heart</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q11">
+    <p class="ppq-h"><span class="ppn">11</span>True statements about endotracheal intubation include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">severe laryngeal lesions can be caused by endotracheal tubes</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">pneumomediastinum can occur</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">diffusion of nitrous oxide into air-inflated cuffs can double intracuff pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">after 48 hours of intubation, endotracheal tubes should be replaced by tracheostomy tubes</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">most major cuff-related injuries result from use of inappropriately high cuff-to-tracheal- wall pressures</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q12">
+    <p class="ppq-h"><span class="ppn">12</span>Compared with the adequately spontaneously breathing patient, neuromuscular paralysis and controlled ventilation in the supine, anaesthetised patient are associated with</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">improved overall matching of ventilation to perfusion</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">increased VD/VT</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">decreased anterior diaphragmatic motion</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">increased posterior diaphragmatic motion</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">improved venous return to the right heart</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q13">
+    <p class="ppq-h"><span class="ppn">13</span>Possible mechanisms for the bronchodilation, which occurs during halothane anaesthesia, include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">inhibition of release of bronchoactive substances</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">stimulation of beta-adrenergic receptors</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">inhibition of acetylcholine release within the lung parenchyma</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">inhibition of alpha-adrenergic receptors</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">stimulation of carotid body chemoreceptors</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q14">
+    <p class="ppq-h"><span class="ppn">14</span>Problems with routine preoperative chest X-rays include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">a high percentage of false positive</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">a high percentage of false negative</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">a considerable risk of radiation induced cancer</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">very few unsuspected positive findings</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">a high percentage of clinically insignificant, positive findings</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q15">
+    <p class="ppq-h"><span class="ppn">15</span>Venous air embolism is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">arterial hypotension</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">a decrease in end-tidal carbon dioxide concentration</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">cardiac arrhythmias</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">a decrease in pulmonary vascular resistance</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">a decrease in intracranial pressure</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q16">
+    <p class="ppq-h"><span class="ppn">16</span>Postoperative cerebral vasospasm in a patient with a subarachnoid haemorrhage</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">does not occur provided that the aneurysm has been clipped successfully</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">may be treated with calcium antagonists</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">usually occurs two weeks after operation</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">is prevented by postoperative ventilation</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">may produce a hemiplegia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q17">
+    <p class="ppq-h"><span class="ppn">17</span>In the diagnosis of brain-stem death</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">clinical criteria are invalid in a hypothermic patient</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">caloric testing is used to test the integrity of the Vth cranial nerve</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">an isoelectric EEG is pathognomonic</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">absence of neuromuscular blockade should be confirmed with a peripheral nerve stimulator</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">reflex movements of the legs may still occur</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q18">
+    <p class="ppq-h"><span class="ppn">18</span>Methods of reducing intracranial pressure include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">mannitol</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">sodium nitroprusside</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">ventricular drainage</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">isoflurane</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">nimodipine</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q19">
+    <p class="ppq-h"><span class="ppn">19</span>Acute subdural haematoma</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">results from haemorrhage from the middle meningeal artery</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">is frequently bilateral</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">is often associated with secondary bleeding following decompression</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">is a complication of chronic alcoholism</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">carries a good prognosis when associated with a basal skull fracture</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q20">
+    <p class="ppq-h"><span class="ppn">20</span>The following are associated with increased intracranial pressure following head trauma:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">papilloedema</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">pulmonary oedema</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">hypertension</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">a Glasgow coma score greater than 12</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">bradycardia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q21">
+    <p class="ppq-h"><span class="ppn">21</span>A left sided double lumen endobronchial tube</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">can be used for left lower lobectomy</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">is suitable for a right sided broncho-pleural fistula</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">has a dedicated orifice for the left upper lobe bronchus</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">is used in preference to a right sided tube wherever possible</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">is contraindicated in a patient with a right pneumothorax</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q22">
+    <p class="ppq-h"><span class="ppn">22</span>Recognised advantages of controlled ventilation in the treatment of flail chest include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">reduction of paradoxical ventilation</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">the ability to use positive end-expiratory pressure (PEEP)</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">decreased pain</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">prevention of pneumothorax</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">accelerated healing of rib fractures</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q23">
+    <p class="ppq-h"><span class="ppn">23</span>Appropriate treatment of moderate postoperative hypoxaemia following coronary artery bypass grafting in a ventilated patient with normal cardiovascular parameters includes</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">digitalisation</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">addition of positive end-expiratory pressure (PEEP)</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">dopamine infusion</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">sodium nitroprusside infusion</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">increasing the FiO<sub>2</sub></span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q24">
+    <p class="ppq-h"><span class="ppn">24</span>Atropine administration during anaesthesia to a patient with severe mitral stenosis can cause increased</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">myocardial oxygen consumption</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">left atrial pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">left ventricular filling pressure</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">pulmonary capillary wedge pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">cardiac output</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q25">
+    <p class="ppq-h"><span class="ppn">25</span>Recognised anaesthetic techniques for septoplasty include the use of</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">a throat pack</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">sodium nitroprusside induced hypotension</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">nasal preparation with topical cocaine</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">a nasogastric tube</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">anticholinergic premedication</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q26">
+    <p class="ppq-h"><span class="ppn">26</span>Traction on the medial rectus muscle of the eye produces</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">hypertension</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">bradycardia</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">mydriasis</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">Homer's syndrome</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">cardiac dysrhythmias</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q27">
+    <p class="ppq-h"><span class="ppn">27</span>Recognised methods of providing pain relief in the early stages of labour include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">thoracic epidural</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">intrathecal analgesia</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">intramuscular pethidine</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">hypnosis</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">nitrous oxide in oxygen</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q28">
+    <p class="ppq-h"><span class="ppn">28</span>During the third trimester of pregnancy there is</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">an increase in alveolar ventilation</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">a decrease in haematocrit</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">decreased basal metabolic rate</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">an increased blood volume</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">an increase in functional residual capacity</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q29">
+    <p class="ppq-h"><span class="ppn">29</span>Drugs which should be avoided in the first trimester of pregnancy include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">ondansetron</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">penicillin</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">metoclopramide</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">tetracycline</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">metronidazole</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q30">
+    <p class="ppq-h"><span class="ppn">30</span>The umbilical arteries</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">originate from the fetal internal iliac arteries</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">convey venous blood from the fetus</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">contain blood at a PO2 of 5.3 kPa (40mmHg)</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">insert into the fetal inferior vena cava</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">are unaffected by autoregulation</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q31">
+    <p class="ppq-h"><span class="ppn">31</span>Post-laparotomy pain contributes to</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">polyuria</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">nausea</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">hypoxaemia</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">decreased functional residual capacity (FRC)</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">tachycardia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q32">
+    <p class="ppq-h"><span class="ppn">32</span>Section of the trigeminal ganglion results in</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">facial paralysis</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">loss of salivary secretion</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">ptosis of the eyelid</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">vasodilatation of the facial skin</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">corneal anaesthesia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q33">
+    <p class="ppq-h"><span class="ppn">33</span>Meralgia paraesthetica is relieved by nerve block of the</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">lingual nerve</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">trigeminal nerve</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">lateral femoral cutaneous nerve</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">lumbar sympathetic nerve</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">femoral nerve</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q34">
+    <p class="ppq-h"><span class="ppn">34</span>Side effects of opioid epidural analgesia include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">itching</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">hypotension</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">hypoventilation</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">sedation</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">urinary retention</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q35">
+    <p class="ppq-h"><span class="ppn">35</span>Factors influencing the level of a spinal block include the</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">specific gravity of the anaesthetic solution</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">volume of the anaesthetic solution</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">dose of local anaesthetic</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">age of the patient</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">position of the patient</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q36">
+    <p class="ppq-h"><span class="ppn">36</span>Likely causes of coagulopathy in a patient who becomes septic following colonic resection include:</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">deficiency of vitamin K</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">liver damage due to halothane</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">disseminated intravascular coagulation</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">unsuspected von Willebrand's disease</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">administration of low-dose subcutaneous heparin</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q37">
+    <p class="ppq-h"><span class="ppn">37</span>Reduction in cardiac output associated with high positive end expiratory pressure therapy (PEEP) is secondary to</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">diminished venous return to the right heart</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">diminished left ventricular performance due to shift of the intraventricular septum</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">increased right ventricular afterload</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">decreased heart rate</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">carbon dioxide retention</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q38">
+    <p class="ppq-h"><span class="ppn">38</span>Positive end expiratory pressure (PEEP) decreases</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">intrathoracic blood volume</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">PaCO<sub>2</sub></span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">functional residual capacity</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">intracranial pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">pulmonary capillary wedge pressure</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q39">
+    <p class="ppq-h"><span class="ppn">39</span>A decrease in mixed venous oxygen saturation is commonly due to</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">decreased cardiac output</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">decreased metabolic rate</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">increased pulmonary artery pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">a left to right shunt</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">decreased arterial oxygen content</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q40">
+    <p class="ppq-h"><span class="ppn">40</span>Possible causes of sudden onset of systolic and diastolic murmurs in a patient with infective endocarditis include</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">pulmonary embolism</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">inferior myocardial infarction</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">prolapsed mitral valve cusp</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">aortic valve rupture</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">dissecting aortic aneurysm</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q41">
+    <p class="ppq-h"><span class="ppn">41</span>A high urinary osmolality is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">diabetes insipidus</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">impaired renal function</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">mannitol administration</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">diabetic ketoacidosis</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">dehydration</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q42">
+    <p class="ppq-h"><span class="ppn">42</span>Suitable sedative agents for use in intensive care include infusion of</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">propofol</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">midazolam</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">droperidol</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">etomidate</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">clonidine</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q43">
+    <p class="ppq-h"><span class="ppn">43</span>A low arterial PO2 with a high PCO2 is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">pulmonary oedema</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">upper airway obstruction</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">lobar pneumonia</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">acute salicylate poisoning</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">exercise at high altitude</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q44">
+    <p class="ppq-h"><span class="ppn">44</span>In acute hepatic failure</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">the prothrombin time is normal</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">serum alkaline phosphatase may be normal</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">serum albumin is often below 10gm/L</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">pulse oximetry is inaccurate in the presence of jaundice</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">serum LDH is a sensitive index of hepatocellular damage</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q45">
+    <p class="ppq-h"><span class="ppn">45</span>The urinary output of creatinine depends upon</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">protein intake</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">urinary volume</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">glomerular filtration rate</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">catabolism</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">the muscle mass of the individual</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q46">
+    <p class="ppq-h"><span class="ppn">46</span>Probable causes of profound hypotension on commencement of artificial ventilation in a patient suffering multiple trauma include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">tension pneumothorax</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">hypovolaemia</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">cardiac tamponade</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">fat embolism</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">flail chest</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q47">
+    <p class="ppq-h"><span class="ppn">47</span>Physical signs characteristic of acute pulmonary embolism include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">dyspnoea</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">large `a' wave on the central venous pressure (CVP) curve</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">systolic arterial hypertension</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">cyanosis</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">tachycardia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q48">
+    <p class="ppq-h"><span class="ppn">48</span>Decompression sickness</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">is associated with avascular necrosis of bone</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">is due to an alveolar oxygen deficit</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">is cured by breathing a mixture of oxygen and helium at atmospheric pressure</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">symptoms can occur four hours after the initial drop in pressure</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">is avoided if nitrogen is included in the inspired gas mixture</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q49">
+    <p class="ppq-h"><span class="ppn">49</span>Acute pancreatitis is associated with</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">retroperitoneal haemorrhage</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">tetany</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">pleural effusions</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">gastric distension</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">hyperglycaemia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q50">
+    <p class="ppq-h"><span class="ppn">50</span>Appropriate agents for reversal of acute bronchoconstriction include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">salbutamol</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">ketamine</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">adrenaline</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">sodium chromoglycate</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">atropine</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">3 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q51">
+    <p class="ppq-h"><span class="ppn">51</span>Factors correlated with increasing P(A-a)O<sub>2</sub> after surgery in the morbidly obese include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">location of incision</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">type of incision</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">weight/height ratio</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">location of excess body fat</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">intraoperative paralysis and artificial ventilation</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q52">
+    <p class="ppq-h"><span class="ppn">52</span>Findings associated with near drowning in fresh water include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">atelectasis</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">increased lung compliance</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">loss of pulmonary surfactant</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">increase in pulmonary venous admixture</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">haemolysis</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q53">
+    <p class="ppq-h"><span class="ppn">53</span>The "blood-brain barrier"</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">is formed by the arachnoid villi</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">is less permeable in the newborn</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">is freely permeable to bicarbonate ions</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">does not permit free passage of organic anions</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">has similar functional characteristics to a cell membrane</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q54">
+    <p class="ppq-h"><span class="ppn">54</span>Neonates with respiratory distress syndrome have</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">decreased alveolar perfusion</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">left-to-right cardiac shunts</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">increased work of breathing</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">normal alveolar surfactant activity</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">a metabolic alkalosis</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q55">
+    <p class="ppq-h"><span class="ppn">55</span>Concerning the neonatal respiratory system:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">the narrowest part of the airway is below the glottis</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">thoraco-pulmonary compliance is higher than in the adult</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">the mainstem bronchi leave the trachea at roughly equal angles</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">the glottis lies higher in the neck than in the adult</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">inspiration is predominantly diaphragmatic</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q56">
+    <p class="ppq-h"><span class="ppn">56</span>Immediate treatment of an asthmatic child, unsuccessfully treated with epinephrine (adrenaline), who has become hypoxic, drowsy, hypercarbic and acidotic includes</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">administration of sodium bicarbonate</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">intravenous diazepam</span></li>
+      <li><span class="ans f">F</span><span class="ol">C</span><span class="txt">aminophylline infusion</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">intubation and ventilation</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">nebulised salbutamol</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">1 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q57">
+    <p class="ppq-h"><span class="ppn">57</span>Concerning low platelet counts:</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">before major surgery they should be increased to at least 50,000/ml</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">in the non-surgical patient, counts of 40,000/ml are associated with increased haemorrhage</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">platelet concentrate administration is the preferred method of treatment</span></li>
+      <li><span class="ans f">F</span><span class="ol">D</span><span class="txt">fresh frozen plasma should be administered to thrombocytopaenic patients prior to surgery</span></li>
+      <li><span class="ans f">F</span><span class="ol">E</span><span class="txt">they are invariably associated with altered platelet function</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">2 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q58">
+    <p class="ppq-h"><span class="ppn">58</span>Thyroid stimulating hormone (TSH)</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">increases blood flow to the thyroid gland</span></li>
+      <li><span class="ans f">F</span><span class="ol">B</span><span class="txt">is released from the hypothalamus</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">is available as a synthetic product</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">is elevated in iodine deficiency</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">concentration is used to monitor thyroid hormone replacement therapy</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q59">
+    <p class="ppq-h"><span class="ppn">59</span>In pre-renal oliguria</p>
+    <ul class="ppl">
+      <li><span class="ans f">F</span><span class="ol">A</span><span class="txt">urinary sodium concentration is greater than 75mmol/l</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">urinary specific gravity is greater than 1015</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">urine/plasma osmolality ratio is greater than 1.8</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">urine/plasma urea ratio is greater than 10</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">urine/plasma creatinine ratio is greater than 30</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">4 of 5 statements are true.</p>
+  </div>
+
+  <div class="ppq" id="q60">
+    <p class="ppq-h"><span class="ppn">60</span>Differential diagnoses of an enlarged heart shadow observed on a chest X-ray include</p>
+    <ul class="ppl">
+      <li><span class="ans t">T</span><span class="ol">A</span><span class="txt">congestive cardiac failure</span></li>
+      <li><span class="ans t">T</span><span class="ol">B</span><span class="txt">pericardial effusion</span></li>
+      <li><span class="ans t">T</span><span class="ol">C</span><span class="txt">mitral valve disease</span></li>
+      <li><span class="ans t">T</span><span class="ol">D</span><span class="txt">hypertrophic subaortic stenosis</span></li>
+      <li><span class="ans t">T</span><span class="ol">E</span><span class="txt">hiatus hernia</span></li>
+    </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
+    <p class="tally">5 of 5 statements are true.</p>
+  </div>
+
+  </section>
+
+  <p class="src">Source: the sample questions and answer sheet published by ESAIC for the EDAIC Part&nbsp;I / in-training assessment. Reproduced here as a practice paper; the explanatory framing is this app's.</p>
+  <a class="backlink" href="index.html">← All past papers</a>
+  <footer>High yield notes · EDAIC revision</footer>
+</div>
+
+<script>
+(function () {
+  var body = document.body;
+  var qs = Array.prototype.slice.call(document.querySelectorAll('.ppq'));
+  var prog = document.getElementById('prog');
+
+  function update() {
+    if (!body.classList.contains('hide-ans')) { prog.textContent = 'all answers shown'; return; }
+    var n = qs.filter(function (q) { return q.classList.contains('shown'); }).length;
+    prog.textContent = n + ' of ' + qs.length + ' revealed';
+  }
+
+  qs.forEach(function (q) {
+    var btn = q.querySelector('.rv');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      q.classList.toggle('shown');
+      btn.textContent = q.classList.contains('shown') ? 'Hide answers ▾' : 'Reveal answers ▸';
+      update();
+    });
+  });
+
+  document.getElementById('toggleAll').addEventListener('click', function () {
+    body.classList.remove('hide-ans');
+    update();
+  });
+  document.getElementById('hideAll').addEventListener('click', function () {
+    body.classList.add('hide-ans');
+    qs.forEach(function (q) {
+      q.classList.remove('shown');
+      var b = q.querySelector('.rv');
+      if (b) b.textContent = 'Reveal answers ▸';
+    });
+    update();
+  });
+
+  update();
+})();
+</script>
+<script src="../revised.js"></script>
+<script src="../highlights.js"></script>
+</body>
+</html>
