@@ -64,7 +64,7 @@
   <a href="pastpapers/index.html" style="display:block;text-decoration:none;font-weight:800;font-size:15.5px;
             color:#fff;background:rgba(255,145,120,.16);border:1px solid rgba(255,145,120,.34);
             border-radius:12px;padding:11px 16px">
-    📄 Past papers — 357 stems, 6 sittings
+    📄 Past papers — 357 stems, 4 sittings
     <span style="opacity:.65;font-weight:600;font-size:13.5px">· every statement answered, with the reasoning</span>
   </a>
 </div>
@@ -372,38 +372,6 @@
 
   var observer;
 
-  // ---- "NEW · to revise" marker -------------------------------------------
-  // The decks written in Nov 2026 to close the ETR syllabus audit. They get a
-  // crimson NEW badge, matching the crimson DECK NOTE banner on the notes from
-  // the same batch, and the badge disappears as soon as the deck is ticked as
-  // revised (revised.js stores that under edaic-revised-v1 -> d[deckId]).
-  var NEW_DECK_IDS = [
-    'statistics-research', 'airway', 'ventilation', 'sepsis-liver-trauma',
-    'local-regional', 'specialty-daycase', 'acute-emergencies',
-    'infusion-palliative', 'cardiac-support-imaging', 'safety-risk-economics',
-    'sedation-remote-transfer', 'mtf-basic-sciences', 'mtf-clinical',
-    'mtf-icu-emergencies'
-  ];
-
-  function revisedDecks() {
-    try {
-      var raw = localStorage.getItem('edaic-revised-v1');
-      return raw ? (JSON.parse(raw).d || {}) : {};
-    } catch (e) { return {}; }   // private window / blocked storage
-  }
-
-  function markNewDecks() {
-    var done = revisedDecks();
-    [src, mcq].forEach(function (box) {
-      Array.prototype.forEach.call(box.querySelectorAll('.deck-tab'), function (btn) {
-        var id = btn.dataset ? btn.dataset.deckId : null;
-        var isNew = id && NEW_DECK_IDS.indexOf(id) !== -1 && !done[id];
-        btn.classList.toggle('is-new', !!isNew);
-        if (isNew) btn.title = 'New — not yet revised';
-        else btn.removeAttribute('title');
-      });
-    });
-  }
 
   function sortTabs() {
     if (observer) observer.disconnect();
@@ -421,8 +389,6 @@
 
     nTopic.textContent = '· ' + src.children.length;
     nMcq.textContent   = '· ' + mcq.children.length;
-
-    markNewDecks();
 
     var active = document.querySelector('.deck-tab.active');
     if (active) label.textContent = active.textContent.trim();
@@ -444,21 +410,7 @@
     setTimeout(function () { sortTabs(); if (owner) owner.open = false; }, 0);
   }, true);
 
-  // Ticking a deck as revised must drop its NEW badge straight away, without
-  // waiting for the tabs to be rebuilt. revised.js renders its ticks as
-  // span.rp-tick with a delegated click handler — they are NOT checkboxes —
-  // and writes to localStorage on that click, so re-read it just afterwards.
-  // NOTE: revised.js handles the tick on document in the CAPTURE phase and
-  // calls stopPropagation(), so the click never bubbles back up to document.
-  // This listener must therefore be on capture too, or it never runs.
-  document.addEventListener('click', function (e) {
-    if (e.target && e.target.closest && e.target.closest('.rp-tick')) {
-      setTimeout(markNewDecks, 0);
-    }
-  }, true);
   // A tick made in another tab, and the restore-from-code button.
-  window.addEventListener('storage', markNewDecks);
-  window.addEventListener('pageshow', markNewDecks);
 })();
 </script>
 
