@@ -94,21 +94,6 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 .note ul{margin:0;padding-left:20px}
 .note li{margin:5px 0}
 
-/* ---- priority list ---- */
-ol.prio{counter-reset:p;list-style:none;padding:0;margin:0}
-ol.prio li{
-  counter-increment:p;position:relative;padding:12px 0 12px 46px;
-  border-bottom:1px solid var(--line);
-}
-ol.prio li:last-child{border-bottom:none}
-ol.prio li::before{
-  content:counter(p);position:absolute;left:0;top:12px;
-  width:30px;height:30px;border-radius:50%;background:var(--gap);color:#fff;
-  font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;
-}
-ol.prio b{display:block;font-size:15.5px}
-ol.prio span{color:var(--muted);font-size:14px}
-
 /* ---- raw syllabus reference ---- */
 .dom{margin:0 0 22px}
 .dom h3{
