@@ -83,6 +83,12 @@ thead th{
 tbody th{font-weight:700;width:38%}
 tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 
+/* Each "Covered in" entry links to the note that holds it, so the map
+   doubles as a way into the notes by syllabus topic. Underlined on hover
+   only: 100 permanently underlined links would make the tables unreadable. */
+td a{color:var(--accent);text-decoration:none;border-bottom:1px dotted currentColor}
+td a:hover,td a:focus-visible{border-bottom-style:solid;background:var(--accent-soft)}
+
 /* ---- callouts ---- */
 .note{
   border-left:4px solid var(--accent);background:var(--accent-soft);
