@@ -340,6 +340,44 @@
       return deck ? (deck.emoji ? deck.emoji + ' ' : '') + deck.title : '';
     },
 
+    // Take the card on screen out of the run in progress, so a sequence you
+    // are working through shrinks as you clear it rather than keeping cards
+    // you have already dealt with. Only applies to a run; a deck is untouched.
+    dropCurrent: function () {
+      if (!runMode || !filtered.length) return 0;
+      const pos = order[idx];
+      filtered.splice(pos, 1);
+      runDecks.splice(pos, 1);
+      order = filtered.map((_, i) => i);
+      if (!filtered.length) return 0;
+      // Stay at the same position: that is now the next card. Past the end,
+      // wrap to the start rather than leaving idx out of range.
+      if (idx > filtered.length - 1) idx = 0;
+      showCard();
+      return filtered.length;
+    },
+
+    // Leave a run and return to the deck that was open before it started,
+    // rather than stranding the reader on a card the run no longer holds.
+    exitRun: function () {
+      if (!runMode) return;
+      runMode = null;
+      runSeed = 0;
+      runDecks = [];
+      activeCat = 'All';
+      loadDeck();
+      buildDeckTabs();
+      showCard();
+    },
+
+    // Does this "deckId:cardIndex" key still point at a real card? Used to
+    // drop keys left behind by a renamed deck or a card that has since gone.
+    keyExists: function (k) {
+      const at = k.lastIndexOf(':');
+      const deck = DECKS.find(d => d.id === k.slice(0, at));
+      return !!(deck && deck.cards[parseInt(k.slice(at + 1), 10)]);
+    },
+
     cardCount: function () { return filtered.length; },
     cardNumber: function () { return filtered.length ? idx + 1 : 0; },
     goTo: function (di, cardIndex) {

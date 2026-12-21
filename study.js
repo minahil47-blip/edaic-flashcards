@@ -34,7 +34,20 @@
     catch (e) { return false; }
   }
 
-  function needs()      { var v = read(NEEDS_KEY, {}); return (v && typeof v === 'object') ? v : {}; }
+  function needs() {
+    var v = read(NEEDS_KEY, {});
+    if (!v || typeof v !== 'object') return {};
+    // Drop keys that no longer resolve to a card, or the count shown on the
+    // button would stay above the number of cards the run can actually deal.
+    if (API && API.keyExists) {
+      var live = {}, dropped = false;
+      Object.keys(v).forEach(function (k) {
+        if (API.keyExists(k)) live[k] = v[k]; else dropped = true;
+      });
+      if (dropped) { write(NEEDS_KEY, live); return live; }
+    }
+    return v;
+  }
   function needsKeys()  { return Object.keys(needs()); }
   function needsCount() { return needsKeys().length; }
 
@@ -98,9 +111,27 @@
     else delete q[key];
     write(NEEDS_KEY, q);
 
-    // A "Needs work" run is a snapshot: clearing a card mid-run leaves it in
-    // the sequence rather than renumbering under you. The count still drops.
     refresh();
+
+    // Inside a Needs work run, clearing a card takes it out of the run there
+    // and then, so the sequence shrinks as you work through it. "Not yet"
+    // leaves the card in, since it still needs work and should come round
+    // again. A mix is left alone: its order is what its seed reproduces.
+    if (verdict === 'got' && API.runMode === 'needs' && API.dropCurrent) {
+      var left = API.dropCurrent();
+      refresh();
+      if (!left) {
+        // Nothing left in the run, so leave it rather than sitting on a card
+        // that is no longer part of it.
+        if (API.exitRun) API.exitRun();
+        refresh();
+        flash('Needs work is empty — back to your deck');
+      } else {
+        flash('Cleared · ' + left + (left === 1 ? ' card left' : ' cards left'));
+      }
+      return;
+    }
+
     flash(verdict === 'not' ? 'Added to Needs work' : 'Cleared from Needs work');
 
     var next = $('#nextBtn');
