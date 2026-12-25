@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../notes/notes.css">
+<link rel="stylesheet" href="attempt.css">
 <style>
 /* ---- Past-paper question blocks ---------------------------------------- */
 .ppq{border-top:1px solid var(--hair);padding:16px 0 4px}
@@ -24,12 +25,33 @@
 .ppl>li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #EDF1ED;font-size:14.8px}
 .ppl>li:last-child{border-bottom:0}
 .ppl .txt{flex:1 1 auto;min-width:0}
-.ppl .txt em{color:var(--soft);font-style:normal;display:block;font-size:13.8px;margin-top:3px}
+.ppl .why em{font-style:normal;display:block;margin-top:3px}
 .ans{flex:0 0 auto;display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;
      border-radius:7px;font-weight:800;font-size:14px;color:#fff;font-family:"Bricolage Grotesque",sans-serif}
 .ans.t{background:var(--green)}
 .ans.f{background:var(--crimson)}
 .ans.amb{background:var(--amber)}
+
+/* ---- hiding the answers, so the paper can be attempted ---------------- */
+.ppl .st{font-weight:700;display:block}
+.ppl .why{display:block;color:var(--soft);font-size:13.9px;margin-top:4px}
+body.hide-ans .ppq .ans{background:#DCE2DC;color:#DCE2DC}
+body.hide-ans .ppq:not(.shown) .why{display:none}
+body.hide-ans .ppq:not(.shown) .key{background:#F1F4F1;color:#F1F4F1;outline:0}
+body.hide-ans .ppq:not(.shown) .qnote{display:none}
+body.hide-ans .ppq.shown .ans.t{background:var(--green);color:#fff}
+body.hide-ans .ppq.shown .ans.f{background:var(--crimson);color:#fff}
+body.hide-ans .ppq.shown .ans.amb{background:var(--amber);color:#fff}
+.rv{appearance:none;border:0;background:none;cursor:pointer;font:inherit;font-size:12.5px;
+    font-weight:700;color:var(--blue);padding:7px 0 0}
+body:not(.hide-ans) .rv{display:none}
+.pp-toolbar{position:sticky;top:0;z-index:20;background:var(--page);padding:10px 0 12px;
+  margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--hair)}
+.pp-btn{appearance:none;border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:13.5px;
+  border-radius:9px;padding:9px 14px;background:var(--trace);color:#fff;text-decoration:none;display:inline-block}
+.pp-btn.sec{background:#E4EAE5;color:var(--trace)}
+.pp-btn:hover{filter:brightness(1.1)}
+.pp-prog{margin-left:auto;font-size:13px;color:var(--soft);font-weight:600}
 .key{flex:0 0 auto;display:inline-block;border-radius:6px;font-size:11px;font-weight:800;
      padding:4px 7px;letter-spacing:.3px;white-space:nowrap;min-width:54px;text-align:center}
 .key.ok{background:#EAF3EC;color:var(--green)}
@@ -45,11 +67,12 @@
   .ppl>li{flex-wrap:wrap}
   .ppl .txt{flex:1 1 100%;order:3}
   .key{order:2}
+  .att{order:2}
   .ans{order:1}
 }
 </style>
 </head>
-<body>
+<body class="hide-ans">
 <div class="wrap">
 
   <a class="backlink" href="index.html">← All past papers</a>
@@ -62,7 +85,7 @@
 
   <section class="card">
     <h2 class="kicker">Paper A · 2024</h2>
-    <p class="sub">48 question stems in the order they were recalled. Each statement carries <b>two verdicts</b>: the worked answer, and the <b>recalled key</b> as it stood in the shared recall document.</p>
+    <p class="sub">48 question stems in the order they were recalled. Each statement carries <b>two verdicts</b>: the worked answer, and the <b>recalled key</b> as it stood in the shared recall document. Both start hidden — mark each statement <b>T</b> or <b>F</b> as you go, then reveal.</p>
 
     <div class="legend">
       <div><span class="ans t">T</span> &nbsp;True.</div>
@@ -78,12 +101,19 @@
       <ul>
         <li><b>These are reconstructions, not the real paper.</b> Candidates write down what they remember afterwards, so wording drifts, distractors go missing and whole statements are lost. Several stems below are fragments — they are kept because the <b>topic</b> is the useful signal.</li>
         <li><b>The recalled keys are unreliable.</b> Around a third of the stems carried a blank, a question mark, or an answer that does not survive checking. Every verdict here was worked out independently rather than copied.</li>
+        <li><b>Mark each statement T or F as you go.</b> Your answers are kept on this device. When you reveal, the ones you got right turn green and the wrong ones red, with a score for the question and a running total in the bar. The worked answer is what you are marked against, not the recalled key.</li>
         <li><b>Use this for weighting, not for memorising.</b> The value is in knowing that vaporiser physics, anticholinesterase chemistry and acid–base came up — not in learning these particular statements by heart.</li>
       </ul>
     </div>
 
     <div class="ix">
       <a href="#q1">1</a><a href="#q2">2</a><a href="#q3">3</a><a href="#q4">4</a><a href="#q5">5</a><a href="#q6">6</a><a href="#q7">7</a><a href="#q8">8</a><a href="#q9">9</a><a href="#q10">10</a><a href="#q11">11</a><a href="#q12">12</a><a href="#q13">13</a><a href="#q15">15</a><a href="#q16">16</a><a href="#q17">17</a><a href="#q18">18</a><a href="#q19">19</a><a href="#q20">20</a><a href="#q21">21</a><a href="#q22">22</a><a href="#q23">23</a><a href="#q24">24</a><a href="#q25">25</a><a href="#q26">26</a><a href="#q27">27</a><a href="#q28">28</a><a href="#q29">29</a><a href="#q30">30</a><a href="#q31">31</a><a href="#q32">32</a><a href="#q33">33</a><a href="#q34">34</a><a href="#q35">35</a><a href="#q36">36</a><a href="#q37">37</a><a href="#q38">38</a><a href="#q39">39</a><a href="#q40">40</a><a href="#q41">41</a><a href="#q42">42</a><a href="#q43">43</a><a href="#q44">44</a><a href="#q45">45</a><a href="#q46">46</a><a href="#q47">47</a><a href="#q48">48</a>
+    </div>
+
+    <div class="pp-toolbar">
+      <button class="pp-btn" id="toggleAll" type="button">Show all answers</button>
+      <button class="pp-btn sec" id="hideAll" type="button">Hide all</button>
+      <span class="pp-prog" id="prog"></span>
     </div>
   </section>
 
@@ -92,12 +122,13 @@
   <div class="ppq" id="q1">
     <p class="ppq-h"><span class="ppn">1</span><span class="pptag">Equipment</span>Infrared capnography — which of these interfere with the carbon dioxide reading?</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Nitrous oxide.</b> Two mechanisms at once: it has its own absorption band close to the 4.3 µm carbon dioxide peak, and it broadens the carbon dioxide band by molecular collision. <em>Collision broadening is the term examiners want named.</em></span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Water vapour.</b> A strong, broad infrared absorber — which is why the sampling line has a water trap and the analyser reports dry gas.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Nitrogen.</b> A non-polar diatomic molecule with no dipole moment, so it does not absorb infrared at all.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Oxygen.</b> Also non-polar and infrared-transparent, so it cannot absorb the beam. <em>It does contribute a little collision broadening at high concentrations, but it is not an absorbing interferent.</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Helium.</b> Monatomic — no vibrational modes, no infrared absorption.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Nitrous oxide.</span><span class="why">Two mechanisms at once: it has its own absorption band close to the 4.3 µm carbon dioxide peak, and it broadens the carbon dioxide band by molecular collision. <em>Collision broadening is the term examiners want named.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Water vapour.</span><span class="why">A strong, broad infrared absorber — which is why the sampling line has a water trap and the analyser reports dry gas.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Nitrogen.</span><span class="why">A non-polar diatomic molecule with no dipole moment, so it does not absorb infrared at all.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Oxygen.</span><span class="why">Also non-polar and infrared-transparent, so it cannot absorb the beam. <em>It does contribute a little collision broadening at high concentrations, but it is not an absorbing interferent.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Helium.</span><span class="why">Monatomic — no vibrational modes, no infrared absorption.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The principle</h3>
       <ul>
@@ -110,12 +141,13 @@
   <div class="ppq" id="q2">
     <p class="ppq-h"><span class="ppn">2</span><span class="pptag">Equipment</span>Methods of measuring oxygen in a gas mixture</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Paramagnetic analysis.</b> Oxygen has two unpaired electrons in its outer shell, so it is drawn into a magnetic field. Fast enough for breath-by-breath measurement, and the method in modern machines.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Infrared.</b> Oxygen is non-polar and diatomic, so there is no infrared absorption to measure.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Fuel cell.</b> A galvanic cell — lead anode, gold cathode, potassium hydroxide electrolyte. It generates its own current, needs no battery, and is consumed as it works.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Clark polarographic electrode.</b> Silver/silver chloride anode, platinum cathode, with a <b>0.6 V polarising voltage applied</b> — that applied voltage is what distinguishes it from the fuel cell.</span></li>
-      <li><span class="ans amb">?</span><span class="key bad">key f</span><span class="txt"><b>Spectrophotometry.</b> <b>False for a gas mixture</b>, which is almost certainly what was asked — but spectrophotometry is exactly how oxygen <b>saturation</b> is measured in blood, by pulse oximetry and co-oximetry. <em>Gas-phase analysis, no. Blood saturation, yes. Read the stem.</em></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Paramagnetic analysis.</span><span class="why">Oxygen has two unpaired electrons in its outer shell, so it is drawn into a magnetic field. Fast enough for breath-by-breath measurement, and the method in modern machines.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Infrared.</span><span class="why">Oxygen is non-polar and diatomic, so there is no infrared absorption to measure.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Fuel cell.</span><span class="why">A galvanic cell — lead anode, gold cathode, potassium hydroxide electrolyte. It generates its own current, needs no battery, and is consumed as it works.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Clark polarographic electrode.</span><span class="why">Silver/silver chloride anode, platinum cathode, with a <b>0.6 V polarising voltage applied</b> — that applied voltage is what distinguishes it from the fuel cell.</span></span></li>
+      <li><span class="ans amb">?</span><span class="key bad">key f</span><span class="txt"><span class="st">Spectrophotometry.</span><span class="why"><b>False for a gas mixture</b>, which is almost certainly what was asked — but spectrophotometry is exactly how oxygen <b>saturation</b> is measured in blood, by pulse oximetry and co-oximetry. <em>Gas-phase analysis, no. Blood saturation, yes. Read the stem.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Also valid, and examined</h3>
       <ul>
@@ -129,9 +161,10 @@
   <div class="ppq" id="q3">
     <p class="ppq-h"><span class="ppn">3</span><span class="pptag">Physics</span>Vapours and the critical point</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>At the critical pressure Boyle's law applies.</b> Boyle's law describes an ideal gas, and near the critical point a substance is at its least ideal — both intermolecular forces and molecular volume matter — so the law fails badly there.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Critical temperature is the temperature above which a substance cannot be liquefied, however great the pressure applied.</b> That is the definition, and it is worth being able to produce word for word.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">At the critical pressure Boyle's law applies.</span><span class="why">Boyle's law describes an ideal gas, and near the critical point a substance is at its least ideal — both intermolecular forces and molecular volume matter — so the law fails badly there.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Critical temperature is the temperature above which a substance cannot be liquefied, however great the pressure applied.</span><span class="why">That is the definition, and it is worth being able to produce word for word.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The numbers that get asked</h3>
       <ul>
@@ -146,12 +179,13 @@
   <div class="ppq" id="q4">
     <p class="ppq-h"><span class="ppn">4</span><span class="pptag">Physics</span>SI units</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>One newton is the force that accelerates 1 kg at 1 m·s⁻².</b> Correct. <em>Watch the wording: acceleration, not velocity. "Makes it move at 1 m/s" would be false.</em></span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>The pascal is a derived SI unit.</b> One newton per square metre, or kg·m⁻¹·s⁻² in base units.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>The volt is a unit of energy.</b> It is energy <b>per unit charge</b> — one joule per coulomb — so it measures potential difference, not energy.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Temperature is measured in degrees Celsius.</b> The SI base unit of temperature is the <b>kelvin</b>. Celsius is permitted alongside it but is not the base unit.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Energy is measured in joules.</b> One joule is one newton-metre — also one watt-second, and one coulomb-volt.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">One newton is the force that accelerates 1 kg at 1 m·s⁻².</span><span class="why">Correct. <em>Watch the wording: acceleration, not velocity. "Makes it move at 1 m/s" would be false.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">The pascal is a derived SI unit.</span><span class="why">One newton per square metre, or kg·m⁻¹·s⁻² in base units.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">The volt is a unit of energy.</span><span class="why">It is energy <b>per unit charge</b> — one joule per coulomb — so it measures potential difference, not energy.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Temperature is measured in degrees Celsius.</span><span class="why">The SI base unit of temperature is the <b>kelvin</b>. Celsius is permitted alongside it but is not the base unit.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Energy is measured in joules.</span><span class="why">One joule is one newton-metre — also one watt-second, and one coulomb-volt.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>The seven base units</h3>
       <ul>
@@ -164,12 +198,13 @@
   <div class="ppq" id="q5">
     <p class="ppq-h"><span class="ppn">5</span><span class="pptag">Physics</span>Hagen–Poiseuille — laminar flow is <b>directly</b> proportional to</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>The pressure gradient.</b> Doubling the driving pressure doubles laminar flow — and that linear relationship is itself the definition of laminar flow.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Viscosity.</b> Inversely proportional. <em>Viscosity, not density, is the fluid property that governs laminar flow.</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>The square of the radius.</b> Flow goes with the <b>fourth power</b> of the radius — halve the cannula radius and flow falls to a sixteenth.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Density.</b> Density does not appear in the equation at all. It governs <b>turbulent</b> flow, and it is the term in the Reynolds number.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Length.</b> Inversely proportional — which is why a short wide cannula beats a long narrow one for resuscitation.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">The pressure gradient.</span><span class="why">Doubling the driving pressure doubles laminar flow — and that linear relationship is itself the definition of laminar flow.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Viscosity.</span><span class="why">Inversely proportional. <em>Viscosity, not density, is the fluid property that governs laminar flow.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">The square of the radius.</span><span class="why">Flow goes with the <b>fourth power</b> of the radius — halve the cannula radius and flow falls to a sixteenth.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Density.</span><span class="why">Density does not appear in the equation at all. It governs <b>turbulent</b> flow, and it is the term in the Reynolds number.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Length.</span><span class="why">Inversely proportional — which is why a short wide cannula beats a long narrow one for resuscitation.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The equation and its companion</h3>
       <ul>
@@ -183,11 +218,12 @@
   <div class="ppq" id="q6">
     <p class="ppq-h"><span class="ppn">6</span><span class="pptag">Statistics</span>Hypothesis testing — errors, power and the p value</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>A type I error is rejecting a null hypothesis that is true</b> — a false positive. Its probability is <b>α</b>, set in advance, conventionally 0.05.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>A type II error is failing to reject a null hypothesis that is false</b> — a false negative, probability <b>β</b>, conventionally accepted at 0.2.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Power is 1 − β</b> — the probability of detecting a difference that really exists. Conventionally 80% or more.</span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>The p value is the probability that the null hypothesis is true.</b> It is not. It is the probability of observing a result <b>at least as extreme as the one obtained</b>, <b>if the null hypothesis were true</b>. <em>This is the single most commonly examined misstatement in the statistics syllabus.</em></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">A type I error is rejecting a null hypothesis that is true</span><span class="why">— a false positive. Its probability is <b>α</b>, set in advance, conventionally 0.05.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">A type II error is failing to reject a null hypothesis that is false</span><span class="why">— a false negative, probability <b>β</b>, conventionally accepted at 0.2.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Power is 1 − β</span><span class="why">— the probability of detecting a difference that really exists. Conventionally 80% or more.</span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">The p value is the probability that the null hypothesis is true.</span><span class="why">It is not. It is the probability of observing a result <b>at least as extreme as the one obtained</b>, <b>if the null hypothesis were true</b>. <em>This is the single most commonly examined misstatement in the statistics syllabus.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>What raises power</h3>
       <ul>
@@ -203,11 +239,12 @@
   <div class="ppq" id="q7">
     <p class="ppq-h"><span class="ppn">7</span><span class="pptag">Respiratory</span>Functional residual capacity</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>FRC = TLC − VC.</b> That difference is the <b>residual volume</b>, not FRC. <b>FRC = RV + ERV.</b></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>FRC increases under general anaesthesia.</b> It <b>falls</b>, by roughly 15–20% — on top of the 20–25% already lost on lying supine. Induction, paralysis, cephalad diaphragmatic shift and loss of inspiratory muscle tone all contribute.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>FRC is usually greater than closing capacity.</b> True in the healthy young adult — and it matters because once closing capacity exceeds FRC, airways shut during normal tidal breathing and shunt appears. <em>Closing capacity rises with age and crosses FRC at about 44 years supine, 66 years erect.</em></span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>FRC can be measured by helium dilution.</b> Yes — along with nitrogen washout and body plethysmography. <em>Spirometry cannot measure it, because it contains residual volume, which by definition cannot be exhaled.</em> Plethysmography also measures trapped gas, so it reads higher than dilution methods in obstructive disease.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">FRC = TLC − VC.</span><span class="why">That difference is the <b>residual volume</b>, not FRC. <b>FRC = RV + ERV.</b></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">FRC increases under general anaesthesia.</span><span class="why">It <b>falls</b>, by roughly 15–20% — on top of the 20–25% already lost on lying supine. Induction, paralysis, cephalad diaphragmatic shift and loss of inspiratory muscle tone all contribute.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">FRC is usually greater than closing capacity.</span><span class="why">True in the healthy young adult — and it matters because once closing capacity exceeds FRC, airways shut during normal tidal breathing and shunt appears. <em>Closing capacity rises with age and crosses FRC at about 44 years supine, 66 years erect.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">FRC can be measured by helium dilution.</span><span class="why">Yes — along with nitrogen washout and body plethysmography. <em>Spirometry cannot measure it, because it contains residual volume, which by definition cannot be exhaled.</em> Plethysmography also measures trapped gas, so it reads higher than dilution methods in obstructive disease.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Why FRC is the number that matters</h3>
       <ul>
@@ -221,9 +258,10 @@
   <div class="ppq" id="q8">
     <p class="ppq-h"><span class="ppn">8</span><span class="pptag">Respiratory</span>Respiratory compliance</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Peak inspiratory pressure is used to calculate dynamic compliance.</b> Dynamic compliance = tidal volume ÷ (PIP − PEEP). Because PIP includes the resistive component, dynamic compliance is always lower than static, and it falls with bronchospasm or a kinked tube even when the lung itself is unchanged.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Compliance is represented by the hysteresis of the pressure–volume curve.</b> No — compliance is the <b>slope</b> of that curve. <b>Hysteresis</b> is the separation between the inflation and deflation limbs, caused by surfactant behaviour and by alveolar recruitment needing more pressure than it takes to keep an alveolus open.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Peak inspiratory pressure is used to calculate dynamic compliance.</span><span class="why">Dynamic compliance = tidal volume ÷ (PIP − PEEP). Because PIP includes the resistive component, dynamic compliance is always lower than static, and it falls with bronchospasm or a kinked tube even when the lung itself is unchanged.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Compliance is represented by the hysteresis of the pressure–volume curve.</span><span class="why">No — compliance is the <b>slope</b> of that curve. <b>Hysteresis</b> is the separation between the inflation and deflation limbs, caused by surfactant behaviour and by alveolar recruitment needing more pressure than it takes to keep an alveolus open.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>Values and definitions</h3>
       <ul>
@@ -238,12 +276,13 @@
   <div class="ppq" id="q9">
     <p class="ppq-h"><span class="ppn">9</span><span class="pptag">Respiratory</span>Where are the peripheral chemoreceptors?</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Small veins and arteries.</b> No — the peripheral chemoreceptors are discrete organs, not tissue scattered through the vasculature.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>The medulla.</b> The medulla houses the <b>central</b> chemoreceptors — ventrolateral, superficial, bathed in CSF. By definition not peripheral.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>The aortic bodies.</b> Yes — on the aortic arch, with afferents in the <b>vagus</b>.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>The adrenal medulla.</b> No. <em>It does contain chemosensitive chromaffin tissue in the fetus and neonate, which then degenerates — a genuine curiosity, but not the answer.</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>The right atrium.</b> That has stretch receptors — the Bainbridge reflex — not chemoreceptors.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Small veins and arteries.</span><span class="why">No — the peripheral chemoreceptors are discrete organs, not tissue scattered through the vasculature.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">The medulla.</span><span class="why">The medulla houses the <b>central</b> chemoreceptors — ventrolateral, superficial, bathed in CSF. By definition not peripheral.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">The aortic bodies.</span><span class="why">Yes — on the aortic arch, with afferents in the <b>vagus</b>.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">The adrenal medulla.</span><span class="why">No. <em>It does contain chemosensitive chromaffin tissue in the fetus and neonate, which then degenerates — a genuine curiosity, but not the answer.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">The right atrium.</span><span class="why">That has stretch receptors — the Bainbridge reflex — not chemoreceptors.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Carotid versus central</h3>
       <ul>
@@ -258,9 +297,10 @@
   <div class="ppq" id="q10">
     <p class="ppq-h"><span class="ppn">10</span><span class="pptag">Respiratory</span>What shifts the oxyhaemoglobin dissociation curve to the left?</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Hypothermia.</b> Yes — cold shifts the curve left, raising affinity and impairing offloading at the tissue.</span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Anaemia.</b> False, and a good trap. Anaemia reduces oxygen <b>content</b> but does not itself move the curve — and chronic anaemia <b>raises 2,3-DPG</b>, shifting it to the <b>right</b> to help unloading.</span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Hypothermia.</span><span class="why">Yes — cold shifts the curve left, raising affinity and impairing offloading at the tissue.</span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Anaemia.</span><span class="why">False, and a good trap. Anaemia reduces oxygen <b>content</b> but does not itself move the curve — and chronic anaemia <b>raises 2,3-DPG</b>, shifting it to the <b>right</b> to help unloading.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The full lists</h3>
       <ul>
@@ -275,9 +315,10 @@
   <div class="ppq" id="q11">
     <p class="ppq-h"><span class="ppn">11</span><span class="pptag">Physiology</span>Haemoglobin as a buffer</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Its protein part binds hydrogen ions.</b> True — principally the <b>imidazole groups of its histidine residues</b>, whose pK of about 6.8 sits conveniently close to physiological pH.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Deoxyhaemoglobin takes up hydrogen ions better.</b> True — deoxygenated haemoglobin is a <b>weaker acid</b>, so a better proton acceptor. This is the <b>Haldane effect</b>: as haemoglobin gives up oxygen in the tissues it becomes better at mopping up the hydrogen ion generated from carbon dioxide.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Its protein part binds hydrogen ions.</span><span class="why">True — principally the <b>imidazole groups of its histidine residues</b>, whose pK of about 6.8 sits conveniently close to physiological pH.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Deoxyhaemoglobin takes up hydrogen ions better.</span><span class="why">True — deoxygenated haemoglobin is a <b>weaker acid</b>, so a better proton acceptor. This is the <b>Haldane effect</b>: as haemoglobin gives up oxygen in the tissues it becomes better at mopping up the hydrogen ion generated from carbon dioxide.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Where haemoglobin ranks</h3>
       <ul>
@@ -292,12 +333,13 @@
   <div class="ppq" id="q12">
     <p class="ppq-h"><span class="ppn">12</span><span class="pptag">Neuro</span>The blood–brain barrier</p>
     <ul class="ppl">
-      <li><span class="ans amb">?</span><span class="key bad">key t</span><span class="txt"><b>Is similar to other membranes.</b> The recall keys this true, which is defensible only in the narrow sense that small, uncharged, lipid-soluble molecules cross it as they cross any lipid bilayer. <b>As a statement about the barrier it is false</b> — what defines the blood–brain barrier is precisely what other capillary beds lack: <b>continuous tight junctions between endothelial cells, no fenestrations, minimal pinocytosis</b>, a thick basement membrane, and surrounding pericytes and astrocyte foot processes. <em>Treat this as a badly recalled statement and learn the distinguishing features.</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is formed by arachnoid villi.</b> No — arachnoid villi and granulations are the route of <b>CSF reabsorption</b> into the dural venous sinuses. A different structure with a different job.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is permeable to bicarbonate.</b> Correct, it is not — and this is one of the most useful facts in the syllabus. <b>Carbon dioxide crosses freely; bicarbonate and hydrogen ion do not.</b> So a respiratory acid–base change alters CSF pH within minutes, changing cerebral blood flow and ventilatory drive, whereas a metabolic change takes many hours to equilibrate.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Does not permit free passage of organic anions.</b> True — charged and protein-bound molecules are excluded, and active efflux pumps such as <b>P-glycoprotein</b> throw many of them back out.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is less permeable in the newborn.</b> False, and clinically important: the neonatal barrier is <b>more</b> permeable — the basis of kernicterus from unconjugated bilirubin, and of the neonate's greater sensitivity to opioids and other centrally acting drugs.</span></li>
+      <li><span class="ans amb">?</span><span class="key bad">key t</span><span class="txt"><span class="st">Is similar to other membranes.</span><span class="why">The recall keys this true, which is defensible only in the narrow sense that small, uncharged, lipid-soluble molecules cross it as they cross any lipid bilayer. <b>As a statement about the barrier it is false</b> — what defines the blood–brain barrier is precisely what other capillary beds lack: <b>continuous tight junctions between endothelial cells, no fenestrations, minimal pinocytosis</b>, a thick basement membrane, and surrounding pericytes and astrocyte foot processes. <em>Treat this as a badly recalled statement and learn the distinguishing features.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is formed by arachnoid villi.</span><span class="why">No — arachnoid villi and granulations are the route of <b>CSF reabsorption</b> into the dural venous sinuses. A different structure with a different job.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is permeable to bicarbonate.</span><span class="why">Correct, it is not — and this is one of the most useful facts in the syllabus. <b>Carbon dioxide crosses freely; bicarbonate and hydrogen ion do not.</b> So a respiratory acid–base change alters CSF pH within minutes, changing cerebral blood flow and ventilatory drive, whereas a metabolic change takes many hours to equilibrate.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Does not permit free passage of organic anions.</span><span class="why">True — charged and protein-bound molecules are excluded, and active efflux pumps such as <b>P-glycoprotein</b> throw many of them back out.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is less permeable in the newborn.</span><span class="why">False, and clinically important: the neonatal barrier is <b>more</b> permeable — the basis of kernicterus from unconjugated bilirubin, and of the neonate's greater sensitivity to opioids and other centrally acting drugs.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>Where there is no barrier at all</h3>
       <ul>
@@ -310,10 +352,11 @@
   <div class="ppq" id="q13">
     <p class="ppq-h"><span class="ppn">13</span><span class="pptag">Neuro</span>Pain pathways</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Ascend in the lateral spinothalamic tract.</b> True — the main nociceptive pathway, carrying pain and temperature. It <b>decussates within one or two segments of entry</b>, which is why a cord hemisection loses pain contralaterally but proprioception ipsilaterally.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>The cerebral cortex does not feel pain.</b> True as recalled, meaning that <b>brain tissue itself contains no nociceptors</b> — the basis of awake craniotomy. <em>Do not over-read it: the cortex is indispensable to the conscious perception of pain. The pain of a craniotomy comes from scalp, periosteum, dura and vessels, not from the brain.</em></span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Fibres relay in the cortex.</b> False. The relay is in the <b>thalamus</b> — ventral posterolateral nucleus — and the third-order neuron then projects to cortex. <em>Naming the thalamus as the relay station is the expected answer.</em></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Ascend in the lateral spinothalamic tract.</span><span class="why">True — the main nociceptive pathway, carrying pain and temperature. It <b>decussates within one or two segments of entry</b>, which is why a cord hemisection loses pain contralaterally but proprioception ipsilaterally.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">The cerebral cortex does not feel pain.</span><span class="why">True as recalled, meaning that <b>brain tissue itself contains no nociceptors</b> — the basis of awake craniotomy. <em>Do not over-read it: the cortex is indispensable to the conscious perception of pain. The pain of a craniotomy comes from scalp, periosteum, dura and vessels, not from the brain.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Fibres relay in the cortex.</span><span class="why">False. The relay is in the <b>thalamus</b> — ventral posterolateral nucleus — and the third-order neuron then projects to cortex. <em>Naming the thalamus as the relay station is the expected answer.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The three neurons, in order</h3>
       <ul>
@@ -328,11 +371,12 @@
   <div class="ppq" id="q15">
     <p class="ppq-h"><span class="ppn">15</span><span class="pptag">Neuro</span>Sodium channels after a sudden depolarisation</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>There is a sudden closure.</b> No — closure is by <b>inactivation</b>, a process distinct from the abrupt activation, mediated by a separate inactivation gate swinging across the pore.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>They close slowly.</b> True <b>relative to how fast they open</b> — activation is almost instantaneous, inactivation takes about a millisecond. <em>In absolute terms a millisecond is not slow; read the statement as "closure is slower than opening".</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>There is a sudden opening which lasts until the end of the action potential.</b> False — they inactivate within about a millisecond, long before the action potential is over. <em>In cardiac muscle the long plateau is carried by L-type calcium current, not by sodium.</em></span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>They open momentarily.</b> True, and the best description of the four.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">There is a sudden closure.</span><span class="why">No — closure is by <b>inactivation</b>, a process distinct from the abrupt activation, mediated by a separate inactivation gate swinging across the pore.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">They close slowly.</span><span class="why">True <b>relative to how fast they open</b> — activation is almost instantaneous, inactivation takes about a millisecond. <em>In absolute terms a millisecond is not slow; read the statement as "closure is slower than opening".</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">There is a sudden opening which lasts until the end of the action potential.</span><span class="why">False — they inactivate within about a millisecond, long before the action potential is over. <em>In cardiac muscle the long plateau is carried by L-type calcium current, not by sodium.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">They open momentarily.</span><span class="why">True, and the best description of the four.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Three states, and why it matters</h3>
       <ul>
@@ -351,12 +395,13 @@
   <div class="ppq" id="q16">
     <p class="ppq-h"><span class="ppn">16</span><span class="pptag">Local anaesthetics</span>The duration of local anaesthesia is increased by</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>A higher concentration of the agent.</b> True — a larger mass of drug deposited takes longer to be cleared below the blocking threshold, so duration lengthens with dose.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Sodium bicarbonate.</b> False for duration. Alkalinisation raises the unionised fraction and so speeds <b>onset</b>; it also makes injection less painful. It does not prolong the block.</span></li>
-      <li><span class="ans t">T</span><span class="key bad">key f</span><span class="txt"><b>A more lipid-soluble drug.</b> <b>The recalled key is wrong.</b> The examinable rule of thumb is that <b>lipid solubility determines potency, protein binding determines duration, and pKa determines onset</b> — which is presumably why it was keyed false. But the more lipid-soluble agents are also sequestered in tissue and in myelin and are released slowly, so in practice high lipid solubility <b>does</b> prolong the block: bupivacaine and etidocaine are both the most lipid-soluble and the longest-acting agents in routine use. <em>If this statement appears, treat it as true, and be aware the examiner may have wanted the simplified rule.</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>A higher pKa.</b> False — pKa governs <b>onset</b>. A higher pKa means less of the drug is unionised at body pH, so less crosses the nerve membrane and onset is <b>slower</b>. Lidocaine pKa 7.9, bupivacaine 8.1, chloroprocaine 8.7 (yet fast, because it is given in high concentration).</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>High protein binding.</b> True, and the principal determinant of duration — bupivacaine is about 95% bound, lidocaine about 65%.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">A higher concentration of the agent.</span><span class="why">True — a larger mass of drug deposited takes longer to be cleared below the blocking threshold, so duration lengthens with dose.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Sodium bicarbonate.</span><span class="why">False for duration. Alkalinisation raises the unionised fraction and so speeds <b>onset</b>; it also makes injection less painful. It does not prolong the block.</span></span></li>
+      <li><span class="ans t">T</span><span class="key bad">key f</span><span class="txt"><span class="st">A more lipid-soluble drug.</span><span class="why"><b>The recalled key is wrong.</b> The examinable rule of thumb is that <b>lipid solubility determines potency, protein binding determines duration, and pKa determines onset</b> — which is presumably why it was keyed false. But the more lipid-soluble agents are also sequestered in tissue and in myelin and are released slowly, so in practice high lipid solubility <b>does</b> prolong the block: bupivacaine and etidocaine are both the most lipid-soluble and the longest-acting agents in routine use. <em>If this statement appears, treat it as true, and be aware the examiner may have wanted the simplified rule.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">A higher pKa.</span><span class="why">False — pKa governs <b>onset</b>. A higher pKa means less of the drug is unionised at body pH, so less crosses the nerve membrane and onset is <b>slower</b>. Lidocaine pKa 7.9, bupivacaine 8.1, chloroprocaine 8.7 (yet fast, because it is given in high concentration).</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">High protein binding.</span><span class="why">True, and the principal determinant of duration — bupivacaine is about 95% bound, lidocaine about 65%.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>What else prolongs a block</h3>
       <ul>
@@ -371,12 +416,13 @@
   <div class="ppq" id="q17">
     <p class="ppq-h"><span class="ppn">17</span><span class="pptag">Local anaesthetics</span>Lidocaine overdose causes</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Convulsions.</b> True. Inhibitory cortical pathways are blocked first, leaving excitation unopposed — which is why toxicity presents as excitation before depression.</span></li>
-      <li><span class="ans t">T</span><span class="key bad">key ?</span><span class="txt"><b>Vomiting.</b> <b>True</b> — the recall left this as a question mark. Nausea and vomiting sit in the early part of the toxicity sequence, alongside light-headedness and tinnitus.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Tinnitus.</b> True, and an early warning sign — one of the features to ask about while injecting.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Sedation.</b> True — drowsiness and slurred speech follow the excitatory phase as central depression takes over.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Perioral numbness.</b> True, and the <b>earliest</b> symptom of all — circumoral tingling and numbness of the tongue, because of the high regional blood flow.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Convulsions.</span><span class="why">True. Inhibitory cortical pathways are blocked first, leaving excitation unopposed — which is why toxicity presents as excitation before depression.</span></span></li>
+      <li><span class="ans t">T</span><span class="key bad">key ?</span><span class="txt"><span class="st">Vomiting.</span><span class="why"><b>True</b> — the recall left this as a question mark. Nausea and vomiting sit in the early part of the toxicity sequence, alongside light-headedness and tinnitus.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Tinnitus.</span><span class="why">True, and an early warning sign — one of the features to ask about while injecting.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Sedation.</span><span class="why">True — drowsiness and slurred speech follow the excitatory phase as central depression takes over.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Perioral numbness.</span><span class="why">True, and the <b>earliest</b> symptom of all — circumoral tingling and numbness of the tongue, because of the high regional blood flow.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>The sequence, and the ratio that matters</h3>
       <ul>
@@ -391,11 +437,12 @@
   <div class="ppq" id="q18">
     <p class="ppq-h"><span class="ppn">18</span><span class="pptag">Pharmacology</span>Enzyme inducers of cytochrome P450</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Rifampicin.</b> True, and the most powerful clinically relevant inducer — the classic cause of oral contraceptive failure and of warfarin resistance.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Ranitidine.</b> False. <b>Cimetidine</b> is a potent inhibitor; ranitidine is essentially neither inducer nor inhibitor, which is exactly why it displaced cimetidine. <em>A deliberate trap on the pairing.</em></span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Phenytoin.</b> True — and it also induces its own metabolism, on top of showing saturation kinetics, which is why its dosing is so awkward.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Carbamazepine.</b> True — another autoinducer.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Rifampicin.</span><span class="why">True, and the most powerful clinically relevant inducer — the classic cause of oral contraceptive failure and of warfarin resistance.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Ranitidine.</span><span class="why">False. <b>Cimetidine</b> is a potent inhibitor; ranitidine is essentially neither inducer nor inhibitor, which is exactly why it displaced cimetidine. <em>A deliberate trap on the pairing.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Phenytoin.</span><span class="why">True — and it also induces its own metabolism, on top of showing saturation kinetics, which is why its dosing is so awkward.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Carbamazepine.</span><span class="why">True — another autoinducer.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The two lists</h3>
       <ul>
@@ -409,10 +456,11 @@
   <div class="ppq" id="q19">
     <p class="ppq-h"><span class="ppn">19</span><span class="pptag">Pharmacology</span>Drugs that prolong the QT interval</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Amiodarone.</b> True — a class III action, blocking potassium efflux, prolongs repolarisation and so the QT. <em>Oddly, amiodarone prolongs the QT markedly yet causes torsades rarely.</em></span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Beta blockers.</b> False as a class — they slow the rate but do not prolong repolarisation. <b>The exception is sotalol</b>, which has an additional class III action and does prolong the QT and cause torsades.</span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Lidocaine.</b> False — as a class Ib agent it <b>shortens</b> the action potential duration, and with it the QT.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Amiodarone.</span><span class="why">True — a class III action, blocking potassium efflux, prolongs repolarisation and so the QT. <em>Oddly, amiodarone prolongs the QT markedly yet causes torsades rarely.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Beta blockers.</span><span class="why">False as a class — they slow the rate but do not prolong repolarisation. <b>The exception is sotalol</b>, which has an additional class III action and does prolong the QT and cause torsades.</span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Lidocaine.</span><span class="why">False — as a class Ib agent it <b>shortens</b> the action potential duration, and with it the QT.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>The full set worth knowing</h3>
       <ul>
@@ -428,10 +476,11 @@
   <div class="ppq" id="q20">
     <p class="ppq-h"><span class="ppn">20</span><span class="pptag">Pharmacology</span>Drugs that enter the central nervous system</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Atropine.</b> True — a <b>tertiary</b> amine, therefore lipid-soluble and unionised enough to cross. Hence central antimuscarinic syndrome, sedation and confusion in the elderly.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Scopolamine (hyoscine hydrobromide).</b> True, and of the three it has the <b>most</b> central effect — sedation, amnesia, antiemesis. <em>Do not confuse it with hyoscine butylbromide (Buscopan), which is quaternary and does not cross.</em></span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Physostigmine.</b> True — a <b>tertiary</b> carbamate, and the only anticholinesterase that crosses. That is precisely why it is the treatment for central antimuscarinic syndrome.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Atropine.</span><span class="why">True — a <b>tertiary</b> amine, therefore lipid-soluble and unionised enough to cross. Hence central antimuscarinic syndrome, sedation and confusion in the elderly.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Scopolamine (hyoscine hydrobromide).</span><span class="why">True, and of the three it has the <b>most</b> central effect — sedation, amnesia, antiemesis. <em>Do not confuse it with hyoscine butylbromide (Buscopan), which is quaternary and does not cross.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Physostigmine.</span><span class="why">True — a <b>tertiary</b> carbamate, and the only anticholinesterase that crosses. That is precisely why it is the treatment for central antimuscarinic syndrome.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>The rule that answers the whole family</h3>
       <ul>
@@ -446,11 +495,12 @@
   <div class="ppq" id="q21">
     <p class="ppq-h"><span class="ppn">21</span><span class="pptag">Pharmacology</span>Pulmonary vasoconstrictors</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Prostaglandin I₂ (prostacyclin, epoprostenol).</b> False — a <b>potent pulmonary vasodilator</b>, given by infusion or nebuliser in pulmonary hypertension and in right ventricular failure.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Bosentan.</b> False — an <b>endothelin receptor antagonist</b>, so it blocks one of the most powerful endogenous pulmonary vasoconstrictors and acts as a dilator. Licensed for pulmonary arterial hypertension.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Ephedrine.</b> False — mixed direct and indirect α and β activity, with no useful net pulmonary vasoconstriction.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Dobutamine.</b> False — β₁ with some β₂, so if anything a mild pulmonary <b>vasodilator</b>, which is part of why it is chosen in right ventricular failure.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Prostaglandin I₂ (prostacyclin, epoprostenol).</span><span class="why">False — a <b>potent pulmonary vasodilator</b>, given by infusion or nebuliser in pulmonary hypertension and in right ventricular failure.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Bosentan.</span><span class="why">False — an <b>endothelin receptor antagonist</b>, so it blocks one of the most powerful endogenous pulmonary vasoconstrictors and acts as a dilator. Licensed for pulmonary arterial hypertension.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Ephedrine.</span><span class="why">False — mixed direct and indirect α and β activity, with no useful net pulmonary vasoconstriction.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Dobutamine.</span><span class="why">False — β₁ with some β₂, so if anything a mild pulmonary <b>vasodilator</b>, which is part of why it is chosen in right ventricular failure.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The two lists properly</h3>
       <ul>
@@ -465,10 +515,11 @@
   <div class="ppq" id="q22">
     <p class="ppq-h"><span class="ppn">22</span><span class="pptag">Pharmacology</span>Dexmedetomidine</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is an α₂ antagonist.</b> False — a highly selective α₂ <b>agonist</b>, with an α₂:α₁ selectivity of roughly <b>1600:1</b>, against clonidine's 200:1.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Should be given as a continuous infusion.</b> True — a rapid loading bolus produces a transient hypertension and marked bradycardia through peripheral α₂B receptors, so it is usually run as an infusion of about 0.2–1.4 µg/kg/h, the loading dose given slowly over ten minutes or omitted.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Large cumulative doses cause bradycardia.</b> True — bradycardia and hypotension are the dose-limiting effects, from reduced central sympathetic outflow.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is an α₂ antagonist.</span><span class="why">False — a highly selective α₂ <b>agonist</b>, with an α₂:α₁ selectivity of roughly <b>1600:1</b>, against clonidine's 200:1.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Should be given as a continuous infusion.</span><span class="why">True — a rapid loading bolus produces a transient hypertension and marked bradycardia through peripheral α₂B receptors, so it is usually run as an infusion of about 0.2–1.4 µg/kg/h, the loading dose given slowly over ten minutes or omitted.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Large cumulative doses cause bradycardia.</span><span class="why">True — bradycardia and hypotension are the dose-limiting effects, from reduced central sympathetic outflow.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Why it is examined</h3>
       <ul>
@@ -483,8 +534,9 @@
   <div class="ppq" id="q23">
     <p class="ppq-h"><span class="ppn">23</span><span class="pptag">Pharmacology</span>Aspirin</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is a reversible antagonist.</b> False — aspirin is an <b>irreversible, non-competitive</b> inhibitor. It <b>acetylates serine-530</b> of cyclo-oxygenase, forming a covalent bond. Since the platelet has no nucleus and cannot resynthesise the enzyme, the effect lasts the <b>whole platelet lifespan of 7–10 days</b>. <em>Every other NSAID is a reversible competitive inhibitor — that contrast is the examinable point.</em></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is a reversible antagonist.</span><span class="why">False — aspirin is an <b>irreversible, non-competitive</b> inhibitor. It <b>acetylates serine-530</b> of cyclo-oxygenase, forming a covalent bond. Since the platelet has no nucleus and cannot resynthesise the enzyme, the effect lasts the <b>whole platelet lifespan of 7–10 days</b>. <em>Every other NSAID is a reversible competitive inhibitor — that contrast is the examinable point.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>The rest of the aspirin question bank</h3>
       <ul>
@@ -499,11 +551,12 @@
   <div class="ppq" id="q24">
     <p class="ppq-h"><span class="ppn">24</span><span class="pptag">Pharmacology</span>Prolonged apnoea after vecuronium 0.1 mg/kg — possible causes</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Myasthenia gravis.</b> True — a reduced population of functioning postsynaptic acetylcholine receptors makes these patients <b>markedly sensitive</b> to non-depolarising blockers, and <b>resistant</b> to suxamethonium.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Liver disease.</b> True — vecuronium is predominantly <b>hepatically metabolised and biliary excreted</b> (about 80%), so hepatic failure prolongs it. <em>The larger volume of distribution in cirrhosis may also mean a slower onset, so the initial dose appears to be resisted and then lasts far too long.</em></span></li>
-      <li><span class="ans f">F</span><span class="key bad">key ?</span><span class="txt"><b>Thyrotoxicosis.</b> <b>False</b> — the recall left it uncertain. Thyrotoxicosis does not characteristically prolong a non-depolarising block; it is <b>hypothyroidism</b> that may, through reduced metabolism and associated myopathy. <em>Low-yield either way.</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Atypical plasma cholinesterase.</b> False, and the main distractor. Plasma cholinesterase metabolises <b>suxamethonium and mivacurium</b> only. Vecuronium does not touch that pathway.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Myasthenia gravis.</span><span class="why">True — a reduced population of functioning postsynaptic acetylcholine receptors makes these patients <b>markedly sensitive</b> to non-depolarising blockers, and <b>resistant</b> to suxamethonium.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Liver disease.</span><span class="why">True — vecuronium is predominantly <b>hepatically metabolised and biliary excreted</b> (about 80%), so hepatic failure prolongs it. <em>The larger volume of distribution in cirrhosis may also mean a slower onset, so the initial dose appears to be resisted and then lasts far too long.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key bad">key ?</span><span class="txt"><span class="st">Thyrotoxicosis.</span><span class="why"><b>False</b> — the recall left it uncertain. Thyrotoxicosis does not characteristically prolong a non-depolarising block; it is <b>hypothyroidism</b> that may, through reduced metabolism and associated myopathy. <em>Low-yield either way.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Atypical plasma cholinesterase.</span><span class="why">False, and the main distractor. Plasma cholinesterase metabolises <b>suxamethonium and mivacurium</b> only. Vecuronium does not touch that pathway.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The causes you should be able to list</h3>
       <ul>
@@ -519,11 +572,12 @@
   <div class="ppq" id="q25">
     <p class="ppq-h"><span class="ppn">25</span><span class="pptag">Pharmacology</span>Potentiation of non-depolarising neuromuscular block</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Hypermagnesaemia.</b> True — magnesium competes with calcium at the prejunctional membrane and reduces acetylcholine release, and it also has a postjunctional membrane-stabilising effect. Clinically important in pre-eclampsia.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Hypernatraemia.</b> False — sodium concentration has no meaningful effect on the junction.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Hyperthermia.</b> False — it is <b>hypothermia</b> that potentiates, by slowing metabolism and clearance, reducing hepatic and renal blood flow, and reducing acetylcholine release.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Hypokalaemia.</b> <b>True</b> — the recall left this blank. A low extracellular potassium makes the resting membrane more negative and so harder to depolarise, potentiating the block. The converse, hyperkalaemia, antagonises it.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Hypermagnesaemia.</span><span class="why">True — magnesium competes with calcium at the prejunctional membrane and reduces acetylcholine release, and it also has a postjunctional membrane-stabilising effect. Clinically important in pre-eclampsia.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Hypernatraemia.</span><span class="why">False — sodium concentration has no meaningful effect on the junction.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Hyperthermia.</span><span class="why">False — it is <b>hypothermia</b> that potentiates, by slowing metabolism and clearance, reducing hepatic and renal blood flow, and reducing acetylcholine release.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Hypokalaemia.</span><span class="why"><b>True</b> — the recall left this blank. A low extracellular potassium makes the resting membrane more negative and so harder to depolarise, potentiating the block. The converse, hyperkalaemia, antagonises it.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Potentiates versus antagonises</h3>
       <ul>
@@ -537,9 +591,10 @@
   <div class="ppq" id="q26">
     <p class="ppq-h"><span class="ppn">26</span><span class="pptag">Pharmacology</span>Acetylcholinesterase</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Hydrolysis of acetylcholine acetylates the enzyme.</b> True — the acetyl group is transferred onto the serine of the <b>esteratic site</b>, forming an acetylated enzyme which then hydrolyses within <b>microseconds</b>. That astonishing turnover is why the enzyme can clear a synaptic cleft between impulses.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Neostigmine acetylates the enzyme.</b> False — neostigmine <b>carbamylates</b> it. The carbamylated enzyme hydrolyses far more slowly, over roughly <b>30 minutes</b>, and that slow regeneration is exactly what gives neostigmine its clinical duration.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Hydrolysis of acetylcholine acetylates the enzyme.</span><span class="why">True — the acetyl group is transferred onto the serine of the <b>esteratic site</b>, forming an acetylated enzyme which then hydrolyses within <b>microseconds</b>. That astonishing turnover is why the enzyme can clear a synaptic cleft between impulses.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Neostigmine acetylates the enzyme.</span><span class="why">False — neostigmine <b>carbamylates</b> it. The carbamylated enzyme hydrolyses far more slowly, over roughly <b>30 minutes</b>, and that slow regeneration is exactly what gives neostigmine its clinical duration.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>Three kinds of inhibition, three durations</h3>
       <ul>
@@ -554,12 +609,13 @@
   <div class="ppq" id="q27">
     <p class="ppq-h"><span class="ppn">27</span><span class="pptag">Toxicology</span>Oral diazepam poisoning — what should be given?</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Naloxone.</b> False — a competitive opioid antagonist with no action at the GABA<sub>A</sub> receptor.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Flumazenil.</b> True — the specific <b>competitive antagonist</b> at the benzodiazepine site. <em>With two major caveats: its half-life of about 50 minutes is shorter than that of most benzodiazepines, so resedation is expected; and it can precipitate seizures in a mixed overdose with a tricyclic, or in a patient on long-term benzodiazepines or with epilepsy.</em></span></li>
-      <li><span class="ans f">F</span><span class="key bad">key t?</span><span class="txt"><b>Doxapram.</b> <b>The recalled key is wrong.</b> Doxapram is a non-specific respiratory stimulant acting on the carotid bodies and the respiratory centre. It has <b>no role in benzodiazepine overdose</b>: it does not reverse anything, and it <b>lowers the seizure threshold</b> in a patient who may already receive flumazenil. <em>Do not learn this as true.</em></span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t?</span><span class="txt"><b>Activated charcoal.</b> True, with the standard conditions attached — <b>within one hour</b> of ingestion, and only with a protected airway, since the risk is aspiration in a drowsy patient.</span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Urinary alkalinisation.</b> False. Benzodiazepines are lipophilic and highly protein-bound, and are cleared by hepatic metabolism rather than excreted unchanged — so there is nothing for alkaline urine to trap. <em>Urinary alkalinisation is for weak acids: salicylate, phenobarbitone, methotrexate.</em></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Naloxone.</span><span class="why">False — a competitive opioid antagonist with no action at the GABA<sub>A</sub> receptor.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Flumazenil.</span><span class="why">True — the specific <b>competitive antagonist</b> at the benzodiazepine site. <em>With two major caveats: its half-life of about 50 minutes is shorter than that of most benzodiazepines, so resedation is expected; and it can precipitate seizures in a mixed overdose with a tricyclic, or in a patient on long-term benzodiazepines or with epilepsy.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key bad">key t?</span><span class="txt"><span class="st">Doxapram.</span><span class="why"><b>The recalled key is wrong.</b> Doxapram is a non-specific respiratory stimulant acting on the carotid bodies and the respiratory centre. It has <b>no role in benzodiazepine overdose</b>: it does not reverse anything, and it <b>lowers the seizure threshold</b> in a patient who may already receive flumazenil. <em>Do not learn this as true.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t?</span><span class="txt"><span class="st">Activated charcoal.</span><span class="why">True, with the standard conditions attached — <b>within one hour</b> of ingestion, and only with a protected airway, since the risk is aspiration in a drowsy patient.</span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Urinary alkalinisation.</span><span class="why">False. Benzodiazepines are lipophilic and highly protein-bound, and are cleared by hepatic metabolism rather than excreted unchanged — so there is nothing for alkaline urine to trap. <em>Urinary alkalinisation is for weak acids: salicylate, phenobarbitone, methotrexate.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>The point of the question</h3>
       <ul>
@@ -573,11 +629,12 @@
   <div class="ppq" id="q28">
     <p class="ppq-h"><span class="ppn">28</span><span class="pptag">Pharmacology</span>Beta blockers</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Negative inotropy.</b> True — reduced β₁ stimulation lowers intracellular cyclic AMP and calcium entry, so contractility falls.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Negative chronotropy.</b> True — slowed phase 4 depolarisation at the sinoatrial node. Also <b>negatively dromotropic</b>, slowing AV conduction, which is how they are used in atrial fibrillation.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Can precipitate sudden heart failure.</b> True — in a patient whose output depends on sympathetic drive, blockade can cause abrupt decompensation. <em>Which is why, although beta blockade improves survival in chronic heart failure, it is started at a low dose and titrated slowly, and never begun in acute decompensation.</em></span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Can make anaphylaxis worse.</b> True, and worth knowing properly. Reactions in beta-blocked patients are <b>more severe and resistant to adrenaline</b>, because the β effects of adrenaline are blocked while unopposed α vasoconstriction remains, and bronchodilatation is lost. <b>Glucagon</b> bypasses the receptor and is the recognised rescue.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Negative inotropy.</span><span class="why">True — reduced β₁ stimulation lowers intracellular cyclic AMP and calcium entry, so contractility falls.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Negative chronotropy.</span><span class="why">True — slowed phase 4 depolarisation at the sinoatrial node. Also <b>negatively dromotropic</b>, slowing AV conduction, which is how they are used in atrial fibrillation.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Can precipitate sudden heart failure.</span><span class="why">True — in a patient whose output depends on sympathetic drive, blockade can cause abrupt decompensation. <em>Which is why, although beta blockade improves survival in chronic heart failure, it is started at a low dose and titrated slowly, and never begun in acute decompensation.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Can make anaphylaxis worse.</span><span class="why">True, and worth knowing properly. Reactions in beta-blocked patients are <b>more severe and resistant to adrenaline</b>, because the β effects of adrenaline are blocked while unopposed α vasoconstriction remains, and bronchodilatation is lost. <b>Glucagon</b> bypasses the receptor and is the recognised rescue.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>The rest of the picture</h3>
       <ul>
@@ -592,11 +649,12 @@
   <div class="ppq" id="q29">
     <p class="ppq-h"><span class="ppn">29</span><span class="pptag">Renal</span>Hyperkalaemia may be caused by</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Thiazides.</b> False — they cause <b>hypo</b>kalaemia, by delivering more sodium to the distal tubule where it is exchanged for potassium.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Spironolactone.</b> True — a competitive <b>aldosterone antagonist</b> at the cortical collecting duct, so potassium is retained.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Amiloride.</b> True — also potassium-sparing, but by directly <b>blocking the apical sodium channel</b> rather than by antagonising aldosterone. <em>Two different mechanisms, same electrolyte result: a favourite distinction.</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Furosemide.</b> False — hypokalaemia again, by the same distal-delivery mechanism, and more powerfully than thiazides.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Thiazides.</span><span class="why">False — they cause <b>hypo</b>kalaemia, by delivering more sodium to the distal tubule where it is exchanged for potassium.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Spironolactone.</span><span class="why">True — a competitive <b>aldosterone antagonist</b> at the cortical collecting duct, so potassium is retained.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Amiloride.</span><span class="why">True — also potassium-sparing, but by directly <b>blocking the apical sodium channel</b> rather than by antagonising aldosterone. <em>Two different mechanisms, same electrolyte result: a favourite distinction.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Furosemide.</span><span class="why">False — hypokalaemia again, by the same distal-delivery mechanism, and more powerfully than thiazides.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>Causes worth having in order</h3>
       <ul>
@@ -612,11 +670,12 @@
   <div class="ppq" id="q30">
     <p class="ppq-h"><span class="ppn">30</span><span class="pptag">Renal</span>Urea</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Is synthesised in the liver.</b> True — in hepatocytes, by the <b>urea (ornithine) cycle</b>, which is how the body disposes of the ammonia from amino acid deamination.</span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Is synthesised in the kidney.</b> False — the kidney <b>excretes</b> urea, it does not make it. <em>The kidney does make ammonia, from glutamine, as a urinary buffer; do not confuse the two.</em></span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Is not reabsorbed.</b> False — roughly <b>40–50% of filtered urea is passively reabsorbed</b>, and considerably more when flow is slow. Reabsorption in the medullary collecting duct through the UT-A urea transporters is under <b>ADH control</b> and is central to the countercurrent multiplier and to concentrating the urine.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Is freely filtered at the glomerulus.</b> True — molecular weight 60, and not protein-bound.</span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Is synthesised in the liver.</span><span class="why">True — in hepatocytes, by the <b>urea (ornithine) cycle</b>, which is how the body disposes of the ammonia from amino acid deamination.</span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Is synthesised in the kidney.</span><span class="why">False — the kidney <b>excretes</b> urea, it does not make it. <em>The kidney does make ammonia, from glutamine, as a urinary buffer; do not confuse the two.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Is not reabsorbed.</span><span class="why">False — roughly <b>40–50% of filtered urea is passively reabsorbed</b>, and considerably more when flow is slow. Reabsorption in the medullary collecting duct through the UT-A urea transporters is under <b>ADH control</b> and is central to the countercurrent multiplier and to concentrating the urine.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Is freely filtered at the glomerulus.</span><span class="why">True — molecular weight 60, and not protein-bound.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Why urea is a poor marker and a good clue</h3>
       <ul>
@@ -631,12 +690,13 @@
   <div class="ppq" id="q31">
     <p class="ppq-h"><span class="ppn">31</span><span class="pptag">Metabolism</span>Glucose</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Can become fat in excess.</b> True — surplus glucose goes to acetyl-CoA and then into <b>de novo lipogenesis</b>, once glycogen stores are full.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is the only substrate for the heart.</b> False — the heart's preferred fuel is <b>free fatty acids</b>, supplying some 60–70% of its energy; it also uses lactate (avidly, and especially in exercise), ketones and glucose.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is 9 kcal/g.</b> False — that is <b>fat</b>. Carbohydrate is about <b>4 kcal/g</b> (3.75 for glucose), protein 4, alcohol 7.</span></li>
-      <li><span class="ans amb">?</span><span class="key bad">key f</span><span class="txt"><b>Can become ketones.</b> <b>Ambiguous, and the recalled "false" needs qualifying.</b> Strictly biochemically it is <b>true</b>: glucose-derived acetyl-CoA can be condensed into acetoacetate and β-hydroxybutyrate. <b>Physiologically the expected answer is false</b>, because ketogenesis is driven by fatty acid oxidation in carbohydrate <b>deficiency</b>, and glucose — through insulin — actively <b>suppresses</b> it. <em>If this appears, read the stem for whether it is asking about biochemical possibility or physiological regulation.</em></span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Can be synthesised from lactate.</b> True — gluconeogenesis in the liver and renal cortex, the hepatic limb of the <b>Cori cycle</b>.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Can become fat in excess.</span><span class="why">True — surplus glucose goes to acetyl-CoA and then into <b>de novo lipogenesis</b>, once glycogen stores are full.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is the only substrate for the heart.</span><span class="why">False — the heart's preferred fuel is <b>free fatty acids</b>, supplying some 60–70% of its energy; it also uses lactate (avidly, and especially in exercise), ketones and glucose.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is 9 kcal/g.</span><span class="why">False — that is <b>fat</b>. Carbohydrate is about <b>4 kcal/g</b> (3.75 for glucose), protein 4, alcohol 7.</span></span></li>
+      <li><span class="ans amb">?</span><span class="key bad">key f</span><span class="txt"><span class="st">Can become ketones.</span><span class="why"><b>Ambiguous, and the recalled "false" needs qualifying.</b> Strictly biochemically it is <b>true</b>: glucose-derived acetyl-CoA can be condensed into acetoacetate and β-hydroxybutyrate. <b>Physiologically the expected answer is false</b>, because ketogenesis is driven by fatty acid oxidation in carbohydrate <b>deficiency</b>, and glucose — through insulin — actively <b>suppresses</b> it. <em>If this appears, read the stem for whether it is asking about biochemical possibility or physiological regulation.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Can be synthesised from lactate.</span><span class="why">True — gluconeogenesis in the liver and renal cortex, the hepatic limb of the <b>Cori cycle</b>.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The substrate facts most often asked</h3>
       <ul>
@@ -651,11 +711,12 @@
   <div class="ppq" id="q32">
     <p class="ppq-h"><span class="ppn">32</span><span class="pptag">Renal</span>Furosemide causes</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Hypermagnesaemia.</b> False — the opposite. Blocking the Na-K-2Cl cotransporter abolishes the lumen-positive potential in the thick ascending limb, and that potential is what drives <b>paracellular reabsorption of magnesium and calcium</b>. So loop diuretics cause <b>hypo</b>magnesaemia and <b>hypo</b>calcaemia.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Hypochloraemia.</b> True — chloride is lost directly with the blocked cotransporter, and the resulting hypochloraemic, hypokalaemic <b>metabolic alkalosis</b> is the classic picture of chronic loop diuretic use.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Hypokalaemia.</b> True, and the commonest clinical problem — one potassium ion is lost per cotransporter blocked, plus secondary distal exchange driven by the increased sodium delivery and by secondary hyperaldosteronism.</span></li>
-      <li><span class="ans f">F</span><span class="key bad">key ?</span><span class="txt"><b>Hypouricaemia.</b> <b>False</b> — loop diuretics cause <b>hyperuricaemia</b>. They compete with urate for the proximal tubular organic acid secretory pathway, and the volume depletion they produce increases urate reabsorption. Hence gout as a recognised adverse effect.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Hypermagnesaemia.</span><span class="why">False — the opposite. Blocking the Na-K-2Cl cotransporter abolishes the lumen-positive potential in the thick ascending limb, and that potential is what drives <b>paracellular reabsorption of magnesium and calcium</b>. So loop diuretics cause <b>hypo</b>magnesaemia and <b>hypo</b>calcaemia.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Hypochloraemia.</span><span class="why">True — chloride is lost directly with the blocked cotransporter, and the resulting hypochloraemic, hypokalaemic <b>metabolic alkalosis</b> is the classic picture of chronic loop diuretic use.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Hypokalaemia.</span><span class="why">True, and the commonest clinical problem — one potassium ion is lost per cotransporter blocked, plus secondary distal exchange driven by the increased sodium delivery and by secondary hyperaldosteronism.</span></span></li>
+      <li><span class="ans f">F</span><span class="key bad">key ?</span><span class="txt"><span class="st">Hypouricaemia.</span><span class="why"><b>False</b> — loop diuretics cause <b>hyperuricaemia</b>. They compete with urate for the proximal tubular organic acid secretory pathway, and the volume depletion they produce increases urate reabsorption. Hence gout as a recognised adverse effect.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>The full adverse-effect list</h3>
       <ul>
@@ -671,12 +732,13 @@
   <div class="ppq" id="q33">
     <p class="ppq-h"><span class="ppn">33</span><span class="pptag">Acid–base</span>Acetazolamide for glaucoma causes</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Metabolic acidosis.</b> True — a <b>hyperchloraemic, normal anion gap</b> acidosis from renal bicarbonate wasting, which is in effect a drug-induced proximal (type 2) renal tubular acidosis.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Alkaline urine.</b> True, and the counterpart of the above — bicarbonate that is not reabsorbed appears in the urine.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Hypokalaemia.</b> True — the extra sodium and bicarbonate delivered distally drive potassium secretion.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Hypophosphataemia.</b> True — proximal tubular dysfunction produces phosphaturia along with the bicarbonaturia.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>A further ion disturbance.</b> The ones to name are <b>hyponatraemia</b> and <b>hypocalcaemia</b>. <em>Alkaline urine plus hypercalciuria also makes calcium phosphate stones a recognised complication, as are paraesthesiae, a metallic taste, drowsiness and sulphonamide hypersensitivity.</em></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Metabolic acidosis.</span><span class="why">True — a <b>hyperchloraemic, normal anion gap</b> acidosis from renal bicarbonate wasting, which is in effect a drug-induced proximal (type 2) renal tubular acidosis.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Alkaline urine.</span><span class="why">True, and the counterpart of the above — bicarbonate that is not reabsorbed appears in the urine.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Hypokalaemia.</span><span class="why">True — the extra sodium and bicarbonate delivered distally drive potassium secretion.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Hypophosphataemia.</span><span class="why">True — proximal tubular dysfunction produces phosphaturia along with the bicarbonaturia.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">A further ion disturbance.</span><span class="why">The ones to name are <b>hyponatraemia</b> and <b>hypocalcaemia</b>. <em>Alkaline urine plus hypercalciuria also makes calcium phosphate stones a recognised complication, as are paraesthesiae, a metallic taste, drowsiness and sulphonamide hypersensitivity.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>A wording problem in this stem</h3>
       <ul>
@@ -690,10 +752,11 @@
   <div class="ppq" id="q34">
     <p class="ppq-h"><span class="ppn">34</span><span class="pptag">Acid–base</span>The anion gap</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is usually 4.</b> False. Using Na⁺ − (Cl⁻ + HCO₃⁻) it is <b>8–16 mmol/L</b>; include potassium and it is 10–20. <em>A value of 4 would be abnormally low.</em></span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Is raised in ketoacidosis.</b> True — acetoacetate and β-hydroxybutyrate are the unmeasured anions.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Is used to classify metabolic acidosis.</b> True, and that is its entire purpose — it divides metabolic acidosis into <b>acid added</b> (raised gap) and <b>bicarbonate lost</b> (normal gap).</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is usually 4.</span><span class="why">False. Using Na⁺ − (Cl⁻ + HCO₃⁻) it is <b>8–16 mmol/L</b>; include potassium and it is 10–20. <em>A value of 4 would be abnormally low.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Is raised in ketoacidosis.</span><span class="why">True — acetoacetate and β-hydroxybutyrate are the unmeasured anions.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Is used to classify metabolic acidosis.</span><span class="why">True, and that is its entire purpose — it divides metabolic acidosis into <b>acid added</b> (raised gap) and <b>bicarbonate lost</b> (normal gap).</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The two classes, and the corrections</h3>
       <ul>
@@ -712,11 +775,12 @@
   <div class="ppq" id="q35">
     <p class="ppq-h"><span class="ppn">35</span><span class="pptag">Respiratory</span>Bronchoconstriction is caused by</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Atropine.</b> False — an antimuscarinic, so a <b>bronchodilator</b>. The same mechanism as ipratropium, which is used therapeutically.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Ketamine.</b> False — a <b>bronchodilator</b>, through both sympathomimetic action and direct smooth muscle relaxation. The induction agent of choice in acute severe asthma.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Suxamethonium.</b> True — direct <b>histamine release</b>. It is also the neuromuscular blocking drug most often implicated in perioperative anaphylaxis.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Atracurium.</b> True — dose- and rate-dependent histamine release from its benzylisoquinolinium structure. <em>Cisatracurium, the single isomer, causes far less, which is its main clinical advantage.</em></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Atropine.</span><span class="why">False — an antimuscarinic, so a <b>bronchodilator</b>. The same mechanism as ipratropium, which is used therapeutically.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Ketamine.</span><span class="why">False — a <b>bronchodilator</b>, through both sympathomimetic action and direct smooth muscle relaxation. The induction agent of choice in acute severe asthma.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Suxamethonium.</span><span class="why">True — direct <b>histamine release</b>. It is also the neuromuscular blocking drug most often implicated in perioperative anaphylaxis.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Atracurium.</span><span class="why">True — dose- and rate-dependent histamine release from its benzylisoquinolinium structure. <em>Cisatracurium, the single isomer, causes far less, which is its main clinical advantage.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The agents to avoid in the asthmatic</h3>
       <ul>
@@ -732,11 +796,12 @@
   <div class="ppq" id="q36">
     <p class="ppq-h"><span class="ppn">36</span><span class="pptag">Cardiovascular</span>Baroreceptors fire more when</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>There is digital stimulation.</b> True — carotid sinus massage deforms the receptors mechanically, they cannot distinguish that from a pressure rise, and the reflex bradycardia follows. The basis of carotid sinus massage for a supraventricular tachycardia, and of carotid sinus syndrome.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Blood pressure rises.</b> True — they are <b>stretch</b> receptors, so a rise in pressure increases firing.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>There is hypotension.</b> False — firing <b>falls</b>, and that reduction in afferent traffic is what disinhibits sympathetic outflow to produce the tachycardia and vasoconstriction.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Glossopharyngeal afferent traffic increases.</b> True — carotid sinus afferents run in the <b>sinus nerve of Hering into the glossopharyngeal nerve</b> and terminate in the nucleus tractus solitarius. <em>Aortic arch afferents travel in the vagus instead.</em></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">There is digital stimulation.</span><span class="why">True — carotid sinus massage deforms the receptors mechanically, they cannot distinguish that from a pressure rise, and the reflex bradycardia follows. The basis of carotid sinus massage for a supraventricular tachycardia, and of carotid sinus syndrome.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Blood pressure rises.</span><span class="why">True — they are <b>stretch</b> receptors, so a rise in pressure increases firing.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">There is hypotension.</span><span class="why">False — firing <b>falls</b>, and that reduction in afferent traffic is what disinhibits sympathetic outflow to produce the tachycardia and vasoconstriction.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Glossopharyngeal afferent traffic increases.</span><span class="why">True — carotid sinus afferents run in the <b>sinus nerve of Hering into the glossopharyngeal nerve</b> and terminate in the nucleus tractus solitarius. <em>Aortic arch afferents travel in the vagus instead.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>The reflex in full</h3>
       <ul>
@@ -752,8 +817,9 @@
   <div class="ppq" id="q37">
     <p class="ppq-h"><span class="ppn">37</span><span class="pptag">Equipment</span>The electromagnetic flowmeter</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Measures only central flow.</b> False — it measures <b>mean flow across the whole lumen</b>, which is its principal advantage. It does not sample a part of the stream, and it does not need the velocity profile to be known.</span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Measures only central flow.</span><span class="why">False — it measures <b>mean flow across the whole lumen</b>, which is its principal advantage. It does not sample a part of the stream, and it does not need the velocity profile to be known.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>How it works, and what to contrast it with</h3>
       <ul>
@@ -768,9 +834,10 @@
   <div class="ppq" id="q38">
     <p class="ppq-h"><span class="ppn">38</span><span class="pptag">Equipment</span>Electrical current in the operating theatre</p>
     <ul class="ppl">
-      <li><span class="ans amb">?</span><span class="key none">no key</span><span class="txt"><b>When the diathermy return plate detaches, the diathermy stops working.</b> <b>True of a modern unit, false of an old one</b>, and that is the whole point. Contemporary generators have <b>contact quality monitoring</b> — a split return electrode whose impedance is continuously measured — so a detached or poorly applied plate triggers an alarm and the output is cut. An older unit without that monitoring continues to deliver current, which then returns through whatever small-area contact it can find: <b>an ECG electrode, a drip stand, a metal table edge — and a full-thickness burn.</b></span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Alternating current.</b> True — and the frequency is what determines the hazard. <b>Mains at 50 Hz is close to the most dangerous frequency for inducing ventricular fibrillation</b>; diathermy deliberately uses <b>0.3–3 MHz</b>, at which frequency current does not excite nerve or muscle and so passes through the patient producing only heat.</span></li>
+      <li><span class="ans amb">?</span><span class="key none">no key</span><span class="txt"><span class="st">When the diathermy return plate detaches, the diathermy stops working.</span><span class="why"><b>True of a modern unit, false of an old one</b>, and that is the whole point. Contemporary generators have <b>contact quality monitoring</b> — a split return electrode whose impedance is continuously measured — so a detached or poorly applied plate triggers an alarm and the output is cut. An older unit without that monitoring continues to deliver current, which then returns through whatever small-area contact it can find: <b>an ECG electrode, a drip stand, a metal table edge — and a full-thickness burn.</b></span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Alternating current.</span><span class="why">True — and the frequency is what determines the hazard. <b>Mains at 50 Hz is close to the most dangerous frequency for inducing ventricular fibrillation</b>; diathermy deliberately uses <b>0.3–3 MHz</b>, at which frequency current does not excite nerve or muscle and so passes through the patient producing only heat.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>The electrical safety numbers</h3>
       <ul>
@@ -786,9 +853,10 @@
   <div class="ppq" id="q39">
     <p class="ppq-h"><span class="ppn">39</span><span class="pptag">Respiratory</span>The respiratory centres</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Are in the medulla and pons.</b> True — the rhythm generator is medullary, with pontine centres modulating it. <em>Nothing in the respiratory centre proper is above the pons; cortical input can override it voluntarily but does not generate the rhythm.</em></span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Separate groups serve inspiration and expiration.</b> True, and the expected detail: the <b>dorsal respiratory group</b> is inspiratory, the <b>ventral respiratory group</b> largely expiratory.</span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Are in the medulla and pons.</span><span class="why">True — the rhythm generator is medullary, with pontine centres modulating it. <em>Nothing in the respiratory centre proper is above the pons; cortical input can override it voluntarily but does not generate the rhythm.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Separate groups serve inspiration and expiration.</span><span class="why">True, and the expected detail: the <b>dorsal respiratory group</b> is inspiratory, the <b>ventral respiratory group</b> largely expiratory.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The anatomy, named</h3>
       <ul>
@@ -805,12 +873,13 @@
   <div class="ppq" id="q40">
     <p class="ppq-h"><span class="ppn">40</span><span class="pptag">Microbiology</span>Which of these are beta-lactams?</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Piperacillin.</b> True — a <b>ureidopenicillin</b>, usually paired with tazobactam, a beta-lactamase inhibitor.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Cephalosporins.</b> True — the whole class, through five generations.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Meropenem.</b> True — a <b>carbapenem</b>, the broadest-spectrum beta-lactams.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Aztreonam.</b> True — the <b>monobactam</b>, with a beta-lactam ring that is not fused to a second ring.</span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Vancomycin.</b> False — a <b>glycopeptide</b>. It does inhibit cell wall synthesis, but by binding the <b>D-alanyl-D-alanine</b> terminus of the peptidoglycan precursor, not by acylating the transpeptidase. Different molecule, different target, same general effect.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Piperacillin.</span><span class="why">True — a <b>ureidopenicillin</b>, usually paired with tazobactam, a beta-lactamase inhibitor.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Cephalosporins.</span><span class="why">True — the whole class, through five generations.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Meropenem.</span><span class="why">True — a <b>carbapenem</b>, the broadest-spectrum beta-lactams.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Aztreonam.</span><span class="why">True — the <b>monobactam</b>, with a beta-lactam ring that is not fused to a second ring.</span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Vancomycin.</span><span class="why">False — a <b>glycopeptide</b>. It does inhibit cell wall synthesis, but by binding the <b>D-alanyl-D-alanine</b> terminus of the peptidoglycan precursor, not by acylating the transpeptidase. Different molecule, different target, same general effect.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>The four classes and the cross-reactivity question</h3>
       <ul>
@@ -825,9 +894,10 @@
   <div class="ppq" id="q41">
     <p class="ppq-h"><span class="ppn">41</span><span class="pptag">Physiology</span>Things that cause heat loss</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Evaporation.</b> True — one of the four routes, and about <b>15%</b> of perioperative loss: from skin, from the respiratory tract, and from the open surgical field, which is why a long laparotomy cools a patient so efficiently.</span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Compression of a gas.</b> False — compressing a gas <b>heats</b> it. It is <b>expansion</b> that cools (the adiabatic and Joule–Thomson effects), which is why a cylinder valve frosts when it is opened quickly.</span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Evaporation.</span><span class="why">True — one of the four routes, and about <b>15%</b> of perioperative loss: from skin, from the respiratory tract, and from the open surgical field, which is why a long laparotomy cools a patient so efficiently.</span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Compression of a gas.</span><span class="why">False — compressing a gas <b>heats</b> it. It is <b>expansion</b> that cools (the adiabatic and Joule–Thomson effects), which is why a cylinder valve frosts when it is opened quickly.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The four routes, with their share</h3>
       <ul>
@@ -851,8 +921,9 @@
   <div class="ppq" id="q42">
     <p class="ppq-h"><span class="ppn">42</span><span class="pptag">Physics</span>A gas is more soluble when</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>The patient's temperature rises.</b> False — <b>solubility falls as temperature rises</b>. Think of a warm carbonated drink losing its fizz. So <b>hypothermia increases</b> the blood–gas partition coefficient of a volatile agent, more of it dissolves, and the rise in alveolar and arterial tension is <b>slower</b>.</span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">The patient's temperature rises.</span><span class="why">False — <b>solubility falls as temperature rises</b>. Think of a warm carbonated drink losing its fizz. So <b>hypothermia increases</b> the blood–gas partition coefficient of a volatile agent, more of it dissolves, and the rise in alveolar and arterial tension is <b>slower</b>.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The two laws and the coefficients</h3>
       <ul>
@@ -868,11 +939,12 @@
   <div class="ppq" id="q43">
     <p class="ppq-h"><span class="ppn">43</span><span class="pptag">Biochemistry</span>Alpha globulins</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Haptoglobin is one.</b> True — an <b>α₂</b> globulin, and the one whose fall signals intravascular haemolysis as it is consumed binding free haemoglobin.</span></li>
-      <li><span class="ans t">T</span><span class="key bad">key t</span><span class="txt"><b>Are altered in nephrotic syndrome.</b> <b>True, but the recalled statement needs rewriting to be answerable.</b> If it reads "are <b>lost</b> in nephrotic syndrome" it is <b>false</b>: nephrotic protein loss is selective for small molecules, principally albumin. If it reads "are <b>raised</b>" it is <b>true</b>, and that is the examinable point — <b>α₂-macroglobulin is far too large to be filtered, so the α₂ band rises</b> on electrophoresis while albumin falls. <em>Read carefully which way round the statement is put.</em></span></li>
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Are all of the same molecular mass.</b> False — the α fraction is an electrophoretic band, defined by charge and mobility, not by size. α₁-acid glycoprotein is about 44 kDa; α₂-macroglobulin is about 720 kDa.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Rise in inflammatory disease.</b> True — <b>α₁-antitrypsin, α₁-acid glycoprotein, haptoglobin and caeruloplasmin are all acute-phase reactants</b>, so the α bands rise in inflammation, infection, trauma and malignancy.</span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Haptoglobin is one.</span><span class="why">True — an <b>α₂</b> globulin, and the one whose fall signals intravascular haemolysis as it is consumed binding free haemoglobin.</span></span></li>
+      <li><span class="ans t">T</span><span class="key bad">key t</span><span class="txt"><span class="st">Are altered in nephrotic syndrome.</span><span class="why"><b>True, but the recalled statement needs rewriting to be answerable.</b> If it reads "are <b>lost</b> in nephrotic syndrome" it is <b>false</b>: nephrotic protein loss is selective for small molecules, principally albumin. If it reads "are <b>raised</b>" it is <b>true</b>, and that is the examinable point — <b>α₂-macroglobulin is far too large to be filtered, so the α₂ band rises</b> on electrophoresis while albumin falls. <em>Read carefully which way round the statement is put.</em></span></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Are all of the same molecular mass.</span><span class="why">False — the α fraction is an electrophoretic band, defined by charge and mobility, not by size. α₁-acid glycoprotein is about 44 kDa; α₂-macroglobulin is about 720 kDa.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Rise in inflammatory disease.</span><span class="why">True — <b>α₁-antitrypsin, α₁-acid glycoprotein, haptoglobin and caeruloplasmin are all acute-phase reactants</b>, so the α bands rise in inflammation, infection, trauma and malignancy.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>Why this matters to an anaesthetist</h3>
       <ul>
@@ -887,8 +959,9 @@
   <div class="ppq" id="q44">
     <p class="ppq-h"><span class="ppn">44</span><span class="pptag">Endocrine</span>ACTH</p>
     <ul class="ppl">
-      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><b>Is released from the posterior lobe of the hypothalamus.</b> False, and wrong twice over. ACTH is released from the <b>anterior pituitary</b> — not the hypothalamus — and the anterior/posterior distinction belongs to the pituitary, not to the hypothalamus. <em>The hypothalamus releases CRH, which travels to the anterior pituitary down the hypophyseal portal system.</em></span></li>
+      <li><span class="ans f">F</span><span class="key ok">key f</span><span class="txt"><span class="st">Is released from the posterior lobe of the hypothalamus.</span><span class="why">False, and wrong twice over. ACTH is released from the <b>anterior pituitary</b> — not the hypothalamus — and the anterior/posterior distinction belongs to the pituitary, not to the hypothalamus. <em>The hypothalamus releases CRH, which travels to the anterior pituitary down the hypophyseal portal system.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>Anterior versus posterior, which is the real question</h3>
       <ul>
@@ -904,12 +977,13 @@
   <div class="ppq" id="q45">
     <p class="ppq-h"><span class="ppn">45</span><span class="pptag">Anatomy</span>Pneumothorax is a recognised complication of</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Adrenalectomy.</b> True — particularly by an open posterior or thoracoabdominal approach, where the dissection lies immediately below the diaphragm and the pleural reflection.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Splenectomy.</b> True — the left hemidiaphragm and the pleura above it are at risk during mobilisation of the splenic flexure and the upper pole.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Thyroidectomy.</b> True — uncommon, but recognised, especially with a <b>retrosternal goitre</b> requiring dissection into the mediastinum. <em>Also to be remembered alongside the better-known complications: recurrent laryngeal nerve injury, haematoma with airway obstruction, hypocalcaemia and thyroid storm.</em></span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Nephrectomy.</b> True — the pleura dips low posteriorly, and a loin approach with resection of the twelfth rib puts it directly at risk.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Cervical sympathectomy.</b> True — the apical pleura lies immediately deep to the stellate ganglion, so it is at risk both in surgery there and in <b>stellate ganglion block</b>.</span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Adrenalectomy.</span><span class="why">True — particularly by an open posterior or thoracoabdominal approach, where the dissection lies immediately below the diaphragm and the pleural reflection.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Splenectomy.</span><span class="why">True — the left hemidiaphragm and the pleura above it are at risk during mobilisation of the splenic flexure and the upper pole.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Thyroidectomy.</span><span class="why">True — uncommon, but recognised, especially with a <b>retrosternal goitre</b> requiring dissection into the mediastinum. <em>Also to be remembered alongside the better-known complications: recurrent laryngeal nerve injury, haematoma with airway obstruction, hypocalcaemia and thyroid storm.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Nephrectomy.</span><span class="why">True — the pleura dips low posteriorly, and a loin approach with resection of the twelfth rib puts it directly at risk.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Cervical sympathectomy.</span><span class="why">True — the apical pleura lies immediately deep to the stellate ganglion, so it is at risk both in surgery there and in <b>stellate ganglion block</b>.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note warn">
       <h3>The whole list is true — which is the point</h3>
       <ul>
@@ -924,11 +998,12 @@
   <div class="ppq" id="q46">
     <p class="ppq-h"><span class="ppn">46</span><span class="pptag">Paediatrics</span>Pyloric stenosis</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Hypochloraemia.</b> True — chloride is lost in the vomited gastric acid, and it is the <b>defining</b> abnormality and the one used to judge adequacy of resuscitation.</span></li>
-      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><b>Metabolic acidosis.</b> <b>False</b> — the recall left this blank, and it is the statement most worth getting right. The picture is a <b>hypochloraemic, hypokalaemic METABOLIC ALKALOSIS</b>, from loss of hydrogen and chloride ion in gastric fluid. <em>A metabolic acidosis appears only very late, when hypovolaemia has produced a lactic acidosis — which is a sign of a seriously unwell baby, not of the disease itself.</em></span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Aciduria.</b> True, and this is the <b>paradoxical aciduria</b> the question is built around. Early on the kidney excretes bicarbonate and the urine is alkaline. Once volume and potassium are depleted, <b>aldosterone-driven distal sodium reabsorption has no potassium left to exchange, so hydrogen ion is secreted instead</b> — and the urine turns acid in the face of a systemic alkalosis, which worsens it.</span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>Hypokalaemia.</b> True — from vomiting, from the shift into cells in alkalosis, and from the renal exchange described above.</span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Hypochloraemia.</span><span class="why">True — chloride is lost in the vomited gastric acid, and it is the <b>defining</b> abnormality and the one used to judge adequacy of resuscitation.</span></span></li>
+      <li><span class="ans f">F</span><span class="key none">no key</span><span class="txt"><span class="st">Metabolic acidosis.</span><span class="why"><b>False</b> — the recall left this blank, and it is the statement most worth getting right. The picture is a <b>hypochloraemic, hypokalaemic METABOLIC ALKALOSIS</b>, from loss of hydrogen and chloride ion in gastric fluid. <em>A metabolic acidosis appears only very late, when hypovolaemia has produced a lactic acidosis — which is a sign of a seriously unwell baby, not of the disease itself.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Aciduria.</span><span class="why">True, and this is the <b>paradoxical aciduria</b> the question is built around. Early on the kidney excretes bicarbonate and the urine is alkaline. Once volume and potassium are depleted, <b>aldosterone-driven distal sodium reabsorption has no potassium left to exchange, so hydrogen ion is secreted instead</b> — and the urine turns acid in the face of a systemic alkalosis, which worsens it.</span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">Hypokalaemia.</span><span class="why">True — from vomiting, from the shift into cells in alkalosis, and from the renal exchange described above.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note hook">
       <h3>The anaesthetic that gets asked about</h3>
       <ul>
@@ -943,12 +1018,13 @@
   <div class="ppq" id="q47">
     <p class="ppq-h"><span class="ppn">47</span><span class="pptag">Physiology</span>Inadequate tissue oxygenation despite a normal PaO₂ may occur with</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Anaemia.</b> True — PaO₂ and saturation are both normal, but <b>content</b> is low, because content depends almost entirely on haemoglobin concentration.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>A left shift of the oxyhaemoglobin dissociation curve.</b> True — delivery may be normal but <b>unloading</b> at the tissue is impaired.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Low cardiac output.</b> True — delivery is the product of output and content, so halving the output halves delivery whatever the PaO₂.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Local vasoconstriction.</b> True — global delivery can be perfectly adequate while a particular tissue bed is ischaemic.</span></li>
-      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><b>Metabolic alkalosis.</b> True — alkalosis shifts the curve <b>left</b>, impairing offloading. <em>Also reduces cerebral blood flow and ionised calcium.</em></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Anaemia.</span><span class="why">True — PaO₂ and saturation are both normal, but <b>content</b> is low, because content depends almost entirely on haemoglobin concentration.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">A left shift of the oxyhaemoglobin dissociation curve.</span><span class="why">True — delivery may be normal but <b>unloading</b> at the tissue is impaired.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Low cardiac output.</span><span class="why">True — delivery is the product of output and content, so halving the output halves delivery whatever the PaO₂.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Local vasoconstriction.</span><span class="why">True — global delivery can be perfectly adequate while a particular tissue bed is ischaemic.</span></span></li>
+      <li><span class="ans t">T</span><span class="key ok">key t</span><span class="txt"><span class="st">Metabolic alkalosis.</span><span class="why">True — alkalosis shifts the curve <b>left</b>, impairing offloading. <em>Also reduces cerebral blood flow and ionised calcium.</em></span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>The equations behind the whole question</h3>
       <ul>
@@ -964,9 +1040,10 @@
   <div class="ppq" id="q48">
     <p class="ppq-h"><span class="ppn">48</span><span class="pptag">Equipment</span>Draw-over and variable-bypass vaporisers — what affects the delivered concentration?</p>
     <ul class="ppl">
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>High flow.</b> True — at <b>very high fresh gas flows</b> the gas passing through the vaporising chamber no longer has time to become fully saturated, so output falls <b>below</b> the dial setting. <em>And at very low flows, below about 250 mL/min, output also falls, because there is not enough flow to carry vapour out and to overcome the internal resistance. A variable-bypass vaporiser is accurate between roughly 0.5 and 10 L/min.</em></span></li>
-      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><b>High pressure.</b> True, and the examinable phenomenon is the <b>pumping effect</b>: intermittent back-pressure from positive-pressure ventilation or from flushing forces gas backwards into the vaporising chamber, and on the next cycle a bolus of saturated vapour is expelled — so output <b>rises above</b> the dial setting. Worst at low flows, low dial settings and a nearly empty chamber. Designed out by a long inlet tube, a one-way check valve downstream, and a small chamber relative to the bypass.</span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">High flow.</span><span class="why">True — at <b>very high fresh gas flows</b> the gas passing through the vaporising chamber no longer has time to become fully saturated, so output falls <b>below</b> the dial setting. <em>And at very low flows, below about 250 mL/min, output also falls, because there is not enough flow to carry vapour out and to overcome the internal resistance. A variable-bypass vaporiser is accurate between roughly 0.5 and 10 L/min.</em></span></span></li>
+      <li><span class="ans t">T</span><span class="key none">no key</span><span class="txt"><span class="st">High pressure.</span><span class="why">True, and the examinable phenomenon is the <b>pumping effect</b>: intermittent back-pressure from positive-pressure ventilation or from flushing forces gas backwards into the vaporising chamber, and on the next cycle a bolus of saturated vapour is expelled — so output <b>rises above</b> the dial setting. Worst at low flows, low dial settings and a nearly empty chamber. Designed out by a long inlet tube, a one-way check valve downstream, and a small chamber relative to the bypass.</span></span></li>
     </ul>
+    <button class="rv" type="button">Reveal answers ▸</button>
     <div class="note blue">
       <h3>Everything else that alters the output</h3>
       <ul>
@@ -1027,6 +1104,45 @@
   <footer>High yield notes · EDAIC revision</footer>
 </div>
 <script src="../revised.js"></script>
+<script>
+(function () {
+  var body = document.body;
+  var qs = [].slice.call(document.querySelectorAll('.ppq'));
+  var answered = qs.filter(function (q) { return q.querySelector('.rv'); });
+  var prog = document.getElementById('prog');
+
+  function update() {
+    if (!prog) return;
+    if (!body.classList.contains('hide-ans')) { prog.textContent = 'all answers shown'; return; }
+    var n = answered.filter(function (q) { return q.classList.contains('shown'); }).length;
+    prog.textContent = n + ' of ' + answered.length + ' revealed';
+  }
+
+  answered.forEach(function (q) {
+    var btn = q.querySelector('.rv');
+    btn.addEventListener('click', function () {
+      q.classList.toggle('shown');
+      btn.textContent = q.classList.contains('shown') ? 'Hide answers \u25be' : 'Reveal answers \u25b8';
+      update();
+    });
+  });
+
+  var all = document.getElementById('toggleAll');
+  if (all) all.addEventListener('click', function () { body.classList.remove('hide-ans'); update(); });
+  var none = document.getElementById('hideAll');
+  if (none) none.addEventListener('click', function () {
+    body.classList.add('hide-ans');
+    answered.forEach(function (q) {
+      q.classList.remove('shown');
+      q.querySelector('.rv').textContent = 'Reveal answers \u25b8';
+    });
+    update();
+  });
+
+  update();
+})();
+</script>
 <script src="../highlights.js"></script>
+<script src="attempt.js"></script>
 </body>
 </html>

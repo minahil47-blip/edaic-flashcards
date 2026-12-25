@@ -30,8 +30,16 @@
     if (!ans || !q || !q.id) return;
     if (ans.parentNode !== li) return;            // only a statement's own badge
 
-    var letter = (li.querySelector('.ol') || {}).textContent || '';
-    var id = q.id + '-' + letter.replace(/\s+/g, '');
+    // Papers that letter their statements key on the letter, so an answer
+    // survives the list being edited. The 2024 recall has no letters, so fall
+    // back to position — without this every statement in a question would
+    // share one key and overwrite the last.
+    var letter = ((li.querySelector('.ol') || {}).textContent || '').replace(/\s+/g, '');
+    if (!letter) {
+      var sibs = [].slice.call(li.parentNode.children);
+      letter = 'n' + sibs.indexOf(li);
+    }
+    var id = q.id + '-' + letter;
 
     var truth = ans.classList.contains('t') ? 't'
               : ans.classList.contains('f') ? 'f'
@@ -43,10 +51,11 @@
       '<button type="button" class="att-b" data-v="t" title="I think this is true">T</button>' +
       '<button type="button" class="att-b" data-v="f" title="I think this is false">F</button>';
 
-    // After the A/B/C/D/E letter, so the row reads: letter, choice, statement.
-    var ol = li.querySelector('.ol');
-    if (ol && ol.nextSibling) li.insertBefore(box, ol.nextSibling);
-    else li.insertBefore(box, li.firstChild);
+    // Immediately before the statement, whatever else the paper puts in the row,
+    // so the pair always sits in the same place relative to what it answers.
+    var txt = li.querySelector('.txt');
+    if (txt) li.insertBefore(box, txt);
+    else li.appendChild(box);
 
     var rec = { li: li, q: q, id: id, truth: truth, box: box };
     items.push(rec);
