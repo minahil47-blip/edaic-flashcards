@@ -4,7 +4,7 @@ window.DECKS.push({
   id: "exam-physics",
   title: "Exam MCQ · Physics & Equipment",
   emoji: "⚙️",
-  subtitle: "True/false, exam format · 60 questions × 5 stems = 300 marks",
+  subtitle: "Type A, five statements a stem · 60 stems, 300 statements",
   colors: {
     front1: "#12212e", front2: "#0369a1",
     back1: "#F0F7FC", back2: "#DDEEF8", backText: "#0b2233",

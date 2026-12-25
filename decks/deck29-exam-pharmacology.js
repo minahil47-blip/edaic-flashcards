@@ -4,7 +4,7 @@ window.DECKS.push({
   id: "exam-pharmacology",
   title: "Exam MCQ · Pharmacology",
   emoji: "💊",
-  subtitle: "True/false, exam format · 60 questions × 5 stems = 300 marks",
+  subtitle: "Type A, five statements a stem · 60 stems, 300 statements",
   colors: {
     front1: "#1b1233", front2: "#7A3B9E",
     back1: "#F7F3FF", back2: "#EDE4FB", backText: "#221338",

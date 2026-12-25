@@ -6,7 +6,7 @@ window.DECKS.push({
   id: "exam-mcq1",
   title: "Exam MCQ 1",
   emoji: "📝",
-  subtitle: "True/false in real exam format · 15 questions × 5 stems = 75 marks",
+  subtitle: "Type A, five statements a stem · 15 stems, 75 statements",
   colors: {
     front1: "#1e293b", front2: "#4338ca",
     back1: "#F1F5F9", back2: "#E0E7FF", backText: "#0f172a",

@@ -4,7 +4,7 @@ window.DECKS.push({
   id: "exam-clinical-icu",
   title: "Exam MCQ · Clinical & ICU",
   emoji: "🏥",
-  subtitle: "True/false, exam format · 60 questions × 5 stems = 300 marks",
+  subtitle: "Type A, five statements a stem · 60 stems, 300 statements",
   colors: {
     front1: "#2a0713", front2: "#A8123E",
     back1: "#FFF4F7", back2: "#FBDDE6", backText: "#2a0713",

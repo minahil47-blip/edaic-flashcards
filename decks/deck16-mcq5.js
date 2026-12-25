@@ -3,7 +3,7 @@ window.DECKS.push({
   id: "mcq5",
   title: "MCQ 5",
   emoji: "🎯",
-  subtitle: "Mixed true/false · 50 stems · Part I basic sciences + Part II clinical",
+  subtitle: "One statement, one answer · 50 statements · Part I basic sciences + Part II clinical",
   colors: {
     front1: "#16a34a", front2: "#0d9488",
     back1: "#fecaca", back2: "#ddd6fe", backText: "#3b0764",

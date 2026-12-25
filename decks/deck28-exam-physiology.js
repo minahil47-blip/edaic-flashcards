@@ -5,7 +5,7 @@ window.DECKS.push({
   id: "exam-physiology",
   title: "Exam MCQ · Physiology",
   emoji: "🔬",
-  subtitle: "True/false, exam format · 60 questions × 5 stems = 300 marks",
+  subtitle: "Type A, five statements a stem · 60 stems, 300 statements",
   colors: {
     front1: "#0f172a", front2: "#0E7A66",
     back1: "#F1F5F9", back2: "#DDF3EC", backText: "#0f172a",

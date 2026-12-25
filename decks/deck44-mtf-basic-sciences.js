@@ -6,7 +6,7 @@ window.DECKS.push({
   id: "mtf-basic-sciences",
   title: "MTF · Basic Sciences",
   emoji: "📐",
-  subtitle: "Five-statement Type A stems rebuilt from the deck 33-43 topic blocks",
+  subtitle: "Type A, five statements a stem · 80 stems, 400 statements",
   colors: {
     front1: "#1e3a8a", front2: "#0f766e",
     back1: "#DBEAFE", back2: "#CCFBF1", backText: "#172554",

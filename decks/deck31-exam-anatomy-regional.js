@@ -4,7 +4,7 @@ window.DECKS.push({
   id: "exam-anatomy-regional",
   title: "Exam MCQ · Anatomy & Regional",
   emoji: "🦴",
-  subtitle: "True/false, exam format · 60 questions × 5 stems = 300 marks",
+  subtitle: "Type A, five statements a stem · 60 stems, 300 statements",
   colors: {
     front1: "#2b1508", front2: "#B4690E",
     back1: "#FFF8EE", back2: "#FBEBD2", backText: "#2b1508",

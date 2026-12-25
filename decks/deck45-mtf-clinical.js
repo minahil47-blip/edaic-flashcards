@@ -6,7 +6,7 @@ window.DECKS.push({
   id: "mtf-clinical",
   title: "MTF · Clinical",
   emoji: "📘",
-  subtitle: "Five-statement Type A stems rebuilt from the deck 33-43 topic blocks",
+  subtitle: "Type A, five statements a stem · 80 stems, 400 statements",
   colors: {
     front1: "#166534", front2: "#6d28d9",
     back1: "#DCFCE7", back2: "#EDE9FE", backText: "#052e16",
