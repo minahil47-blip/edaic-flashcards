@@ -1,0 +1,69 @@
+/* ---------------------------------------------------------------------------
+   Attempting a paper.
+
+   Each statement gets a T/F pair, because an EDAIC Type A statement is
+   answered true or false — a single tick could not express "I think this is
+   false", only "I did not answer". Choices are kept per paper in
+   localStorage and marked when the answers are revealed.
+   --------------------------------------------------------------------------- */
+
+.att{flex:0 0 auto;display:inline-flex;gap:3px;margin-right:8px;padding-top:1px}
+
+.att-b{
+  width:27px;height:26px;line-height:1;padding:0;
+  font-family:"Public Sans",system-ui,sans-serif;font-size:12.5px;font-weight:800;
+  border:1.5px solid #CBD5CC;background:#fff;color:var(--soft);
+  border-radius:7px;cursor:pointer;transition:background .12s,border-color .12s,color .12s;
+}
+.att-b:hover{border-color:var(--trace);color:var(--trace)}
+.att-b:focus-visible{outline:2px solid var(--trace);outline-offset:1px}
+
+/* Chosen, but not yet marked: a plain filled chip, deliberately colourless so
+   it cannot be mistaken for a verdict before the answers are shown. */
+.att-b.on{background:var(--trace);border-color:var(--trace);color:#fff}
+
+/* Marked, after reveal. */
+.att-b.right{background:var(--green);border-color:var(--green);color:#fff}
+.att-b.wrong{background:var(--crimson);border-color:var(--crimson);color:#fff}
+.att-b.amb{background:var(--amber);border-color:var(--amber);color:#fff}
+
+/* A quiet tint on the whole statement, so a wrong one is findable when
+   scrolling back through a long paper. */
+.ppl > li.att-right{background:rgba(46,125,74,.055);border-radius:8px}
+.ppl > li.att-wrong{background:rgba(168,18,62,.06);border-radius:8px}
+.ppl > li.att-amb{background:rgba(196,138,16,.07);border-radius:8px}
+.ppl > li.att-right,.ppl > li.att-wrong,.ppl > li.att-amb{
+  margin-left:-8px;padding-left:8px;padding-right:8px;
+}
+
+/* Per-question score, beside the reveal button. */
+.att-score{
+  display:none;margin-left:10px;font-size:13px;font-weight:700;
+  font-family:"Public Sans",system-ui,sans-serif;color:var(--soft);vertical-align:1px;
+}
+.att-score.on{display:inline-block}
+.att-score b{color:var(--trace)}
+.att-score.perfect b{color:var(--green)}
+
+/* Running total in the toolbar. */
+.att-total{
+  font-size:13px;font-weight:700;color:var(--soft);
+  font-family:"Public Sans",system-ui,sans-serif;
+}
+.att-total b{color:var(--trace)}
+.att-total:empty{display:none}
+
+.att-clear{
+  border:1px solid #E6C9D2;background:#FBF1F4;color:#8E2F4C;
+  border-radius:9px;padding:9px 14px;font-size:13.5px;font-weight:700;cursor:pointer;
+  font-family:"Public Sans",system-ui,sans-serif;
+}
+.att-clear:hover:not(:disabled){background:#F6E4EA}
+.att-clear:disabled{opacity:.42;cursor:default}
+
+/* On a phone the pair must still be a comfortable target, and the statement
+   needs the width more than the buttons do. */
+@media (max-width:620px){
+  .att{margin-right:6px}
+  .att-b{width:30px;height:30px;font-size:13px}
+}

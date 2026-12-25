@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../notes/notes.css">
+<link rel="stylesheet" href="attempt.css">
 <style>
 .pp-toolbar{position:sticky;top:0;z-index:20;background:var(--page);padding:10px 0 12px;
   margin:0 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--hair)}
@@ -77,6 +78,7 @@ body:not(.hide-ans) .rv{display:none}
       <ul>
         <li><b>No key was published for this paper</b>, so each verdict here is reasoned from standard physiology and pharmacology, with the reasoning shown. Treat it as a well-argued answer, not as an official one.</li>
         <li><b>Answers start hidden.</b> Work the paper first, then reveal — question by question, or all at once from the bar above.</li>
+        <li><b>Mark each statement T or F as you go.</b> Your answers are kept on this device, paper by paper. When you reveal, the ones you got right turn green and the wrong ones red, with a score for the question and a running total in the bar.</li>
         <li><b>An amber <span class="ans amb">?</span> means the statement is genuinely ambiguous as written</b>, not that the answer is unknown. Those are worth reading even if you got the rest right.</li>
       </ul>
     </div>
@@ -812,5 +814,6 @@ body:not(.hide-ans) .rv{display:none}
 </script>
 <script src="../revised.js"></script>
 <script src="../highlights.js"></script>
+<script src="attempt.js"></script>
 </body>
 </html>
