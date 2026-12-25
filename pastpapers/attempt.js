@@ -118,6 +118,17 @@
     byQ[qid].score = s;
   });
 
+  // --- the score summary at the foot of the paper --------------------------
+
+  var summary = document.createElement('section');
+  summary.className = 'card att-summary';
+  summary.id = 'attSummary';
+  var lastQ = document.querySelectorAll('.ppq');
+  lastQ = lastQ[lastQ.length - 1];
+  var host = lastQ && lastQ.closest ? lastQ.closest('section') : null;
+  if (host && host.parentNode) host.parentNode.insertBefore(summary, host.nextSibling);
+  else document.querySelector('.wrap').appendChild(summary);
+
   // --- marking -------------------------------------------------------------
 
   // A question's answers are showing either because the whole paper is shown,
@@ -174,6 +185,66 @@
                              attempted + ' answered of ' + items.length;
     }
     if (clearBtn) clearBtn.disabled = !attempted;
+
+    drawSummary(attempted, right, markable);
+  }
+
+  function drawSummary(attempted, right, markable) {
+    var waiting = attempted - markable -
+                  items.filter(function (it) { return mine[it.id] && revealed(it.q) && it.truth === 'amb'; }).length;
+    var doubtful = items.filter(function (it) { return mine[it.id] && revealed(it.q) && it.truth === 'amb'; }).length;
+
+    if (!attempted) {
+      summary.innerHTML =
+        '<h2>Your score</h2>' +
+        '<p class="att-empty">Mark each statement <b>T</b> or <b>F</b> as you work through the paper. ' +
+        'Reveal a question to have your answers marked; your score for the whole paper builds up here.</p>';
+      return;
+    }
+
+    var pct = markable ? Math.round((right / markable) * 100) : null;
+    var band = pct === null ? '' : pct >= 70 ? ' good' : pct >= 50 ? ' fair' : ' poor';
+
+    var lines = [];
+    if (markable) lines.push('<li><b>' + markable + '</b> of your answers have been marked</li>');
+    if (waiting > 0) lines.push('<li><b>' + waiting + '</b> answered, but not yet revealed — reveal those questions to be marked on them</li>');
+    if (doubtful) lines.push('<li><b>' + doubtful + '</b> left out of the score, because the recalled key itself is doubtful</li>');
+    lines.push('<li><b>' + (items.length - attempted) + '</b> of the ' + items.length + ' statements on this paper not yet answered</li>');
+
+    // Questions worth going back to: marked, and half wrong or worse.
+    var weak = [];
+    Object.keys(byQ).forEach(function (qid) {
+      var q = document.getElementById(qid);
+      if (!q || !revealed(q)) return;
+      var scorable = byQ[qid].filter(function (it) { return mine[it.id] && it.truth !== 'amb'; });
+      if (!scorable.length) return;
+      var ok = scorable.filter(function (it) { return mine[it.id] === it.truth; }).length;
+      if (ok / scorable.length <= 0.5) {
+        var n = (q.querySelector('.ppn') || {}).textContent || qid.replace('q', '');
+        weak.push({ n: n.trim(), id: qid, ok: ok, of: scorable.length });
+      }
+    });
+
+    var html =
+      '<h2>Your score</h2>' +
+      (markable
+        ? '<p class="att-big' + band + '"><b>' + right + '</b> <span>/ ' + markable + ' marked</span>' +
+          ' <em>' + pct + '%</em></p>'
+        : '<p class="att-big"><span>nothing marked yet</span></p>') +
+      '<ul class="att-lines">' + lines.join('') + '</ul>';
+
+    if (weak.length) {
+      html += '<div class="att-weak"><h3>Worth going back to</h3>' +
+              '<p>Questions where you got half or fewer right.</p><div class="att-weak-ix">' +
+              weak.map(function (w) {
+                return '<a href="#' + w.id + '">' + w.n + ' <span>' + w.ok + '/' + w.of + '</span></a>';
+              }).join('') + '</div></div>';
+    }
+
+    html += '<p class="att-note">EDAIC gives <b>+1 for each correct statement and takes nothing off for a wrong one</b>, ' +
+            'so an unanswered statement scores exactly what a wrong one does. Always commit to an answer.</p>';
+
+    summary.innerHTML = html;
   }
 
   // The paper's own script reveals by changing classes; follow it rather than

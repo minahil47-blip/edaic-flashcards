@@ -67,3 +67,48 @@
   .att{margin-right:6px}
   .att-b{width:30px;height:30px;font-size:13px}
 }
+
+/* ---------------------------------------------------------------------------
+   The score summary at the foot of the paper.
+   --------------------------------------------------------------------------- */
+
+.att-summary h2{margin:0 0 10px}
+
+.att-empty{color:var(--soft);font-size:14.5px;margin:0}
+
+.att-big{
+  margin:0 0 14px;font-family:"Bricolage Grotesque",sans-serif;
+  font-weight:800;font-size:17px;color:var(--trace);
+  display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
+}
+.att-big b{font-size:40px;line-height:1}
+.att-big span{font-weight:600;color:var(--soft);font-size:15px}
+.att-big em{
+  font-style:normal;margin-left:auto;font-size:15px;font-weight:800;
+  padding:4px 11px;border-radius:20px;background:#F1F4F1;color:var(--soft);
+}
+.att-big.good em{background:#EAF3EC;color:var(--green)}
+.att-big.fair em{background:#FBF2E3;color:var(--amber)}
+.att-big.poor em{background:#FDEFF3;color:var(--crimson)}
+
+.att-lines{list-style:none;margin:0;padding:0;font-size:14.3px;color:var(--soft)}
+.att-lines li{padding:5px 0;border-bottom:1px solid #EDF1ED}
+.att-lines li:last-child{border-bottom:0}
+.att-lines b{color:var(--trace)}
+
+.att-weak{margin:14px 0 0;background:#FDEFF3;border-radius:11px;padding:12px 14px}
+.att-weak h3{margin:0 0 2px;font-size:15px;color:var(--crimson)}
+.att-weak p{margin:0 0 9px;font-size:13.6px;color:var(--soft)}
+.att-weak-ix{display:flex;flex-wrap:wrap;gap:6px}
+.att-weak-ix a{
+  display:inline-flex;align-items:center;gap:5px;background:#fff;color:var(--trace);
+  text-decoration:none;border-radius:8px;font-size:13px;font-weight:800;padding:5px 9px;
+}
+.att-weak-ix a span{font-weight:600;color:var(--crimson);font-size:12px}
+.att-weak-ix a:hover{background:var(--crimson);color:#fff}
+.att-weak-ix a:hover span{color:#fff}
+
+.att-note{
+  margin:14px 0 0;font-size:13.6px;color:var(--soft);
+  border-left:3px solid var(--hair);padding-left:11px;
+}
