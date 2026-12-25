@@ -3,7 +3,7 @@ window.DECKS = window.DECKS || [];
 window.DECKS.push({
   id: "sepsis-liver-trauma",
   title: "Sepsis, Liver & Trauma",
-  emoji: "🩸",
+  emoji: "🔥",
   subtitle: "Sepsis & guidelines · Liver failure · Trauma anaesthesia · Renal & hepatic preop",
   colors: {
     front1: "#7f1d1d", front2: "#b45309",

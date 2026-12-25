@@ -5,7 +5,7 @@ window.DECKS = window.DECKS || [];
 window.DECKS.push({
   id: "mtf-clinical",
   title: "MTF · Clinical",
-  emoji: "🩺",
+  emoji: "📘",
   subtitle: "Five-statement Type A stems rebuilt from the deck 33-43 topic blocks",
   colors: {
     front1: "#166534", front2: "#6d28d9",

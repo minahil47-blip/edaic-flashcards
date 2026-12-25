@@ -2,7 +2,7 @@ window.DECKS = window.DECKS || [];
 window.DECKS.push({
   id: "gastro-liver-endo",
   title: "GI · Liver · Endo",
-  emoji: "🫀",
+  emoji: "⚗️",
   subtitle: "Gut · Hepatic function · Bilirubin · Thyroid · Adrenal · Glucose · Calcium",
   colors: {
     front1: "#f97316", front2: "#e11d48",

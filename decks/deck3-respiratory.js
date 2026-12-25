@@ -2,7 +2,7 @@ window.DECKS = window.DECKS || [];
 window.DECKS.push({
   id: "respiratory",
   title: "Respiratory",
-  emoji: "🫁",
+  emoji: "☁️",
   subtitle: "Volumes · Gas exchange · Diffusion · Ventilators · Traps",
   colors: {
     front1: "#5ab0ff", front2: "#b98bff",

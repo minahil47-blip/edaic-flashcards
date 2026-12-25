@@ -4,7 +4,7 @@ window.DECKS = window.DECKS || [];
 window.DECKS.push({
   id: "exam-physiology",
   title: "Exam MCQ · Physiology",
-  emoji: "🫀",
+  emoji: "🔬",
   subtitle: "True/false, exam format · 60 questions × 5 stems = 300 marks",
   colors: {
     front1: "#0f172a", front2: "#0E7A66",

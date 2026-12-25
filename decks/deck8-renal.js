@@ -2,7 +2,7 @@ window.DECKS = window.DECKS || [];
 window.DECKS.push({
   id: "renal",
   title: "Renal",
-  emoji: "🩸",
+  emoji: "💧",
   subtitle: "GFR · Tubular function · Acid-base · Fluid compartments · Electrolytes · AKI",
   colors: {
     front1: "#2563eb", front2: "#7c3aed",

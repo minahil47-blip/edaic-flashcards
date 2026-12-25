@@ -3,7 +3,7 @@ window.DECKS = window.DECKS || [];
 window.DECKS.push({
   id: "cardiac-support-imaging",
   title: "Cardiac Support & Imaging",
-  emoji: "🫀",
+  emoji: "📡",
   subtitle: "CPB · IABP & ECMO · TOE basics · Congenital heart disease",
   colors: {
     front1: "#7f1d1d", front2: "#1e3a8a",

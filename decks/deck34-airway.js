@@ -5,7 +5,7 @@ window.DECKS = window.DECKS || [];
 window.DECKS.push({
   id: "airway",
   title: "Airway & RSI",
-  emoji: "🫁",
+  emoji: "🔦",
   subtitle: "RSI · Difficult airway · Airway emergencies · DAS guidelines",
   colors: {
     front1: "#7f1d1d", front2: "#b45309",
